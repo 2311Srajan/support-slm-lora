@@ -8,7 +8,7 @@ import torch
 from peft import LoraConfig, get_peft_model
 from transformers import AutoModelForSequenceClassification, AutoTokenizer, get_linear_schedule_with_warmup
 
-from common import DATA, REPORTS, ROOT, labels, read_jsonl
+from common import DATA, REPORTS, ROOT, labels, read_jsonl, training_rows
 
 
 def main():
@@ -19,6 +19,7 @@ def main():
     ap.add_argument("--lr", type=float, default=1e-3)
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--casual", action="store_true", help="add the casual English and Hinglish tickets")
     ap.add_argument("--out", default=str(ROOT / "adapter_encoder"))
     args = ap.parse_args()
     torch.manual_seed(args.seed)
@@ -39,7 +40,7 @@ def main():
             enc = tok([r["text"] for r in part], padding=True, truncation=True, max_length=64, return_tensors="pt")
             yield enc, torch.tensor([names.index(r["intent"]) for r in part])
 
-    train, dev = read_jsonl(DATA / "train.jsonl"), read_jsonl(DATA / "dev.jsonl")
+    train, dev = training_rows(args.casual), read_jsonl(DATA / "dev.jsonl")
     steps = args.epochs * -(-len(train) // args.batch)
     opt = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=args.lr)
     sched = get_linear_schedule_with_warmup(opt, steps // 20, steps)
@@ -63,8 +64,8 @@ def main():
     model.save_pretrained(args.out)
     tok.save_pretrained(args.out)
     REPORTS.mkdir(exist_ok=True)
-    (REPORTS / "training_encoder.json").write_text(json.dumps({
-        "model": "distilbert-base-uncased", "tickets": len(train), "epochs": args.epochs, "rank": args.rank,
+    (REPORTS / ("training_encoder_casual.json" if args.casual else "training_encoder.json")).write_text(json.dumps({
+        "model": "distilbert-base-uncased", "rows_per_epoch": len(train), "epochs": args.epochs, "rank": args.rank,
         "lr": args.lr, "seed": args.seed, "trainable_parameters": trainable, "total_parameters": total,
         "seconds": round(time.time() - start, 1), "history": history}, indent=1))
 

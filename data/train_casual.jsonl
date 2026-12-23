@@ -1,0 +1,270 @@
+{"text": "mujhe ye order nahi chahiye, cancel kar dijiye", "intent": "cancel_order", "style": "hinglish"}
+{"text": "order radd karna hai", "intent": "cancel_order", "style": "hinglish"}
+{"text": "kal wala order rok do please", "intent": "cancel_order", "style": "hinglish"}
+{"text": "order wapas le lo, ab zarurat nahi", "intent": "cancel_order", "style": "hinglish"}
+{"text": "abhi jo mangwaya wo cancel kardo", "intent": "cancel_order", "style": "hinglish"}
+{"text": "bhai order hata do mera", "intent": "cancel_order", "style": "hinglish"}
+{"text": "I dont need this order anymore, kill it", "intent": "cancel_order", "style": "english"}
+{"text": "scrap my last order", "intent": "cancel_order", "style": "english"}
+{"text": "call off the purchase from this morning", "intent": "cancel_order", "style": "english"}
+{"text": "pls void order 4482", "intent": "cancel_order", "style": "english"}
+{"text": "order me colour change karna hai", "intent": "change_order", "style": "hinglish"}
+{"text": "ek ki jagah do piece kar do", "intent": "change_order", "style": "hinglish"}
+{"text": "order se ek cheez nikal do", "intent": "change_order", "style": "hinglish"}
+{"text": "galat product select hua, order badal do", "intent": "change_order", "style": "hinglish"}
+{"text": "quantity kam karni hai order me", "intent": "change_order", "style": "hinglish"}
+{"text": "order edit kaise kare", "intent": "change_order", "style": "hinglish"}
+{"text": "need to edit the items in my order", "intent": "change_order", "style": "english"}
+{"text": "drop one item from my order, keep the rest", "intent": "change_order", "style": "english"}
+{"text": "change the quantity on my order", "intent": "change_order", "style": "english"}
+{"text": "switch the model in my order to the bigger one", "intent": "change_order", "style": "english"}
+{"text": "order kisi aur address pe bhejna hai", "intent": "change_shipping_address", "style": "hinglish"}
+{"text": "delivery location change karo", "intent": "change_shipping_address", "style": "hinglish"}
+{"text": "ghar shift ho gaya, naya pata le lo", "intent": "change_shipping_address", "style": "hinglish"}
+{"text": "pincode galat hai address me, sahi karo", "intent": "change_shipping_address", "style": "hinglish"}
+{"text": "mera shipping address update kar do", "intent": "change_shipping_address", "style": "hinglish"}
+{"text": "purane pate pe mat bhejna", "intent": "change_shipping_address", "style": "hinglish"}
+{"text": "update the delivery address on my account", "intent": "change_shipping_address", "style": "english"}
+{"text": "I typed the wrong street, fix the address", "intent": "change_shipping_address", "style": "english"}
+{"text": "deliver to my work address instead", "intent": "change_shipping_address", "style": "english"}
+{"text": "change the pincode for my delivery", "intent": "change_shipping_address", "style": "english"}
+{"text": "order cancel karu to kitna charge lagega", "intent": "check_cancellation_fee", "style": "hinglish"}
+{"text": "cancel ka koi fine hai kya", "intent": "check_cancellation_fee", "style": "hinglish"}
+{"text": "bina paise diye cancel ho sakta hai kya", "intent": "check_cancellation_fee", "style": "hinglish"}
+{"text": "cancellation pe deduction hota hai?", "intent": "check_cancellation_fee", "style": "hinglish"}
+{"text": "cancel fee batao", "intent": "check_cancellation_fee", "style": "hinglish"}
+{"text": "order rad karne ka shulk kitna", "intent": "check_cancellation_fee", "style": "hinglish"}
+{"text": "how much do I lose if I cancel", "intent": "check_cancellation_fee", "style": "english"}
+{"text": "is there a fee for cancelling an order", "intent": "check_cancellation_fee", "style": "english"}
+{"text": "what does cancellation cost", "intent": "check_cancellation_fee", "style": "english"}
+{"text": "any deduction on cancelled orders", "intent": "check_cancellation_fee", "style": "english"}
+{"text": "bill check karna hai", "intent": "check_invoice", "style": "hinglish"}
+{"text": "pichla invoice dikhao", "intent": "check_invoice", "style": "hinglish"}
+{"text": "bill me GST kitna laga dekhna hai", "intent": "check_invoice", "style": "hinglish"}
+{"text": "mere invoice kaha dikhenge", "intent": "check_invoice", "style": "hinglish"}
+{"text": "order ka bill dekhna tha", "intent": "check_invoice", "style": "hinglish"}
+{"text": "bill ka amount check karo", "intent": "check_invoice", "style": "hinglish"}
+{"text": "show me the invoice for order 2231", "intent": "check_invoice", "style": "english"}
+{"text": "I want to check the charges on my bill", "intent": "check_invoice", "style": "english"}
+{"text": "let me see my past invoices", "intent": "check_invoice", "style": "english"}
+{"text": "where is my bill listed", "intent": "check_invoice", "style": "english"}
+{"text": "kaise payment kar sakte hain", "intent": "check_payment_methods", "style": "hinglish"}
+{"text": "google pay chalega kya", "intent": "check_payment_methods", "style": "hinglish"}
+{"text": "emi ka option hai?", "intent": "check_payment_methods", "style": "hinglish"}
+{"text": "cash on delivery hai kya", "intent": "check_payment_methods", "style": "hinglish"}
+{"text": "kaun se card chalte hain", "intent": "check_payment_methods", "style": "hinglish"}
+{"text": "net banking se pay ho jayega?", "intent": "check_payment_methods", "style": "hinglish"}
+{"text": "what are the ways to pay", "intent": "check_payment_methods", "style": "english"}
+{"text": "is cash on delivery available", "intent": "check_payment_methods", "style": "english"}
+{"text": "do you accept debit cards", "intent": "check_payment_methods", "style": "english"}
+{"text": "can I pay in instalments", "intent": "check_payment_methods", "style": "english"}
+{"text": "refund policy batao", "intent": "check_refund_policy", "style": "hinglish"}
+{"text": "kitne din tak refund mil sakta hai", "intent": "check_refund_policy", "style": "hinglish"}
+{"text": "khula hua item wapas to refund milega?", "intent": "check_refund_policy", "style": "hinglish"}
+{"text": "refund ki sharte kya hain", "intent": "check_refund_policy", "style": "hinglish"}
+{"text": "paise wapsi ka niyam kya hai", "intent": "check_refund_policy", "style": "hinglish"}
+{"text": "sale item pe refund hota hai kya", "intent": "check_refund_policy", "style": "hinglish"}
+{"text": "what is your money back policy", "intent": "check_refund_policy", "style": "english"}
+{"text": "are opened items refundable", "intent": "check_refund_policy", "style": "english"}
+{"text": "explain your refund rules", "intent": "check_refund_policy", "style": "english"}
+{"text": "how long do I have to claim a refund", "intent": "check_refund_policy", "style": "english"}
+{"text": "mujhe complaint karni hai", "intent": "complaint", "style": "hinglish"}
+{"text": "aapka staff badtameez hai", "intent": "complaint", "style": "hinglish"}
+{"text": "itni ghatiya service kahi nahi dekhi", "intent": "complaint", "style": "hinglish"}
+{"text": "main bahut naraz hu aap logo se", "intent": "complaint", "style": "hinglish"}
+{"text": "shikayat kaha kare", "intent": "complaint", "style": "hinglish"}
+{"text": "teen baar bola koi sunta nahi", "intent": "complaint", "style": "hinglish"}
+{"text": "I want to file a complaint", "intent": "complaint", "style": "english"}
+{"text": "worst service ever, very angry", "intent": "complaint", "style": "english"}
+{"text": "your team ignored me for a week, unacceptable", "intent": "complaint", "style": "english"}
+{"text": "making a formal complaint about your store", "intent": "complaint", "style": "english"}
+{"text": "customer care se kaise baat hogi", "intent": "contact_customer_service", "style": "hinglish"}
+{"text": "support ka phone number bhejo", "intent": "contact_customer_service", "style": "hinglish"}
+{"text": "kis time call kar sakte hain", "intent": "contact_customer_service", "style": "hinglish"}
+{"text": "customer service ka email kya hai", "intent": "contact_customer_service", "style": "hinglish"}
+{"text": "helpline number chahiye", "intent": "contact_customer_service", "style": "hinglish"}
+{"text": "support team se contact kaise karu", "intent": "contact_customer_service", "style": "hinglish"}
+{"text": "how can I reach support", "intent": "contact_customer_service", "style": "english"}
+{"text": "customer service phone number please", "intent": "contact_customer_service", "style": "english"}
+{"text": "when is your support open", "intent": "contact_customer_service", "style": "english"}
+{"text": "whats the email for customer service", "intent": "contact_customer_service", "style": "english"}
+{"text": "asli aadmi se baat karni hai", "intent": "contact_human_agent", "style": "hinglish"}
+{"text": "agent se connect karo", "intent": "contact_human_agent", "style": "hinglish"}
+{"text": "robot se nahi, human se baat karao", "intent": "contact_human_agent", "style": "hinglish"}
+{"text": "kisi executive ko line pe lao", "intent": "contact_human_agent", "style": "hinglish"}
+{"text": "mujhe manager ya agent se baat karni hai", "intent": "contact_human_agent", "style": "hinglish"}
+{"text": "live agent chahiye abhi", "intent": "contact_human_agent", "style": "hinglish"}
+{"text": "I want to talk to a human", "intent": "contact_human_agent", "style": "english"}
+{"text": "connect me with an agent", "intent": "contact_human_agent", "style": "english"}
+{"text": "can a person help me instead of this chat", "intent": "contact_human_agent", "style": "english"}
+{"text": "put me through to a representative", "intent": "contact_human_agent", "style": "english"}
+{"text": "account banana hai mujhe", "intent": "create_account", "style": "hinglish"}
+{"text": "naya id kaise banaye", "intent": "create_account", "style": "hinglish"}
+{"text": "sign up kaha se kare", "intent": "create_account", "style": "hinglish"}
+{"text": "mujhe register karna hai pehli baar", "intent": "create_account", "style": "hinglish"}
+{"text": "new user hu, account chahiye", "intent": "create_account", "style": "hinglish"}
+{"text": "khata kaise khole aapke yaha", "intent": "create_account", "style": "hinglish"}
+{"text": "I want to open an account", "intent": "create_account", "style": "english"}
+{"text": "create a new account for me", "intent": "create_account", "style": "english"}
+{"text": "how can I register as a new customer", "intent": "create_account", "style": "english"}
+{"text": "set up a profile for me", "intent": "create_account", "style": "english"}
+{"text": "account delete kar do", "intent": "delete_account", "style": "hinglish"}
+{"text": "meri id hatani hai", "intent": "delete_account", "style": "hinglish"}
+{"text": "mera khata mita do", "intent": "delete_account", "style": "hinglish"}
+{"text": "ab account nahi rakhna, delete karo", "intent": "delete_account", "style": "hinglish"}
+{"text": "profile delete kaise kare", "intent": "delete_account", "style": "hinglish"}
+{"text": "mera data aur account hata dijiye", "intent": "delete_account", "style": "hinglish"}
+{"text": "delete my account", "intent": "delete_account", "style": "english"}
+{"text": "close my account for good", "intent": "delete_account", "style": "english"}
+{"text": "I want my profile gone", "intent": "delete_account", "style": "english"}
+{"text": "how to remove my account", "intent": "delete_account", "style": "english"}
+{"text": "delivery ke options batao", "intent": "delivery_options", "style": "hinglish"}
+{"text": "same day delivery milti hai?", "intent": "delivery_options", "style": "hinglish"}
+{"text": "store se pickup kar sakte hain kya", "intent": "delivery_options", "style": "hinglish"}
+{"text": "express shipping available hai?", "intent": "delivery_options", "style": "hinglish"}
+{"text": "kis tarah se bhejte ho saman", "intent": "delivery_options", "style": "hinglish"}
+{"text": "raat me delivery hoti hai kya", "intent": "delivery_options", "style": "hinglish"}
+{"text": "what shipping methods do you have", "intent": "delivery_options", "style": "english"}
+{"text": "is next day delivery possible", "intent": "delivery_options", "style": "english"}
+{"text": "can I choose express delivery", "intent": "delivery_options", "style": "english"}
+{"text": "which delivery choices are there", "intent": "delivery_options", "style": "english"}
+{"text": "delivery me kitne din lagenge", "intent": "delivery_period", "style": "hinglish"}
+{"text": "order kab tak pahuchega agar aaj karu", "intent": "delivery_period", "style": "hinglish"}
+{"text": "kitna time lagta hai saman aane me", "intent": "delivery_period", "style": "hinglish"}
+{"text": "Delhi me kitne din me delivery hoti hai", "intent": "delivery_period", "style": "hinglish"}
+{"text": "normal delivery kitne din ki hai", "intent": "delivery_period", "style": "hinglish"}
+{"text": "kal tak aa jayega kya agar abhi order karu", "intent": "delivery_period", "style": "hinglish"}
+{"text": "how many days does delivery take", "intent": "delivery_period", "style": "english"}
+{"text": "what is the usual delivery time", "intent": "delivery_period", "style": "english"}
+{"text": "how soon do orders arrive", "intent": "delivery_period", "style": "english"}
+{"text": "estimated shipping time to Pune", "intent": "delivery_period", "style": "english"}
+{"text": "account me email badalna hai", "intent": "edit_account", "style": "hinglish"}
+{"text": "mobile number update karna hai profile me", "intent": "edit_account", "style": "hinglish"}
+{"text": "mera naam theek karo account me", "intent": "edit_account", "style": "hinglish"}
+{"text": "account ki jankari change karni hai", "intent": "edit_account", "style": "hinglish"}
+{"text": "date of birth galat hai profile me", "intent": "edit_account", "style": "hinglish"}
+{"text": "profile edit kaise kare", "intent": "edit_account", "style": "hinglish"}
+{"text": "update my account details", "intent": "edit_account", "style": "english"}
+{"text": "I need to correct my name on my account", "intent": "edit_account", "style": "english"}
+{"text": "change my phone number on file", "intent": "edit_account", "style": "english"}
+{"text": "edit my personal information", "intent": "edit_account", "style": "english"}
+{"text": "bill bhej do email pe", "intent": "get_invoice", "style": "hinglish"}
+{"text": "invoice ki pdf chahiye", "intent": "get_invoice", "style": "hinglish"}
+{"text": "GST invoice kaise milega", "intent": "get_invoice", "style": "hinglish"}
+{"text": "bill download kaha se kare", "intent": "get_invoice", "style": "hinglish"}
+{"text": "mujhe pakka bill chahiye", "intent": "get_invoice", "style": "hinglish"}
+{"text": "order ka invoice bhejiye", "intent": "get_invoice", "style": "hinglish"}
+{"text": "send me my invoice", "intent": "get_invoice", "style": "english"}
+{"text": "download the bill for my order", "intent": "get_invoice", "style": "english"}
+{"text": "I need the invoice for my expense claim", "intent": "get_invoice", "style": "english"}
+{"text": "email me a copy of the bill", "intent": "get_invoice", "style": "english"}
+{"text": "paisa wapas karo", "intent": "get_refund", "style": "hinglish"}
+{"text": "refund karna hai mujhe", "intent": "get_refund", "style": "hinglish"}
+{"text": "saman kharab nikla, paise lautao", "intent": "get_refund", "style": "hinglish"}
+{"text": "product pasand nahi aaya, refund do", "intent": "get_refund", "style": "hinglish"}
+{"text": "mera paisa return karo", "intent": "get_refund", "style": "hinglish"}
+{"text": "galat item aaya, refund chahiye", "intent": "get_refund", "style": "hinglish"}
+{"text": "I want a refund", "intent": "get_refund", "style": "english"}
+{"text": "give me my money back, it doesnt work", "intent": "get_refund", "style": "english"}
+{"text": "requesting a refund for a faulty item", "intent": "get_refund", "style": "english"}
+{"text": "refund me for the wrong product", "intent": "get_refund", "style": "english"}
+{"text": "newsletter subscribe karna hai", "intent": "newsletter_subscription", "style": "hinglish"}
+{"text": "email offers bhejna band karo", "intent": "newsletter_subscription", "style": "hinglish"}
+{"text": "roz ke mail se pareshan hu, unsubscribe karo", "intent": "newsletter_subscription", "style": "hinglish"}
+{"text": "newsletter se naam hatao", "intent": "newsletter_subscription", "style": "hinglish"}
+{"text": "mujhe offers ke mail chahiye", "intent": "newsletter_subscription", "style": "hinglish"}
+{"text": "subscription mail kaise band kare", "intent": "newsletter_subscription", "style": "hinglish"}
+{"text": "unsubscribe me from your emails", "intent": "newsletter_subscription", "style": "english"}
+{"text": "I want to get your newsletter", "intent": "newsletter_subscription", "style": "english"}
+{"text": "take me off the mailing list", "intent": "newsletter_subscription", "style": "english"}
+{"text": "subscribe me to offers", "intent": "newsletter_subscription", "style": "english"}
+{"text": "payment nahi ho raha", "intent": "payment_issue", "style": "hinglish"}
+{"text": "paisa kata par order confirm nahi hua", "intent": "payment_issue", "style": "hinglish"}
+{"text": "card decline ho gaya", "intent": "payment_issue", "style": "hinglish"}
+{"text": "transaction atak gaya hai", "intent": "payment_issue", "style": "hinglish"}
+{"text": "do baar paise kat gaye", "intent": "payment_issue", "style": "hinglish"}
+{"text": "upi payment fail dikha raha hai", "intent": "payment_issue", "style": "hinglish"}
+{"text": "my payment failed", "intent": "payment_issue", "style": "english"}
+{"text": "money was deducted but no order", "intent": "payment_issue", "style": "english"}
+{"text": "payment page hangs", "intent": "payment_issue", "style": "english"}
+{"text": "I was charged two times", "intent": "payment_issue", "style": "english"}
+{"text": "order karna hai mujhe", "intent": "place_order", "style": "hinglish"}
+{"text": "ye jacket mangwani hai", "intent": "place_order", "style": "hinglish"}
+{"text": "kuch kharidna hai kaise kare", "intent": "place_order", "style": "hinglish"}
+{"text": "ek headphone order kar do", "intent": "place_order", "style": "hinglish"}
+{"text": "saman kaise mangwaye", "intent": "place_order", "style": "hinglish"}
+{"text": "mere liye ye book order karo", "intent": "place_order", "style": "hinglish"}
+{"text": "I want to place an order", "intent": "place_order", "style": "english"}
+{"text": "help me buy these headphones", "intent": "place_order", "style": "english"}
+{"text": "order one pair of jeans for me", "intent": "place_order", "style": "english"}
+{"text": "how to order from your site", "intent": "place_order", "style": "english"}
+{"text": "password yaad nahi hai", "intent": "recover_password", "style": "hinglish"}
+{"text": "login password bhul gaya hu", "intent": "recover_password", "style": "hinglish"}
+{"text": "naya password kaise banaye", "intent": "recover_password", "style": "hinglish"}
+{"text": "pin reset karna hai", "intent": "recover_password", "style": "hinglish"}
+{"text": "password change link bhejo", "intent": "recover_password", "style": "hinglish"}
+{"text": "account khul nahi raha password galat bata raha", "intent": "recover_password", "style": "hinglish"}
+{"text": "I forgot my password", "intent": "recover_password", "style": "english"}
+{"text": "reset my password please", "intent": "recover_password", "style": "english"}
+{"text": "send me a password reset link", "intent": "recover_password", "style": "english"}
+{"text": "my pin doesnt work, need a new one", "intent": "recover_password", "style": "english"}
+{"text": "sign up nahi ho pa raha", "intent": "registration_problems", "style": "hinglish"}
+{"text": "register karte waqt problem aa rahi hai", "intent": "registration_problems", "style": "hinglish"}
+{"text": "account ban nahi raha", "intent": "registration_problems", "style": "hinglish"}
+{"text": "otp nahi aa raha signup me", "intent": "registration_problems", "style": "hinglish"}
+{"text": "registration page khul nahi raha", "intent": "registration_problems", "style": "hinglish"}
+{"text": "id banate time error dikhata hai", "intent": "registration_problems", "style": "hinglish"}
+{"text": "I cant register on your site", "intent": "registration_problems", "style": "english"}
+{"text": "sign up form is not working", "intent": "registration_problems", "style": "english"}
+{"text": "registration keeps failing", "intent": "registration_problems", "style": "english"}
+{"text": "error while creating my account", "intent": "registration_problems", "style": "english"}
+{"text": "review likhna hai", "intent": "review", "style": "hinglish"}
+{"text": "product ke bare me feedback dena hai", "intent": "review", "style": "hinglish"}
+{"text": "rating kaise de", "intent": "review", "style": "hinglish"}
+{"text": "apni rai deni hai saman ke bare me", "intent": "review", "style": "hinglish"}
+{"text": "5 star dena chahta hu", "intent": "review", "style": "hinglish"}
+{"text": "review kaha dale", "intent": "review", "style": "hinglish"}
+{"text": "I want to post a review", "intent": "review", "style": "english"}
+{"text": "leave a comment on the product", "intent": "review", "style": "english"}
+{"text": "how do I rate my purchase", "intent": "review", "style": "english"}
+{"text": "submit my feedback", "intent": "review", "style": "english"}
+{"text": "address add karna hai pehli baar", "intent": "set_up_shipping_address", "style": "hinglish"}
+{"text": "delivery address kaise dale", "intent": "set_up_shipping_address", "style": "hinglish"}
+{"text": "account me pata jodna hai", "intent": "set_up_shipping_address", "style": "hinglish"}
+{"text": "shipping address set karna hai", "intent": "set_up_shipping_address", "style": "hinglish"}
+{"text": "ek aur address save karna hai", "intent": "set_up_shipping_address", "style": "hinglish"}
+{"text": "mera pata daal do account me", "intent": "set_up_shipping_address", "style": "hinglish"}
+{"text": "add a shipping address", "intent": "set_up_shipping_address", "style": "english"}
+{"text": "set up my delivery address", "intent": "set_up_shipping_address", "style": "english"}
+{"text": "save my address in my account", "intent": "set_up_shipping_address", "style": "english"}
+{"text": "I need to enter a new delivery address", "intent": "set_up_shipping_address", "style": "english"}
+{"text": "doosri id se login karna hai", "intent": "switch_account", "style": "hinglish"}
+{"text": "account badalna hai", "intent": "switch_account", "style": "hinglish"}
+{"text": "ye bhai ka account hai mujhe mera kholna hai", "intent": "switch_account", "style": "hinglish"}
+{"text": "dusre khate pe kaise jaye", "intent": "switch_account", "style": "hinglish"}
+{"text": "do account hain, dusra kholo", "intent": "switch_account", "style": "hinglish"}
+{"text": "is id se nikal kar doosri me jana hai", "intent": "switch_account", "style": "hinglish"}
+{"text": "switch to my other account", "intent": "switch_account", "style": "english"}
+{"text": "I want to use a different account", "intent": "switch_account", "style": "english"}
+{"text": "change to my second profile", "intent": "switch_account", "style": "english"}
+{"text": "log me into my other profile", "intent": "switch_account", "style": "english"}
+{"text": "mera saman kaha hai", "intent": "track_order", "style": "hinglish"}
+{"text": "order kab aayega, track karna hai", "intent": "track_order", "style": "hinglish"}
+{"text": "parcel abhi kaha tak aaya", "intent": "track_order", "style": "hinglish"}
+{"text": "delivery status batao", "intent": "track_order", "style": "hinglish"}
+{"text": "order track kaise kare", "intent": "track_order", "style": "hinglish"}
+{"text": "courier kaha pahucha", "intent": "track_order", "style": "hinglish"}
+{"text": "track my order", "intent": "track_order", "style": "english"}
+{"text": "where is my package right now", "intent": "track_order", "style": "english"}
+{"text": "has my order shipped yet", "intent": "track_order", "style": "english"}
+{"text": "check the status of order 7712", "intent": "track_order", "style": "english"}
+{"text": "refund ka status kya hai", "intent": "track_refund", "style": "hinglish"}
+{"text": "paise wapas kab aayenge", "intent": "track_refund", "style": "hinglish"}
+{"text": "refund abhi tak nahi mila", "intent": "track_refund", "style": "hinglish"}
+{"text": "refund process hua ki nahi", "intent": "track_refund", "style": "hinglish"}
+{"text": "return kar diya par paisa nahi aaya", "intent": "track_refund", "style": "hinglish"}
+{"text": "mera refund kab credit hoga", "intent": "track_refund", "style": "hinglish"}
+{"text": "check my refund status", "intent": "track_refund", "style": "english"}
+{"text": "when will my refund arrive", "intent": "track_refund", "style": "english"}
+{"text": "my refund hasnt come yet", "intent": "track_refund", "style": "english"}
+{"text": "is my refund processed", "intent": "track_refund", "style": "english"}

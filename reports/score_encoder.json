@@ -12,8 +12,8 @@
    ],
    "macro_f1": 1.0,
    "invalid": 0,
-   "p50_ms": 29.95,
-   "p95_ms": 36.02,
+   "p50_ms": 27.78,
+   "p95_ms": 36.44,
    "in_tokens": 0,
    "out_tokens": 0
   },
@@ -27,8 +27,23 @@
    ],
    "macro_f1": 0.565,
    "invalid": 0,
-   "p50_ms": 27.57,
-   "p95_ms": 35.63,
+   "p50_ms": 27.79,
+   "p95_ms": 32.88,
+   "in_tokens": 0,
+   "out_tokens": 0
+  },
+  "messy_test_v2": {
+   "n": 108,
+   "correct": 54,
+   "accuracy": 0.5,
+   "ci95": [
+    0.407,
+    0.593
+   ],
+   "macro_f1": 0.4837,
+   "invalid": 0,
+   "p50_ms": 22.27,
+   "p95_ms": 28.84,
    "in_tokens": 0,
    "out_tokens": 0
   }

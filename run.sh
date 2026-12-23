@@ -13,8 +13,11 @@ pip install -q -r requirements.txt
 [ -f data/train.jsonl ] || python prepare_data.py
 python -m pytest -q tests
 python evaluate.py tfidf
+python evaluate.py tfidf_casual
 [ -f adapter_encoder/adapter_config.json ] || python train_encoder.py
 python evaluate.py encoder
+[ -f adapter_encoder_casual/adapter_config.json ] || python train_encoder.py --casual --out adapter_encoder_casual
+python evaluate.py encoder_casual
 python evaluate.py base
 [ -f adapter/adapter_config.json ] || python train_lora.py
 python evaluate.py lora

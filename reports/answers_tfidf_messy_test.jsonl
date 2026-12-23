@@ -1,108 +1,108 @@
-{"text": "pls stop my order, I bought the wrong size", "intent": "cancel_order", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.951, "in_tokens": 0, "out_tokens": 0}
-{"text": "order cancel karna hai abhi", "intent": "cancel_order", "style": "hinglish", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.515, "in_tokens": 0, "out_tokens": 0}
-{"text": "dont ship it, I changed my mind", "intent": "cancel_order", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.436, "in_tokens": 0, "out_tokens": 0}
-{"text": "galti se order ho gaya, band kar do", "intent": "cancel_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.34, "in_tokens": 0, "out_tokens": 0}
-{"text": "can I swap the blue shirt for a black one, order isnt shipped yet", "intent": "change_order", "style": "english", "pred": "change_order", "reply": "change_order", "ms": 1.447, "in_tokens": 0, "out_tokens": 0}
-{"text": "order me ek item aur add karna hai", "intent": "change_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.435, "in_tokens": 0, "out_tokens": 0}
-{"text": "I put 2 instead of 1, make it one piece", "intent": "change_order", "style": "english", "pred": "complaint", "reply": "complaint", "ms": 1.431, "in_tokens": 0, "out_tokens": 0}
-{"text": "size M ki jagah L kar do order me", "intent": "change_order", "style": "hinglish", "pred": "track_order", "reply": "track_order", "ms": 1.384, "in_tokens": 0, "out_tokens": 0}
-{"text": "im moving house, send the parcel to my new place instead", "intent": "change_shipping_address", "style": "english", "pred": "delivery_period", "reply": "delivery_period", "ms": 1.89, "in_tokens": 0, "out_tokens": 0}
-{"text": "delivery ka pata badalna hai", "intent": "change_shipping_address", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.863, "in_tokens": 0, "out_tokens": 0}
-{"text": "wrong flat number on my order, how do I correct it", "intent": "change_shipping_address", "style": "english", "pred": "edit_account", "reply": "edit_account", "ms": 1.347, "in_tokens": 0, "out_tokens": 0}
-{"text": "address galat daal diya, office wala kar do", "intent": "change_shipping_address", "style": "hinglish", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.42, "in_tokens": 0, "out_tokens": 0}
-{"text": "will you charge me anything if I cancel", "intent": "check_cancellation_fee", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.373, "in_tokens": 0, "out_tokens": 0}
-{"text": "cancel karne par paise katenge kya?", "intent": "check_cancellation_fee", "style": "hinglish", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.439, "in_tokens": 0, "out_tokens": 0}
-{"text": "is cancelling free or is there a penalty", "intent": "check_cancellation_fee", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.578, "in_tokens": 0, "out_tokens": 0}
-{"text": "cancellation charge kitna hai", "intent": "check_cancellation_fee", "style": "hinglish", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 1.427, "in_tokens": 0, "out_tokens": 0}
-{"text": "want to look at the bill from last month", "intent": "check_invoice", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.353, "in_tokens": 0, "out_tokens": 0}
-{"text": "mera bill dekhna hai kitne ka tha", "intent": "check_invoice", "style": "hinglish", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.389, "in_tokens": 0, "out_tokens": 0}
-{"text": "where can I view my invoices", "intent": "check_invoice", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.322, "in_tokens": 0, "out_tokens": 0}
-{"text": "bill me kya kya laga hai dikhao", "intent": "check_invoice", "style": "hinglish", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.407, "in_tokens": 0, "out_tokens": 0}
-{"text": "do you take UPI", "intent": "check_payment_methods", "style": "english", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 1.35, "in_tokens": 0, "out_tokens": 0}
-{"text": "COD milega kya?", "intent": "check_payment_methods", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.246, "in_tokens": 0, "out_tokens": 0}
-{"text": "can I pay by amex or only visa", "intent": "check_payment_methods", "style": "english", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 1.403, "in_tokens": 0, "out_tokens": 0}
-{"text": "paytm se payment hota hai?", "intent": "check_payment_methods", "style": "hinglish", "pred": "payment_issue", "reply": "payment_issue", "ms": 1.217, "in_tokens": 0, "out_tokens": 0}
-{"text": "within how many days can I ask for my money back", "intent": "check_refund_policy", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.418, "in_tokens": 0, "out_tokens": 0}
-{"text": "refund ke rules kya hain", "intent": "check_refund_policy", "style": "hinglish", "pred": "get_refund", "reply": "get_refund", "ms": 1.283, "in_tokens": 0, "out_tokens": 0}
-{"text": "do you refund items bought on sale", "intent": "check_refund_policy", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.369, "in_tokens": 0, "out_tokens": 0}
-{"text": "kis kis case me refund milta hai", "intent": "check_refund_policy", "style": "hinglish", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 1.424, "in_tokens": 0, "out_tokens": 0}
-{"text": "this is the third time you sent a broken box, pathetic", "intent": "complaint", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.311, "in_tokens": 0, "out_tokens": 0}
-{"text": "bahut kharab service hai, shikayat darj karo", "intent": "complaint", "style": "hinglish", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.419, "in_tokens": 0, "out_tokens": 0}
-{"text": "I want to report rude behaviour by your delivery guy", "intent": "complaint", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.306, "in_tokens": 0, "out_tokens": 0}
-{"text": "aap logo ne mera time waste kiya, complaint likho", "intent": "complaint", "style": "hinglish", "pred": "complaint", "reply": "complaint", "ms": 1.409, "in_tokens": 0, "out_tokens": 0}
-{"text": "what number do I call for help", "intent": "contact_customer_service", "style": "english", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.511, "in_tokens": 0, "out_tokens": 0}
-{"text": "customer care ka number do", "intent": "contact_customer_service", "style": "hinglish", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.764, "in_tokens": 0, "out_tokens": 0}
-{"text": "what are your support hours", "intent": "contact_customer_service", "style": "english", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.458, "in_tokens": 0, "out_tokens": 0}
-{"text": "helpline kitne baje tak khuli hai", "intent": "contact_customer_service", "style": "hinglish", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.354, "in_tokens": 0, "out_tokens": 0}
-{"text": "stop the bot, give me a real person", "intent": "contact_human_agent", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.342, "in_tokens": 0, "out_tokens": 0}
-{"text": "kisi insaan se baat karao", "intent": "contact_human_agent", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.469, "in_tokens": 0, "out_tokens": 0}
-{"text": "transfer me to a live agent", "intent": "contact_human_agent", "style": "english", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.494, "in_tokens": 0, "out_tokens": 0}
-{"text": "mujhe bot nahi, agent chahiye", "intent": "contact_human_agent", "style": "hinglish", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.403, "in_tokens": 0, "out_tokens": 0}
-{"text": "how do I sign up", "intent": "create_account", "style": "english", "pred": "registration_problems", "reply": "registration_problems", "ms": 1.426, "in_tokens": 0, "out_tokens": 0}
-{"text": "naya account banana hai", "intent": "create_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.42, "in_tokens": 0, "out_tokens": 0}
-{"text": "I dont have a login yet, want to make one", "intent": "create_account", "style": "english", "pred": "complaint", "reply": "complaint", "ms": 1.408, "in_tokens": 0, "out_tokens": 0}
-{"text": "pehli baar aaya hu, account kaise khole", "intent": "create_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.345, "in_tokens": 0, "out_tokens": 0}
-{"text": "remove my profile permanently", "intent": "delete_account", "style": "english", "pred": "delete_account", "reply": "delete_account", "ms": 1.39, "in_tokens": 0, "out_tokens": 0}
-{"text": "mera account hamesha ke liye hata do", "intent": "delete_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.624, "in_tokens": 0, "out_tokens": 0}
-{"text": "I dont want an account with you anymore, erase it", "intent": "delete_account", "style": "english", "pred": "delete_account", "reply": "delete_account", "ms": 1.385, "in_tokens": 0, "out_tokens": 0}
-{"text": "account band karna hai", "intent": "delete_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.43, "in_tokens": 0, "out_tokens": 0}
-{"text": "do you have express or same day shipping", "intent": "delivery_options", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.3, "in_tokens": 0, "out_tokens": 0}
-{"text": "delivery ke kaun kaun se tarike hain", "intent": "delivery_options", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 3.037, "in_tokens": 0, "out_tokens": 0}
-{"text": "can I pick it up from a store instead of home delivery", "intent": "delivery_options", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.402, "in_tokens": 0, "out_tokens": 0}
-{"text": "fast delivery ka option hai kya", "intent": "delivery_options", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.764, "in_tokens": 0, "out_tokens": 0}
-{"text": "if I order today when will it reach me", "intent": "delivery_period", "style": "english", "pred": "track_order", "reply": "track_order", "ms": 1.603, "in_tokens": 0, "out_tokens": 0}
-{"text": "kitne din me aata hai saman", "intent": "delivery_period", "style": "hinglish", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.776, "in_tokens": 0, "out_tokens": 0}
-{"text": "how long does shipping usually take", "intent": "delivery_period", "style": "english", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 1.419, "in_tokens": 0, "out_tokens": 0}
-{"text": "Indore me delivery me kitna time lagta hai", "intent": "delivery_period", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.658, "in_tokens": 0, "out_tokens": 0}
-{"text": "need to update my phone number in my profile", "intent": "edit_account", "style": "english", "pred": "edit_account", "reply": "edit_account", "ms": 1.534, "in_tokens": 0, "out_tokens": 0}
-{"text": "profile me naam galat hai, theek karna hai", "intent": "edit_account", "style": "hinglish", "pred": "switch_account", "reply": "switch_account", "ms": 1.338, "in_tokens": 0, "out_tokens": 0}
-{"text": "change the email saved on my account", "intent": "edit_account", "style": "english", "pred": "edit_account", "reply": "edit_account", "ms": 1.334, "in_tokens": 0, "out_tokens": 0}
-{"text": "apni profile ki details badalni hai", "intent": "edit_account", "style": "hinglish", "pred": "edit_account", "reply": "edit_account", "ms": 1.329, "in_tokens": 0, "out_tokens": 0}
-{"text": "send me the GST bill on email", "intent": "get_invoice", "style": "english", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.342, "in_tokens": 0, "out_tokens": 0}
-{"text": "invoice download karna hai", "intent": "get_invoice", "style": "hinglish", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.554, "in_tokens": 0, "out_tokens": 0}
-{"text": "I need a pdf copy of my bill for office", "intent": "get_invoice", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.392, "in_tokens": 0, "out_tokens": 0}
-{"text": "bill ki copy bhej do", "intent": "get_invoice", "style": "hinglish", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.415, "in_tokens": 0, "out_tokens": 0}
-{"text": "the shoes dont fit, I want my money back", "intent": "get_refund", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.46, "in_tokens": 0, "out_tokens": 0}
-{"text": "paise wapas chahiye", "intent": "get_refund", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.867, "in_tokens": 0, "out_tokens": 0}
-{"text": "item came damaged, please return my money", "intent": "get_refund", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 2.124, "in_tokens": 0, "out_tokens": 0}
-{"text": "mujhe refund chahiye is order ka", "intent": "get_refund", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 2.128, "in_tokens": 0, "out_tokens": 0}
-{"text": "stop sending me weekly promo mails", "intent": "newsletter_subscription", "style": "english", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.374, "in_tokens": 0, "out_tokens": 0}
-{"text": "offers wale email band karo", "intent": "newsletter_subscription", "style": "hinglish", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.36, "in_tokens": 0, "out_tokens": 0}
-{"text": "sign me up for your newsletter", "intent": "newsletter_subscription", "style": "english", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.588, "in_tokens": 0, "out_tokens": 0}
-{"text": "mujhe aapki newsletter chahiye email pe", "intent": "newsletter_subscription", "style": "hinglish", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.689, "in_tokens": 0, "out_tokens": 0}
-{"text": "card keeps getting declined at checkout", "intent": "payment_issue", "style": "english", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.433, "in_tokens": 0, "out_tokens": 0}
-{"text": "paise kat gaye par order nahi hua", "intent": "payment_issue", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.468, "in_tokens": 0, "out_tokens": 0}
-{"text": "charged twice for the same thing", "intent": "payment_issue", "style": "english", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 1.315, "in_tokens": 0, "out_tokens": 0}
-{"text": "payment fail ho raha hai baar baar", "intent": "payment_issue", "style": "hinglish", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 1.392, "in_tokens": 0, "out_tokens": 0}
-{"text": "I want to buy the red kettle", "intent": "place_order", "style": "english", "pred": "place_order", "reply": "place_order", "ms": 1.299, "in_tokens": 0, "out_tokens": 0}
-{"text": "ye wala phone kharidna hai", "intent": "place_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.365, "in_tokens": 0, "out_tokens": 0}
-{"text": "how do I purchase something here", "intent": "place_order", "style": "english", "pred": "place_order", "reply": "place_order", "ms": 1.328, "in_tokens": 0, "out_tokens": 0}
-{"text": "mujhe do t-shirt mangwani hai", "intent": "place_order", "style": "hinglish", "pred": "place_order", "reply": "place_order", "ms": 1.665, "in_tokens": 0, "out_tokens": 0}
-{"text": "cant remember my password", "intent": "recover_password", "style": "english", "pred": "recover_password", "reply": "recover_password", "ms": 1.357, "in_tokens": 0, "out_tokens": 0}
-{"text": "password bhool gaya", "intent": "recover_password", "style": "hinglish", "pred": "recover_password", "reply": "recover_password", "ms": 1.43, "in_tokens": 0, "out_tokens": 0}
-{"text": "locked out, need a reset link for my pin", "intent": "recover_password", "style": "english", "pred": "recover_password", "reply": "recover_password", "ms": 1.399, "in_tokens": 0, "out_tokens": 0}
-{"text": "password reset kaise hoga", "intent": "recover_password", "style": "hinglish", "pred": "recover_password", "reply": "recover_password", "ms": 1.893, "in_tokens": 0, "out_tokens": 0}
-{"text": "signup page throws an error every time", "intent": "registration_problems", "style": "english", "pred": "registration_problems", "reply": "registration_problems", "ms": 1.357, "in_tokens": 0, "out_tokens": 0}
-{"text": "account banate waqt error aa raha hai", "intent": "registration_problems", "style": "hinglish", "pred": "create_account", "reply": "create_account", "ms": 1.495, "in_tokens": 0, "out_tokens": 0}
-{"text": "OTP never comes when I try to register", "intent": "registration_problems", "style": "english", "pred": "create_account", "reply": "create_account", "ms": 1.346, "in_tokens": 0, "out_tokens": 0}
-{"text": "register nahi ho raha, form atak jata hai", "intent": "registration_problems", "style": "hinglish", "pred": "create_account", "reply": "create_account", "ms": 1.595, "in_tokens": 0, "out_tokens": 0}
-{"text": "where do I leave feedback about the product", "intent": "review", "style": "english", "pred": "review", "reply": "review", "ms": 1.377, "in_tokens": 0, "out_tokens": 0}
-{"text": "product ko rating deni hai", "intent": "review", "style": "hinglish", "pred": "place_order", "reply": "place_order", "ms": 1.836, "in_tokens": 0, "out_tokens": 0}
-{"text": "I loved it, want to write a review", "intent": "review", "style": "english", "pred": "review", "reply": "review", "ms": 1.323, "in_tokens": 0, "out_tokens": 0}
-{"text": "apna feedback dena chahta hu", "intent": "review", "style": "hinglish", "pred": "review", "reply": "review", "ms": 1.42, "in_tokens": 0, "out_tokens": 0}
-{"text": "how do I add a delivery address for the first time", "intent": "set_up_shipping_address", "style": "english", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.344, "in_tokens": 0, "out_tokens": 0}
-{"text": "naya address add karna hai", "intent": "set_up_shipping_address", "style": "hinglish", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.371, "in_tokens": 0, "out_tokens": 0}
-{"text": "want to save a second address for my mom", "intent": "set_up_shipping_address", "style": "english", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.333, "in_tokens": 0, "out_tokens": 0}
-{"text": "address kaha dalte hain, abhi koi nahi hai", "intent": "set_up_shipping_address", "style": "hinglish", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.399, "in_tokens": 0, "out_tokens": 0}
-{"text": "im logged in on my brothers profile, want to use mine", "intent": "switch_account", "style": "english", "pred": "switch_account", "reply": "switch_account", "ms": 1.308, "in_tokens": 0, "out_tokens": 0}
-{"text": "dusre account me jana hai", "intent": "switch_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.601, "in_tokens": 0, "out_tokens": 0}
-{"text": "I have two accounts, how do I move to the other one", "intent": "switch_account", "style": "english", "pred": "switch_account", "reply": "switch_account", "ms": 1.445, "in_tokens": 0, "out_tokens": 0}
-{"text": "account switch kaise karu", "intent": "switch_account", "style": "hinglish", "pred": "switch_account", "reply": "switch_account", "ms": 1.441, "in_tokens": 0, "out_tokens": 0}
-{"text": "wheres my parcel", "intent": "track_order", "style": "english", "pred": "delivery_period", "reply": "delivery_period", "ms": 1.311, "in_tokens": 0, "out_tokens": 0}
-{"text": "mera order kaha pahucha", "intent": "track_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.409, "in_tokens": 0, "out_tokens": 0}
-{"text": "it says shipped 5 days ago, whats the status now", "intent": "track_order", "style": "english", "pred": "track_order", "reply": "track_order", "ms": 1.609, "in_tokens": 0, "out_tokens": 0}
-{"text": "order ka status batao", "intent": "track_order", "style": "hinglish", "pred": "track_order", "reply": "track_order", "ms": 1.329, "in_tokens": 0, "out_tokens": 0}
-{"text": "you approved my refund last week, still nothing in my bank", "intent": "track_refund", "style": "english", "pred": "track_refund", "reply": "track_refund", "ms": 1.553, "in_tokens": 0, "out_tokens": 0}
-{"text": "refund kab tak aayega, 5 din ho gaye", "intent": "track_refund", "style": "hinglish", "pred": "get_refund", "reply": "get_refund", "ms": 1.309, "in_tokens": 0, "out_tokens": 0}
-{"text": "whats the status of my refund", "intent": "track_refund", "style": "english", "pred": "track_refund", "reply": "track_refund", "ms": 1.484, "in_tokens": 0, "out_tokens": 0}
-{"text": "mera refund kaha atka hai", "intent": "track_refund", "style": "hinglish", "pred": "get_refund", "reply": "get_refund", "ms": 1.469, "in_tokens": 0, "out_tokens": 0}
+{"text": "pls stop my order, I bought the wrong size", "intent": "cancel_order", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.202, "in_tokens": 0, "out_tokens": 0}
+{"text": "order cancel karna hai abhi", "intent": "cancel_order", "style": "hinglish", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.081, "in_tokens": 0, "out_tokens": 0}
+{"text": "dont ship it, I changed my mind", "intent": "cancel_order", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.034, "in_tokens": 0, "out_tokens": 0}
+{"text": "galti se order ho gaya, band kar do", "intent": "cancel_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.078, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I swap the blue shirt for a black one, order isnt shipped yet", "intent": "change_order", "style": "english", "pred": "change_order", "reply": "change_order", "ms": 1.049, "in_tokens": 0, "out_tokens": 0}
+{"text": "order me ek item aur add karna hai", "intent": "change_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.022, "in_tokens": 0, "out_tokens": 0}
+{"text": "I put 2 instead of 1, make it one piece", "intent": "change_order", "style": "english", "pred": "complaint", "reply": "complaint", "ms": 1.095, "in_tokens": 0, "out_tokens": 0}
+{"text": "size M ki jagah L kar do order me", "intent": "change_order", "style": "hinglish", "pred": "track_order", "reply": "track_order", "ms": 1.074, "in_tokens": 0, "out_tokens": 0}
+{"text": "im moving house, send the parcel to my new place instead", "intent": "change_shipping_address", "style": "english", "pred": "delivery_period", "reply": "delivery_period", "ms": 1.505, "in_tokens": 0, "out_tokens": 0}
+{"text": "delivery ka pata badalna hai", "intent": "change_shipping_address", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.062, "in_tokens": 0, "out_tokens": 0}
+{"text": "wrong flat number on my order, how do I correct it", "intent": "change_shipping_address", "style": "english", "pred": "edit_account", "reply": "edit_account", "ms": 1.031, "in_tokens": 0, "out_tokens": 0}
+{"text": "address galat daal diya, office wala kar do", "intent": "change_shipping_address", "style": "hinglish", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.029, "in_tokens": 0, "out_tokens": 0}
+{"text": "will you charge me anything if I cancel", "intent": "check_cancellation_fee", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.082, "in_tokens": 0, "out_tokens": 0}
+{"text": "cancel karne par paise katenge kya?", "intent": "check_cancellation_fee", "style": "hinglish", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.043, "in_tokens": 0, "out_tokens": 0}
+{"text": "is cancelling free or is there a penalty", "intent": "check_cancellation_fee", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.041, "in_tokens": 0, "out_tokens": 0}
+{"text": "cancellation charge kitna hai", "intent": "check_cancellation_fee", "style": "hinglish", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 1.118, "in_tokens": 0, "out_tokens": 0}
+{"text": "want to look at the bill from last month", "intent": "check_invoice", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.042, "in_tokens": 0, "out_tokens": 0}
+{"text": "mera bill dekhna hai kitne ka tha", "intent": "check_invoice", "style": "hinglish", "pred": "check_invoice", "reply": "check_invoice", "ms": 0.995, "in_tokens": 0, "out_tokens": 0}
+{"text": "where can I view my invoices", "intent": "check_invoice", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.056, "in_tokens": 0, "out_tokens": 0}
+{"text": "bill me kya kya laga hai dikhao", "intent": "check_invoice", "style": "hinglish", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.025, "in_tokens": 0, "out_tokens": 0}
+{"text": "do you take UPI", "intent": "check_payment_methods", "style": "english", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 0.996, "in_tokens": 0, "out_tokens": 0}
+{"text": "COD milega kya?", "intent": "check_payment_methods", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 0.987, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I pay by amex or only visa", "intent": "check_payment_methods", "style": "english", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 1.034, "in_tokens": 0, "out_tokens": 0}
+{"text": "paytm se payment hota hai?", "intent": "check_payment_methods", "style": "hinglish", "pred": "payment_issue", "reply": "payment_issue", "ms": 1.028, "in_tokens": 0, "out_tokens": 0}
+{"text": "within how many days can I ask for my money back", "intent": "check_refund_policy", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.044, "in_tokens": 0, "out_tokens": 0}
+{"text": "refund ke rules kya hain", "intent": "check_refund_policy", "style": "hinglish", "pred": "get_refund", "reply": "get_refund", "ms": 1.04, "in_tokens": 0, "out_tokens": 0}
+{"text": "do you refund items bought on sale", "intent": "check_refund_policy", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.036, "in_tokens": 0, "out_tokens": 0}
+{"text": "kis kis case me refund milta hai", "intent": "check_refund_policy", "style": "hinglish", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 0.997, "in_tokens": 0, "out_tokens": 0}
+{"text": "this is the third time you sent a broken box, pathetic", "intent": "complaint", "style": "english", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.045, "in_tokens": 0, "out_tokens": 0}
+{"text": "bahut kharab service hai, shikayat darj karo", "intent": "complaint", "style": "hinglish", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.044, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want to report rude behaviour by your delivery guy", "intent": "complaint", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.117, "in_tokens": 0, "out_tokens": 0}
+{"text": "aap logo ne mera time waste kiya, complaint likho", "intent": "complaint", "style": "hinglish", "pred": "complaint", "reply": "complaint", "ms": 1.04, "in_tokens": 0, "out_tokens": 0}
+{"text": "what number do I call for help", "intent": "contact_customer_service", "style": "english", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.06, "in_tokens": 0, "out_tokens": 0}
+{"text": "customer care ka number do", "intent": "contact_customer_service", "style": "hinglish", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.007, "in_tokens": 0, "out_tokens": 0}
+{"text": "what are your support hours", "intent": "contact_customer_service", "style": "english", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.021, "in_tokens": 0, "out_tokens": 0}
+{"text": "helpline kitne baje tak khuli hai", "intent": "contact_customer_service", "style": "hinglish", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.019, "in_tokens": 0, "out_tokens": 0}
+{"text": "stop the bot, give me a real person", "intent": "contact_human_agent", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.07, "in_tokens": 0, "out_tokens": 0}
+{"text": "kisi insaan se baat karao", "intent": "contact_human_agent", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.291, "in_tokens": 0, "out_tokens": 0}
+{"text": "transfer me to a live agent", "intent": "contact_human_agent", "style": "english", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.038, "in_tokens": 0, "out_tokens": 0}
+{"text": "mujhe bot nahi, agent chahiye", "intent": "contact_human_agent", "style": "hinglish", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.11, "in_tokens": 0, "out_tokens": 0}
+{"text": "how do I sign up", "intent": "create_account", "style": "english", "pred": "registration_problems", "reply": "registration_problems", "ms": 0.994, "in_tokens": 0, "out_tokens": 0}
+{"text": "naya account banana hai", "intent": "create_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.017, "in_tokens": 0, "out_tokens": 0}
+{"text": "I dont have a login yet, want to make one", "intent": "create_account", "style": "english", "pred": "complaint", "reply": "complaint", "ms": 1.09, "in_tokens": 0, "out_tokens": 0}
+{"text": "pehli baar aaya hu, account kaise khole", "intent": "create_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.024, "in_tokens": 0, "out_tokens": 0}
+{"text": "remove my profile permanently", "intent": "delete_account", "style": "english", "pred": "delete_account", "reply": "delete_account", "ms": 1.039, "in_tokens": 0, "out_tokens": 0}
+{"text": "mera account hamesha ke liye hata do", "intent": "delete_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.066, "in_tokens": 0, "out_tokens": 0}
+{"text": "I dont want an account with you anymore, erase it", "intent": "delete_account", "style": "english", "pred": "delete_account", "reply": "delete_account", "ms": 1.034, "in_tokens": 0, "out_tokens": 0}
+{"text": "account band karna hai", "intent": "delete_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 1.07, "in_tokens": 0, "out_tokens": 0}
+{"text": "do you have express or same day shipping", "intent": "delivery_options", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.207, "in_tokens": 0, "out_tokens": 0}
+{"text": "delivery ke kaun kaun se tarike hain", "intent": "delivery_options", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.045, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I pick it up from a store instead of home delivery", "intent": "delivery_options", "style": "english", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.033, "in_tokens": 0, "out_tokens": 0}
+{"text": "fast delivery ka option hai kya", "intent": "delivery_options", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.036, "in_tokens": 0, "out_tokens": 0}
+{"text": "if I order today when will it reach me", "intent": "delivery_period", "style": "english", "pred": "track_order", "reply": "track_order", "ms": 1.029, "in_tokens": 0, "out_tokens": 0}
+{"text": "kitne din me aata hai saman", "intent": "delivery_period", "style": "hinglish", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 0.989, "in_tokens": 0, "out_tokens": 0}
+{"text": "how long does shipping usually take", "intent": "delivery_period", "style": "english", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 1.032, "in_tokens": 0, "out_tokens": 0}
+{"text": "Indore me delivery me kitna time lagta hai", "intent": "delivery_period", "style": "hinglish", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.011, "in_tokens": 0, "out_tokens": 0}
+{"text": "need to update my phone number in my profile", "intent": "edit_account", "style": "english", "pred": "edit_account", "reply": "edit_account", "ms": 1.014, "in_tokens": 0, "out_tokens": 0}
+{"text": "profile me naam galat hai, theek karna hai", "intent": "edit_account", "style": "hinglish", "pred": "switch_account", "reply": "switch_account", "ms": 1.082, "in_tokens": 0, "out_tokens": 0}
+{"text": "change the email saved on my account", "intent": "edit_account", "style": "english", "pred": "edit_account", "reply": "edit_account", "ms": 1.003, "in_tokens": 0, "out_tokens": 0}
+{"text": "apni profile ki details badalni hai", "intent": "edit_account", "style": "hinglish", "pred": "edit_account", "reply": "edit_account", "ms": 1.055, "in_tokens": 0, "out_tokens": 0}
+{"text": "send me the GST bill on email", "intent": "get_invoice", "style": "english", "pred": "get_invoice", "reply": "get_invoice", "ms": 0.982, "in_tokens": 0, "out_tokens": 0}
+{"text": "invoice download karna hai", "intent": "get_invoice", "style": "hinglish", "pred": "get_invoice", "reply": "get_invoice", "ms": 0.989, "in_tokens": 0, "out_tokens": 0}
+{"text": "I need a pdf copy of my bill for office", "intent": "get_invoice", "style": "english", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.07, "in_tokens": 0, "out_tokens": 0}
+{"text": "bill ki copy bhej do", "intent": "get_invoice", "style": "hinglish", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.008, "in_tokens": 0, "out_tokens": 0}
+{"text": "the shoes dont fit, I want my money back", "intent": "get_refund", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.067, "in_tokens": 0, "out_tokens": 0}
+{"text": "paise wapas chahiye", "intent": "get_refund", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.051, "in_tokens": 0, "out_tokens": 0}
+{"text": "item came damaged, please return my money", "intent": "get_refund", "style": "english", "pred": "get_refund", "reply": "get_refund", "ms": 1.015, "in_tokens": 0, "out_tokens": 0}
+{"text": "mujhe refund chahiye is order ka", "intent": "get_refund", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.015, "in_tokens": 0, "out_tokens": 0}
+{"text": "stop sending me weekly promo mails", "intent": "newsletter_subscription", "style": "english", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.15, "in_tokens": 0, "out_tokens": 0}
+{"text": "offers wale email band karo", "intent": "newsletter_subscription", "style": "hinglish", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.034, "in_tokens": 0, "out_tokens": 0}
+{"text": "sign me up for your newsletter", "intent": "newsletter_subscription", "style": "english", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.008, "in_tokens": 0, "out_tokens": 0}
+{"text": "mujhe aapki newsletter chahiye email pe", "intent": "newsletter_subscription", "style": "hinglish", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.039, "in_tokens": 0, "out_tokens": 0}
+{"text": "card keeps getting declined at checkout", "intent": "payment_issue", "style": "english", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.029, "in_tokens": 0, "out_tokens": 0}
+{"text": "paise kat gaye par order nahi hua", "intent": "payment_issue", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 0.957, "in_tokens": 0, "out_tokens": 0}
+{"text": "charged twice for the same thing", "intent": "payment_issue", "style": "english", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 1.023, "in_tokens": 0, "out_tokens": 0}
+{"text": "payment fail ho raha hai baar baar", "intent": "payment_issue", "style": "hinglish", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 0.98, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want to buy the red kettle", "intent": "place_order", "style": "english", "pred": "place_order", "reply": "place_order", "ms": 1.072, "in_tokens": 0, "out_tokens": 0}
+{"text": "ye wala phone kharidna hai", "intent": "place_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.002, "in_tokens": 0, "out_tokens": 0}
+{"text": "how do I purchase something here", "intent": "place_order", "style": "english", "pred": "place_order", "reply": "place_order", "ms": 1.038, "in_tokens": 0, "out_tokens": 0}
+{"text": "mujhe do t-shirt mangwani hai", "intent": "place_order", "style": "hinglish", "pred": "place_order", "reply": "place_order", "ms": 1.143, "in_tokens": 0, "out_tokens": 0}
+{"text": "cant remember my password", "intent": "recover_password", "style": "english", "pred": "recover_password", "reply": "recover_password", "ms": 1.027, "in_tokens": 0, "out_tokens": 0}
+{"text": "password bhool gaya", "intent": "recover_password", "style": "hinglish", "pred": "recover_password", "reply": "recover_password", "ms": 0.996, "in_tokens": 0, "out_tokens": 0}
+{"text": "locked out, need a reset link for my pin", "intent": "recover_password", "style": "english", "pred": "recover_password", "reply": "recover_password", "ms": 1.063, "in_tokens": 0, "out_tokens": 0}
+{"text": "password reset kaise hoga", "intent": "recover_password", "style": "hinglish", "pred": "recover_password", "reply": "recover_password", "ms": 1.413, "in_tokens": 0, "out_tokens": 0}
+{"text": "signup page throws an error every time", "intent": "registration_problems", "style": "english", "pred": "registration_problems", "reply": "registration_problems", "ms": 1.078, "in_tokens": 0, "out_tokens": 0}
+{"text": "account banate waqt error aa raha hai", "intent": "registration_problems", "style": "hinglish", "pred": "create_account", "reply": "create_account", "ms": 1.015, "in_tokens": 0, "out_tokens": 0}
+{"text": "OTP never comes when I try to register", "intent": "registration_problems", "style": "english", "pred": "create_account", "reply": "create_account", "ms": 1.027, "in_tokens": 0, "out_tokens": 0}
+{"text": "register nahi ho raha, form atak jata hai", "intent": "registration_problems", "style": "hinglish", "pred": "create_account", "reply": "create_account", "ms": 1.046, "in_tokens": 0, "out_tokens": 0}
+{"text": "where do I leave feedback about the product", "intent": "review", "style": "english", "pred": "review", "reply": "review", "ms": 1.073, "in_tokens": 0, "out_tokens": 0}
+{"text": "product ko rating deni hai", "intent": "review", "style": "hinglish", "pred": "place_order", "reply": "place_order", "ms": 0.992, "in_tokens": 0, "out_tokens": 0}
+{"text": "I loved it, want to write a review", "intent": "review", "style": "english", "pred": "review", "reply": "review", "ms": 1.045, "in_tokens": 0, "out_tokens": 0}
+{"text": "apna feedback dena chahta hu", "intent": "review", "style": "hinglish", "pred": "review", "reply": "review", "ms": 1.005, "in_tokens": 0, "out_tokens": 0}
+{"text": "how do I add a delivery address for the first time", "intent": "set_up_shipping_address", "style": "english", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.12, "in_tokens": 0, "out_tokens": 0}
+{"text": "naya address add karna hai", "intent": "set_up_shipping_address", "style": "hinglish", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.024, "in_tokens": 0, "out_tokens": 0}
+{"text": "want to save a second address for my mom", "intent": "set_up_shipping_address", "style": "english", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.038, "in_tokens": 0, "out_tokens": 0}
+{"text": "address kaha dalte hain, abhi koi nahi hai", "intent": "set_up_shipping_address", "style": "hinglish", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.085, "in_tokens": 0, "out_tokens": 0}
+{"text": "im logged in on my brothers profile, want to use mine", "intent": "switch_account", "style": "english", "pred": "switch_account", "reply": "switch_account", "ms": 1.065, "in_tokens": 0, "out_tokens": 0}
+{"text": "dusre account me jana hai", "intent": "switch_account", "style": "hinglish", "pred": "delete_account", "reply": "delete_account", "ms": 0.999, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have two accounts, how do I move to the other one", "intent": "switch_account", "style": "english", "pred": "switch_account", "reply": "switch_account", "ms": 1.075, "in_tokens": 0, "out_tokens": 0}
+{"text": "account switch kaise karu", "intent": "switch_account", "style": "hinglish", "pred": "switch_account", "reply": "switch_account", "ms": 1.005, "in_tokens": 0, "out_tokens": 0}
+{"text": "wheres my parcel", "intent": "track_order", "style": "english", "pred": "delivery_period", "reply": "delivery_period", "ms": 1.072, "in_tokens": 0, "out_tokens": 0}
+{"text": "mera order kaha pahucha", "intent": "track_order", "style": "hinglish", "pred": "change_order", "reply": "change_order", "ms": 1.001, "in_tokens": 0, "out_tokens": 0}
+{"text": "it says shipped 5 days ago, whats the status now", "intent": "track_order", "style": "english", "pred": "track_order", "reply": "track_order", "ms": 1.056, "in_tokens": 0, "out_tokens": 0}
+{"text": "order ka status batao", "intent": "track_order", "style": "hinglish", "pred": "track_order", "reply": "track_order", "ms": 1.032, "in_tokens": 0, "out_tokens": 0}
+{"text": "you approved my refund last week, still nothing in my bank", "intent": "track_refund", "style": "english", "pred": "track_refund", "reply": "track_refund", "ms": 1.049, "in_tokens": 0, "out_tokens": 0}
+{"text": "refund kab tak aayega, 5 din ho gaye", "intent": "track_refund", "style": "hinglish", "pred": "get_refund", "reply": "get_refund", "ms": 1.064, "in_tokens": 0, "out_tokens": 0}
+{"text": "whats the status of my refund", "intent": "track_refund", "style": "english", "pred": "track_refund", "reply": "track_refund", "ms": 1.147, "in_tokens": 0, "out_tokens": 0}
+{"text": "mera refund kaha atka hai", "intent": "track_refund", "style": "hinglish", "pred": "get_refund", "reply": "get_refund", "ms": 1.068, "in_tokens": 0, "out_tokens": 0}

@@ -9,18 +9,19 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import evaluate  # noqa: E402
-from common import DATA, labels, parse, read_jsonl, score  # noqa: E402
+from common import DATA, REPORTS, SETS, labels, parse, read_jsonl, score  # noqa: E402
 from prepare_data import key  # noqa: E402
 
 
 def test_no_ticket_wording_is_shared_between_train_and_tests():
-    train = {key(r["text"]) for r in read_jsonl(DATA / "train.jsonl") + read_jsonl(DATA / "dev.jsonl")}
-    for name in ("bitext_test", "messy_test"):
+    files = ("train", "dev", "train_casual")
+    train = {key(r["text"]) for f in files for r in read_jsonl(DATA / f"{f}.jsonl")}
+    for name in SETS:
         assert not train & {key(r["text"]) for r in read_jsonl(DATA / f"{name}.jsonl")}
 
 
 def test_every_intent_is_in_every_file():
-    for name in ("train", "dev", "bitext_test", "messy_test"):
+    for name in ("train", "dev", "train_casual", *SETS):
         assert {r["intent"] for r in read_jsonl(DATA / f"{name}.jsonl")} == set(labels())
 
 
@@ -68,3 +69,10 @@ def test_gemini_reply_tokens_and_retry(monkeypatch):
     got = evaluate.with_retry(evaluate.gemini("m"), "where is it")
     assert (got["reply"], got["in_tokens"], got["out_tokens"], len(calls)) == ("track_order", 150, 10, 2)
     assert "test" not in calls[0].full_url      # the key stays out of the address
+
+
+def test_saved_scores_match_the_saved_answers():
+    for path in REPORTS.glob("score_*.json"):
+        report = json.loads(path.read_text())
+        for name, saved in report["sets"].items():
+            assert score(read_jsonl(REPORTS / f"answers_{report['system']}_{name}.jsonl")) == saved

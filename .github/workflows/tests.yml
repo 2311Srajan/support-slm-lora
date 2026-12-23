@@ -1,0 +1,18 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - run: python evaluate.py tfidf_casual
+      - run: python evaluate.py encoder_casual
+      - name: Fail if the fine-tuned model gets worse
+        run: |
+          python -c "import json; s = json.load(open('reports/score_encoder_casual.json'))['sets']; n = s['messy_test_v2']['correct']; print(n); assert n >= 83"

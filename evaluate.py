@@ -6,14 +6,14 @@ import time
 import urllib.error
 import urllib.request
 
-from common import DATA, REPORTS, ROOT, SETS, labels, messages, parse, read_jsonl, score, system_prompt, write_jsonl
+from common import DATA, REPORTS, ROOT, SETS, labels, messages, parse, read_jsonl, score, system_prompt, training_rows, write_jsonl
 
 
-def tfidf():
+def tfidf(casual=False):
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.linear_model import LogisticRegression
     from sklearn.pipeline import make_pipeline, make_union
-    train = read_jsonl(DATA / "train.jsonl")
+    train = training_rows(casual)
     model = make_pipeline(
         make_union(TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True),
                    TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True)),
@@ -106,7 +106,7 @@ def with_retry(ask, text, tries=6):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("system", choices=["tfidf", "encoder", "base", "lora", "gemini"])
+    ap.add_argument("system", choices=["tfidf", "tfidf_casual", "encoder", "encoder_casual", "base", "lora", "gemini"])
     ap.add_argument("--model", default="Qwen/Qwen2.5-0.5B-Instruct")
     ap.add_argument("--adapter", default=str(ROOT / "adapter"))
     ap.add_argument("--encoder-base", default="distilbert-base-uncased")
@@ -116,7 +116,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--fresh", action="store_true", help="ignore saved answers")
     args = ap.parse_args()
-    ask = {"tfidf": tfidf, "encoder": lambda: encoder(args.encoder_adapter, args.encoder_base),
+    ask = {"tfidf": tfidf, "tfidf_casual": lambda: tfidf(True), "encoder": lambda: encoder(args.encoder_adapter, args.encoder_base),
+           "encoder_casual": lambda: encoder(args.encoder_adapter + "_casual", args.encoder_base),
            "base": lambda: local(args.model, None),
            "lora": lambda: local(args.model, args.adapter),
            "gemini": lambda: gemini(args.gemini_model)}[args.system]()
@@ -124,7 +125,8 @@ def main():
     REPORTS.mkdir(exist_ok=True)
     name = args.gemini_model if args.system == "gemini" else args.system
     report = {"system": args.system, "model": {"tfidf": "TF-IDF + logistic regression",
-              "encoder": "DistilBERT",
+              "tfidf_casual": "TF-IDF + logistic regression", "encoder": "DistilBERT",
+              "encoder_casual": "DistilBERT",
               "gemini": args.gemini_model}.get(args.system, args.model), "sets": {}}
     if args.system != "gemini":
         for _ in range(3):

@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 REPORTS = ROOT / "reports"
-SETS = ("bitext_test", "messy_test")
+SETS = ("bitext_test", "messy_test", "messy_test_v2")
 
 
 def read_jsonl(path):
@@ -19,6 +19,12 @@ def write_jsonl(path, rows):
     with open(path, "w", encoding="utf-8") as f:
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def training_rows(casual=False, repeat=3):
+    """Bitext tickets, plus the small casual English and Hinglish set repeated to give it weight."""
+    rows = read_jsonl(DATA / "train.jsonl")
+    return rows + read_jsonl(DATA / "train_casual.jsonl") * repeat if casual else rows
 
 
 def labels():
