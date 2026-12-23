@@ -1,0 +1,135 @@
+{"text": "is it possible to submit my delivery adress", "intent": "set_up_shipping_address", "pred": "set_up_shipping_address", "reply": "set_up_shipping_address", "ms": 2.36, "in_tokens": 0, "out_tokens": 0}
+{"text": "is there a method to submit my feedback for ur products", "intent": "review", "pred": "review", "reply": "review", "ms": 2.313, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I remove a platinum account?", "intent": "delete_account", "pred": "delete_account", "reply": "delete_account", "ms": 2.072, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me opening a new goddamn Account Type acconut", "intent": "create_account", "pred": "create_account", "reply": "create_account", "ms": 2.365, "in_tokens": 0, "out_tokens": 0}
+{"text": "want help to change the user details", "intent": "edit_account", "pred": "edit_account", "reply": "edit_account", "ms": 2.209, "in_tokens": 0, "out_tokens": 0}
+{"text": "pudate standard account", "intent": "edit_account", "pred": "delete_account", "reply": "delete_account", "ms": 1.921, "in_tokens": 0, "out_tokens": 0}
+{"text": "need help to see at what time i can call customer support", "intent": "contact_customer_service", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 2.187, "in_tokens": 0, "out_tokens": 0}
+{"text": "I do not know what I need to do to demand a refund", "intent": "get_refund", "pred": "get_refund", "reply": "get_refund", "ms": 2.048, "in_tokens": 0, "out_tokens": 0}
+{"text": "I don't know what to do to locate the involice #85632", "intent": "check_invoice", "pred": "check_invoice", "reply": "check_invoice", "ms": 2.052, "in_tokens": 0, "out_tokens": 0}
+{"text": "someoe stole my account PIN code, where could I retrieve it?", "intent": "recover_password", "pred": "recover_password", "reply": "recover_password", "ms": 2.136, "in_tokens": 0, "out_tokens": 0}
+{"text": "switch something of order #21310", "intent": "change_order", "pred": "change_order", "reply": "change_order", "ms": 2.113, "in_tokens": 0, "out_tokens": 0}
+{"text": "need to switch to the Account Type account", "intent": "switch_account", "pred": "switch_account", "reply": "switch_account", "ms": 2.194, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I subscribe to the corporate newsletter?", "intent": "newsletter_subscription", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 2.2, "in_tokens": 0, "out_tokens": 0}
+{"text": "correcting data on premium account", "intent": "edit_account", "pred": "edit_account", "reply": "edit_account", "ms": 1.816, "in_tokens": 0, "out_tokens": 0}
+{"text": "I don't know what to do to get the bills from Person Name", "intent": "get_invoice", "pred": "get_invoice", "reply": "get_invoice", "ms": 2.411, "in_tokens": 0, "out_tokens": 0}
+{"text": "there are problems entering a secondary shipping address", "intent": "set_up_shipping_address", "pred": "set_up_shipping_address", "reply": "set_up_shipping_address", "ms": 2.434, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help me checking the bloody cancellation penalty?", "intent": "check_cancellation_fee", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 2.322, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want to check the status of my rebate, I need assistance", "intent": "track_refund", "pred": "track_refund", "reply": "track_refund", "ms": 2.23, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want to see in which situations can I ask for refunds", "intent": "check_refund_policy", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 2.187, "in_tokens": 0, "out_tokens": 0}
+{"text": "I don't know how I can chat with a damn assistant", "intent": "contact_human_agent", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 2.31, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help me to cancel order #64609?", "intent": "cancel_order", "pred": "cancel_order", "reply": "cancel_order", "ms": 2.314, "in_tokens": 0, "out_tokens": 0}
+{"text": "i have got to download the bill from Person Name", "intent": "get_invoice", "pred": "get_invoice", "reply": "get_invoice", "ms": 2.337, "in_tokens": 0, "out_tokens": 0}
+{"text": "help to check the damn current status of the restitution", "intent": "track_refund", "pred": "track_refund", "reply": "track_refund", "ms": 2.32, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help me to check the early exit fees?", "intent": "check_cancellation_fee", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 2.143, "in_tokens": 0, "out_tokens": 0}
+{"text": "i cant see the compensation status", "intent": "track_refund", "pred": "track_refund", "reply": "track_refund", "ms": 2.512, "in_tokens": 0, "out_tokens": 0}
+{"text": "get reimbursement of money", "intent": "get_refund", "pred": "get_refund", "reply": "get_refund", "ms": 2.217, "in_tokens": 0, "out_tokens": 0}
+{"text": "how can I notify of an error with online payment?", "intent": "payment_issue", "pred": "payment_issue", "reply": "payment_issue", "ms": 2.145, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want help to file a claim against your organization", "intent": "complaint", "pred": "complaint", "reply": "complaint", "ms": 2.371, "in_tokens": 0, "out_tokens": 0}
+{"text": "change to pro account", "intent": "switch_account", "pred": "switch_account", "reply": "switch_account", "ms": 2.336, "in_tokens": 0, "out_tokens": 0}
+{"text": "help touse the pro profile", "intent": "switch_account", "pred": "switch_account", "reply": "switch_account", "ms": 2.258, "in_tokens": 0, "out_tokens": 0}
+{"text": "i call to chevk when my product is gonna arrive", "intent": "delivery_period", "pred": "delivery_period", "reply": "delivery_period", "ms": 2.398, "in_tokens": 0, "out_tokens": 0}
+{"text": "help canceling my subscription to your newsletter", "intent": "newsletter_subscription", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 2.351, "in_tokens": 0, "out_tokens": 0}
+{"text": "I need assistancde cancelling order #25941", "intent": "cancel_order", "pred": "cancel_order", "reply": "cancel_order", "ms": 2.321, "in_tokens": 0, "out_tokens": 0}
+{"text": "I paid Currency SymbolRefund Amount for a product, help me to get a bloody rebate", "intent": "get_refund", "pred": "get_refund", "reply": "get_refund", "ms": 2.403, "in_tokens": 0, "out_tokens": 0}
+{"text": "what do i have to do to give a quick look at my bill #00108", "intent": "check_invoice", "pred": "check_invoice", "reply": "check_invoice", "ms": 2.416, "in_tokens": 0, "out_tokens": 0}
+{"text": "can i remove a product from purchase #31007", "intent": "change_order", "pred": "change_order", "reply": "change_order", "ms": 2.292, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have problems with my key recovery", "intent": "recover_password", "pred": "recover_password", "reply": "recover_password", "ms": 2.232, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I open a pro account for my daughter?", "intent": "create_account", "pred": "create_account", "reply": "create_account", "ms": 2.364, "in_tokens": 0, "out_tokens": 0}
+{"text": "cann I lodge a consumer reclamation against your business?", "intent": "complaint", "pred": "complaint", "reply": "complaint", "ms": 2.411, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have lost my profile access key, where can I recover it?", "intent": "recover_password", "pred": "recover_password", "reply": "recover_password", "ms": 2.27, "in_tokens": 0, "out_tokens": 0}
+{"text": "waht assistance changing the address", "intent": "change_shipping_address", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 2.185, "in_tokens": 0, "out_tokens": 0}
+{"text": "i need assistance to talk with somelne", "intent": "contact_human_agent", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 2.365, "in_tokens": 0, "out_tokens": 0}
+{"text": "help to write an opinion for ur company", "intent": "review", "pred": "review", "reply": "review", "ms": 2.053, "in_tokens": 0, "out_tokens": 0}
+{"text": "i have got toedit the address", "intent": "change_shipping_address", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 2.057, "in_tokens": 0, "out_tokens": 0}
+{"text": "how to modify order #39107?", "intent": "change_order", "pred": "change_order", "reply": "change_order", "ms": 2.196, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me entering a different delivery address", "intent": "set_up_shipping_address", "pred": "set_up_shipping_address", "reply": "set_up_shipping_address", "ms": 2.277, "in_tokens": 0, "out_tokens": 0}
+{"text": "what do i need to do to check the payment methods", "intent": "check_payment_methods", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 1.918, "in_tokens": 0, "out_tokens": 0}
+{"text": "i have gotto check ur damn refund policy help me", "intent": "check_refund_policy", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 1.997, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me see in what situations can i request my money back", "intent": "check_refund_policy", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 1.917, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help me to contact somebody?", "intent": "contact_human_agent", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 2.19, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have to acquire a bloody item, I need assistance", "intent": "place_order", "pred": "place_order", "reply": "place_order", "ms": 2.408, "in_tokens": 0, "out_tokens": 0}
+{"text": "check at what time I can call customer service", "intent": "contact_customer_service", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 2.385, "in_tokens": 0, "out_tokens": 0}
+{"text": "want help to get a reimbursement of money", "intent": "get_refund", "pred": "get_refund", "reply": "get_refund", "ms": 2.234, "in_tokens": 0, "out_tokens": 0}
+{"text": "checking purchase #75360 status", "intent": "track_order", "pred": "track_order", "reply": "track_order", "ms": 2.314, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me to restore the access key of my user profile", "intent": "recover_password", "pred": "recover_password", "reply": "recover_password", "ms": 2.454, "in_tokens": 0, "out_tokens": 0}
+{"text": "i need assistance to set up the new shipping address", "intent": "set_up_shipping_address", "pred": "set_up_shipping_address", "reply": "set_up_shipping_address", "ms": 2.155, "in_tokens": 0, "out_tokens": 0}
+{"text": "I do not know what I have to do to check my invoice #00108", "intent": "check_invoice", "pred": "check_invoice", "reply": "check_invoice", "ms": 2.312, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want assistance chatting with an operator", "intent": "contact_human_agent", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 2.345, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want assistance solving problems with online payments", "intent": "payment_issue", "pred": "payment_issue", "reply": "payment_issue", "ms": 2.308, "in_tokens": 0, "out_tokens": 0}
+{"text": "i have to check ur refund policy can i get some help", "intent": "check_refund_policy", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 2.252, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me see the status of purchase #26993", "intent": "track_order", "pred": "track_order", "reply": "track_order", "ms": 2.187, "in_tokens": 0, "out_tokens": 0}
+{"text": "I am calling to check when my purchase is going to arrive", "intent": "delivery_period", "pred": "delivery_period", "reply": "delivery_period", "ms": 2.322, "in_tokens": 0, "out_tokens": 0}
+{"text": "I do not know how to see the early termination penalty", "intent": "check_cancellation_fee", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 3.104, "in_tokens": 0, "out_tokens": 0}
+{"text": "help to leave a comment for your services", "intent": "review", "pred": "review", "reply": "review", "ms": 2.214, "in_tokens": 0, "out_tokens": 0}
+{"text": "need help to check whathours i can call customer assistance", "intent": "contact_customer_service", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.889, "in_tokens": 0, "out_tokens": 0}
+{"text": "editing info on pro account", "intent": "edit_account", "pred": "edit_account", "reply": "edit_account", "ms": 2.414, "in_tokens": 0, "out_tokens": 0}
+{"text": "need assistance checking order #97514 current status", "intent": "track_order", "pred": "track_order", "reply": "track_order", "ms": 2.38, "in_tokens": 0, "out_tokens": 0}
+{"text": "need support modifying the address", "intent": "change_shipping_address", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 2.349, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want help leaving a review about a product", "intent": "review", "pred": "review", "reply": "review", "ms": 2.369, "in_tokens": 0, "out_tokens": 0}
+{"text": "need assistance reporting payment erroors", "intent": "payment_issue", "pred": "payment_issue", "reply": "payment_issue", "ms": 2.404, "in_tokens": 0, "out_tokens": 0}
+{"text": "I don't know what to do to see the methods for shipping", "intent": "delivery_options", "pred": "delivery_options", "reply": "delivery_options", "ms": 2.378, "in_tokens": 0, "out_tokens": 0}
+{"text": "need assistance seeing ur accepted payment methods", "intent": "check_payment_methods", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 2.267, "in_tokens": 0, "out_tokens": 0}
+{"text": "where can I check when my product is going to arrive?", "intent": "delivery_period", "pred": "delivery_period", "reply": "delivery_period", "ms": 2.228, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have to notify of an issue with a signup", "intent": "registration_problems", "pred": "registration_problems", "reply": "registration_problems", "ms": 2.295, "in_tokens": 0, "out_tokens": 0}
+{"text": "need help to order several of your article", "intent": "place_order", "pred": "place_order", "reply": "place_order", "ms": 2.533, "in_tokens": 0, "out_tokens": 0}
+{"text": "i have got to see the delivery methods how do i do it", "intent": "delivery_options", "pred": "delivery_options", "reply": "delivery_options", "ms": 2.821, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have to write a comment for a service , how to do it?", "intent": "review", "pred": "review", "reply": "review", "ms": 2.136, "in_tokens": 0, "out_tokens": 0}
+{"text": "I ned to speak to customer service", "intent": "contact_customer_service", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.946, "in_tokens": 0, "out_tokens": 0}
+{"text": "help to purchase some products", "intent": "place_order", "pred": "change_order", "reply": "change_order", "ms": 2.005, "in_tokens": 0, "out_tokens": 0}
+{"text": "wanna check the status of order #60103", "intent": "track_order", "pred": "track_order", "reply": "track_order", "ms": 2.327, "in_tokens": 0, "out_tokens": 0}
+{"text": "could you help me to change to the goddamn platinum account?", "intent": "switch_account", "pred": "switch_account", "reply": "switch_account", "ms": 2.407, "in_tokens": 0, "out_tokens": 0}
+{"text": "i have got to acquire a few of u article", "intent": "place_order", "pred": "place_order", "reply": "place_order", "ms": 2.131, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me checking what shipment methods I have", "intent": "delivery_options", "pred": "delivery_options", "reply": "delivery_options", "ms": 2.549, "in_tokens": 0, "out_tokens": 0}
+{"text": "I am trying to see the current status of the rebate", "intent": "track_refund", "pred": "track_refund", "reply": "track_refund", "ms": 2.67, "in_tokens": 0, "out_tokens": 0}
+{"text": "changing to freemium account", "intent": "switch_account", "pred": "switch_account", "reply": "switch_account", "ms": 2.563, "in_tokens": 0, "out_tokens": 0}
+{"text": "i dont know what i have to do to get the invoice #00108", "intent": "get_invoice", "pred": "get_invoice", "reply": "get_invoice", "ms": 2.694, "in_tokens": 0, "out_tokens": 0}
+{"text": "is it possible to list the allowed payment mthods?", "intent": "check_payment_methods", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 2.694, "in_tokens": 0, "out_tokens": 0}
+{"text": "want assistance checking ur allowed payment methods", "intent": "check_payment_methods", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 2.248, "in_tokens": 0, "out_tokens": 0}
+{"text": "I am trying to check what delivery methods you offer", "intent": "delivery_options", "pred": "delivery_options", "reply": "delivery_options", "ms": 2.265, "in_tokens": 0, "out_tokens": 0}
+{"text": "hw to report troubles with payment?", "intent": "payment_issue", "pred": "payment_issue", "reply": "payment_issue", "ms": 2.506, "in_tokens": 0, "out_tokens": 0}
+{"text": "could you help me inform of an issue with a signup?", "intent": "registration_problems", "pred": "registration_problems", "reply": "registration_problems", "ms": 2.334, "in_tokens": 0, "out_tokens": 0}
+{"text": "can I see the early exit charge?", "intent": "check_cancellation_fee", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 1.869, "in_tokens": 0, "out_tokens": 0}
+{"text": "assistance seeing in what situations can I request a refund", "intent": "check_refund_policy", "pred": "check_refund_policy", "reply": "check_refund_policy", "ms": 2.253, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help me buy a product?", "intent": "place_order", "pred": "place_order", "reply": "place_order", "ms": 1.572, "in_tokens": 0, "out_tokens": 0}
+{"text": "problems with standard account deletions", "intent": "delete_account", "pred": "delete_account", "reply": "delete_account", "ms": 1.635, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have to change an item of purchase #91309", "intent": "change_order", "pred": "change_order", "reply": "change_order", "ms": 1.471, "in_tokens": 0, "out_tokens": 0}
+{"text": "where can I take a quick look at the bill #85632?", "intent": "check_invoice", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.433, "in_tokens": 0, "out_tokens": 0}
+{"text": "how could I inform of a sign-up issue?", "intent": "registration_problems", "pred": "registration_problems", "reply": "registration_problems", "ms": 1.596, "in_tokens": 0, "out_tokens": 0}
+{"text": "want assistnace to cancel my Account Category account", "intent": "delete_account", "pred": "delete_account", "reply": "delete_account", "ms": 1.422, "in_tokens": 0, "out_tokens": 0}
+{"text": "where do i check the termination penalty", "intent": "check_cancellation_fee", "pred": "check_cancellation_fee", "reply": "check_cancellation_fee", "ms": 1.32, "in_tokens": 0, "out_tokens": 0}
+{"text": "how can i get information about updating my delivery address", "intent": "change_shipping_address", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 1.425, "in_tokens": 0, "out_tokens": 0}
+{"text": "i want assistance to inform of a probelm with a sign-up", "intent": "registration_problems", "pred": "registration_problems", "reply": "registration_problems", "ms": 1.387, "in_tokens": 0, "out_tokens": 0}
+{"text": "how to unsubscribe to ur newsletter", "intent": "newsletter_subscription", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.547, "in_tokens": 0, "out_tokens": 0}
+{"text": "help with creating my Account Type account", "intent": "create_account", "pred": "create_account", "reply": "create_account", "ms": 1.322, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have to check your payment methods, how do I do it?", "intent": "check_payment_methods", "pred": "check_payment_methods", "reply": "check_payment_methods", "ms": 1.479, "in_tokens": 0, "out_tokens": 0}
+{"text": "i want help seeign when will my product arrive", "intent": "delivery_period", "pred": "delivery_period", "reply": "delivery_period", "ms": 1.337, "in_tokens": 0, "out_tokens": 0}
+{"text": "what do I have to doto download the invoice #85632?", "intent": "get_invoice", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.4, "in_tokens": 0, "out_tokens": 0}
+{"text": "i want assistance to enter a new delivery address", "intent": "set_up_shipping_address", "pred": "set_up_shipping_address", "reply": "set_up_shipping_address", "ms": 1.328, "in_tokens": 0, "out_tokens": 0}
+{"text": "I would like to see the status of my compensation", "intent": "track_refund", "pred": "track_refund", "reply": "track_refund", "ms": 1.429, "in_tokens": 0, "out_tokens": 0}
+{"text": "I cannot afford my last item, how can I cancel the order?", "intent": "cancel_order", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.829, "in_tokens": 0, "out_tokens": 0}
+{"text": "where to check the options for shipment", "intent": "delivery_options", "pred": "delivery_options", "reply": "delivery_options", "ms": 1.404, "in_tokens": 0, "out_tokens": 0}
+{"text": "lodging consuer complaint", "intent": "complaint", "pred": "complaint", "reply": "complaint", "ms": 1.613, "in_tokens": 0, "out_tokens": 0}
+{"text": "I need assistance tocancel order #61427", "intent": "cancel_order", "pred": "cancel_order", "reply": "cancel_order", "ms": 2.314, "in_tokens": 0, "out_tokens": 0}
+{"text": "showing me estimated time of arrival of purchase #41054", "intent": "track_order", "pred": "track_order", "reply": "track_order", "ms": 1.989, "in_tokens": 0, "out_tokens": 0}
+{"text": "help me to open a Account Category account for my daughter", "intent": "create_account", "pred": "create_account", "reply": "create_account", "ms": 1.644, "in_tokens": 0, "out_tokens": 0}
+{"text": "I have to talk to customer service, how do I do it?", "intent": "contact_customer_service", "pred": "contact_customer_service", "reply": "contact_customer_service", "ms": 1.388, "in_tokens": 0, "out_tokens": 0}
+{"text": "i dont know what i havr to do to download the invoice #00108", "intent": "get_invoice", "pred": "get_invoice", "reply": "get_invoice", "ms": 1.401, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help md unsubscribing to your company newsletter?", "intent": "newsletter_subscription", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.367, "in_tokens": 0, "out_tokens": 0}
+{"text": "I can't remember the PIN of my account, how do I reset it?", "intent": "recover_password", "pred": "recover_password", "reply": "recover_password", "ms": 1.526, "in_tokens": 0, "out_tokens": 0}
+{"text": "there are troubles editing my delivery address", "intent": "change_shipping_address", "pred": "change_shipping_address", "reply": "change_shipping_address", "ms": 2.199, "in_tokens": 0, "out_tokens": 0}
+{"text": "could you help me reporting errors with online payment?", "intent": "payment_issue", "pred": "payment_issue", "reply": "payment_issue", "ms": 1.514, "in_tokens": 0, "out_tokens": 0}
+{"text": "want assistance to lodge a claimn against ur organization", "intent": "complaint", "pred": "complaint", "reply": "complaint", "ms": 1.398, "in_tokens": 0, "out_tokens": 0}
+{"text": "help taking a quick look at the bill #00108", "intent": "check_invoice", "pred": "check_invoice", "reply": "check_invoice", "ms": 1.858, "in_tokens": 0, "out_tokens": 0}
+{"text": "need assistance reporting errors with a registration", "intent": "registration_problems", "pred": "registration_problems", "reply": "registration_problems", "ms": 1.487, "in_tokens": 0, "out_tokens": 0}
+{"text": "find information about the cancellation of my pro account", "intent": "delete_account", "pred": "delete_account", "reply": "delete_account", "ms": 1.72, "in_tokens": 0, "out_tokens": 0}
+{"text": "how can I file a complaint against your organization?", "intent": "complaint", "pred": "complaint", "reply": "complaint", "ms": 1.924, "in_tokens": 0, "out_tokens": 0}
+{"text": "I want to update order #93928, how do I do it?", "intent": "change_order", "pred": "change_order", "reply": "change_order", "ms": 1.545, "in_tokens": 0, "out_tokens": 0}
+{"text": "I do not understand anything you say, talk with a live agent", "intent": "contact_human_agent", "pred": "contact_human_agent", "reply": "contact_human_agent", "ms": 1.92, "in_tokens": 0, "out_tokens": 0}
+{"text": "creatingnew Account Type account", "intent": "create_account", "pred": "create_account", "reply": "create_account", "ms": 1.449, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you give me information about receiving your newsletter?", "intent": "newsletter_subscription", "pred": "newsletter_subscription", "reply": "newsletter_subscription", "ms": 1.456, "in_tokens": 0, "out_tokens": 0}
+{"text": "i can no longer pay fororder #67949 cancel it", "intent": "cancel_order", "pred": "cancel_order", "reply": "cancel_order", "ms": 1.535, "in_tokens": 0, "out_tokens": 0}
+{"text": "can you help me update the data included on my profile?", "intent": "edit_account", "pred": "edit_account", "reply": "edit_account", "ms": 1.54, "in_tokens": 0, "out_tokens": 0}
+{"text": "how can I cancel a freemium account?", "intent": "delete_account", "pred": "delete_account", "reply": "delete_account", "ms": 1.305, "in_tokens": 0, "out_tokens": 0}
+{"text": "what do i need to do to obtain reimbursements of my money", "intent": "get_refund", "pred": "get_refund", "reply": "get_refund", "ms": 1.616, "in_tokens": 0, "out_tokens": 0}
+{"text": "I am trying to see how soon can I expect my fucking product", "intent": "delivery_period", "pred": "delivery_period", "reply": "delivery_period", "ms": 2.648, "in_tokens": 0, "out_tokens": 0}

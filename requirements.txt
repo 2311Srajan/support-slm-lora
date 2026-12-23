@@ -1,0 +1,5 @@
+torch>=2.6
+transformers>=4.56
+peft>=0.17
+scikit-learn>=1.5
+pytest>=8

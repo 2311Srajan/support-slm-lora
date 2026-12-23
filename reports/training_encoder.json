@@ -1,0 +1,49 @@
+{
+ "model": "distilbert-base-uncased",
+ "tickets": 2700,
+ "epochs": 6,
+ "rank": 16,
+ "lr": 0.001,
+ "seed": 7,
+ "trainable_parameters": 906267,
+ "total_parameters": 67880502,
+ "seconds": 338.8,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.1393,
+   "dev_correct": 131,
+   "dev_n": 135
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.0702,
+   "dev_correct": 131,
+   "dev_n": 135
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0199,
+   "dev_correct": 133,
+   "dev_n": 135
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.0088,
+   "dev_correct": 133,
+   "dev_n": 135
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.0024,
+   "dev_correct": 134,
+   "dev_n": 135
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0007,
+   "dev_correct": 133,
+   "dev_n": 135
+  }
+ ]
+}

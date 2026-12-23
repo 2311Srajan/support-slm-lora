@@ -1,0 +1,5 @@
+.venv/
+adapter/
+__pycache__/
+.pytest_cache/
+data/bitext_raw.csv

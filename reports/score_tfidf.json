@@ -1,0 +1,36 @@
+{
+ "system": "tfidf",
+ "model": "TF-IDF + logistic regression",
+ "sets": {
+  "bitext_test": {
+   "n": 135,
+   "correct": 133,
+   "accuracy": 0.9852,
+   "ci95": [
+    0.948,
+    0.996
+   ],
+   "macro_f1": 0.985,
+   "invalid": 0,
+   "p50_ms": 2.2,
+   "p95_ms": 2.56,
+   "in_tokens": 0,
+   "out_tokens": 0
+  },
+  "messy_test": {
+   "n": 108,
+   "correct": 53,
+   "accuracy": 0.4907,
+   "ci95": [
+    0.398,
+    0.584
+   ],
+   "macro_f1": 0.4666,
+   "invalid": 0,
+   "p50_ms": 1.42,
+   "p95_ms": 1.89,
+   "in_tokens": 0,
+   "out_tokens": 0
+  }
+ }
+}
