@@ -5,3 +5,6 @@ __pycache__/
 data/bitext_raw.csv
 .seed_runs/
 _site/
+paper/*.aux
+paper/*.log
+paper/*.out

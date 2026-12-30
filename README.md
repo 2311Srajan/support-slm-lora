@@ -43,10 +43,28 @@ I added 324 short tickets, 162 each in Marathi and Tamil typed in English letter
 | TF-IDF, + English and Hinglish (one run) | 98.5% | 79.6% | 67.6% | 51.9% | 48.1% |
 | **TF-IDF, + English, Hinglish, Marathi, Tamil (one run)** | 98.5% | 83.3% | 64.8% | **75.9%** | **77.8%** |
 
-- **TF-IDF beats LoRA on Marathi and Tamil**, by about 18 points. A likely reason, not tested here, is that DistilBERT was pretrained on English, while TF-IDF matches pieces of words directly.
+- **TF-IDF beats LoRA on Marathi and Tamil**, by about 18 points. The next section tests whether multilingual pretraining closes the gap.
 - LoRA improved on both languages but still gets about 4 in 10 messages wrong.
 - Adding the two languages cost LoRA about 2 points on each messy test, which is within the spread between seeds.
 - An AI assistant wrote these tickets and the test. **No native speaker has checked them**, so treat the numbers as a first look. Every run is in [reports/regional.md](reports/regional.md).
+
+### Does multilingual pretraining close the gap?
+
+The [plan](reports/multilingual_plan.md) was committed before training. Same tickets, settings and seeds 1 to 5 for every model, trained on GitHub Actions with `multilingual.py`.
+
+| System | Dev (135) | Messy test 2 | Marathi (54) | Tamil (54) | Marathi and Tamil, minus TF-IDF (95% interval) |
+|---|---|---|---|---|---|
+| **TF-IDF (one run)** | | 64.8% | **75.9%** | **77.8%** | |
+| LoRA, DistilBERT English | 98.2% | **73.5% ± 1.9** | 57.8% ± 0.8 | 59.3% ± 2.9 | -18.3 (-27.8 to -8.9) |
+| LoRA, DistilBERT multilingual | 96.7% | 66.1% ± 2.0 | 60.4% ± 2.8 | 65.6% ± 2.8 | -13.9 (-21.5 to -6.1) |
+| LoRA, MuRIL, 6 epochs | 58.8% | 48.5% ± 6.1 | 46.7% ± 10.4 | 43.3% ± 9.9 | -31.9 (-40.6 to -23.1) |
+| LoRA, MuRIL, 15 epochs | 81.0% | 65.7% ± 6.3 | 57.0% ± 2.7 | 56.3% ± 6.6 | -20.2 (-28.7 to -11.5) |
+
+- **No, not for DistilBERT.** The multilingual version is still about 14 points behind TF-IDF.
+- **Open for MuRIL.** It did not fit even the dev set with these settings, so this is not a fair test of it.
+- Whole words alone give TF-IDF 68.5% and 70.4%, so pieces of words are not the only reason it wins (exploratory: [reports/why_tfidf.md](reports/why_tfidf.md)).
+
+Every run is in [reports/multilingual.md](reports/multilingual.md). **Paper draft, not peer reviewed:** [paper/paper.pdf](paper/paper.pdf).
 
 ### Single run, seed 7
 
@@ -108,4 +126,4 @@ The table is printed at the end and saved in `reports/comparison.md`. If the Gem
 
 ## Files
 
-`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, `run_regional.sh` and `regional.py` add Marathi and Tamil, `ablation.py` tests which casual data helps, `site/` builds the live demo, and `tests/` holds 12 checks. The code was written with an AI coding assistant.
+`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, `run_regional.sh` and `regional.py` add Marathi and Tamil, `ablation.py` tests which casual data helps, `multilingual.py` compares pretrained models, `why_tfidf.py` splits TF-IDF into its parts, `paper/` holds the paper, `site/` builds the live demo, and `tests/` holds 12 checks. The code was written with an AI coding assistant.

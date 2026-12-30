@@ -1,0 +1,141 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[margin=1.9cm,columnsep=0.7cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times,booktabs,graphicx,microtype,caption}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\tabcolsep}{4pt}
+\input{numbers}
+\title{\vspace{-1.2cm}\bfseries High Benchmark Scores, Weak Results on Casual\\ Indian-Language Text: A Small Study of Support Intents}
+\author{Srajan Mishra\\ \small Independent work, Indore, India \quad \href{mailto:09srajanmishra@gmail.com}{09srajanmishra@gmail.com}\\ \small Draft, 30 December 2026. Not peer reviewed.}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent A small model can look almost perfect on a public benchmark and still fail on the way people type. I fine-tune DistilBERT with LoRA to sort customer support messages into 27 intents. It scores 99.0\% on held-out benchmark tickets and 51.3\% on short, casual English and Hinglish messages. Adding 270 casual tickets raises the second score to 74.8\% $\pm$ 2.6 over five seeds. With a simple TF-IDF model, 108 Hinglish tickets help more than 108 casual English ones. I then add Marathi and Tamil typed in Latin letters. There, TF-IDF reaches 76.9\% and beats English DistilBERT by 18.3 points. I expected multilingual pretraining to close this gap, but multilingual DistilBERT stays 13.9 points behind. MuRIL did not train well with my settings, so I draw no conclusion about it. All casual and regional messages were written with an AI assistant, so these results are a first look, not a claim about real customers.
+\end{abstract}
+
+\section{Introduction}
+Many people in India write to online shops in a mix of languages, in Latin letters, with their own spelling. Public support datasets rarely contain such text. A team that tests only on the benchmark may ship a model that fails for these users.
+
+I ask three questions. (1) Does a high benchmark score hold on casual English and Hinglish? (2) If not, how much new data is needed, and in which language? (3) For Marathi and Tamil in Latin letters, does multilingual pretraining help a small fine-tuned model beat a word-count baseline?
+
+The study is small and its answers are limited. Its main value is that each claim is checked against a simple baseline, over several seeds, and that a failed prediction is reported.
+
+\section{Related Work}
+GLUECoS \cite{gluecos} set up shared tests for code-switched language, including Hindi with English. MuRIL \cite{muril} was built for Indian languages and saw text converted to Latin letters during pretraining, which makes it a natural candidate here. Santy et al.\ \cite{santy} compared types of code-mixed training data for multilingual BERT and found that naturally occurring data helped most. This matters for my work, because my casual data is synthetic. For Marathi mixed with English in Latin letters, recent work found that FastText vectors, which use pieces of words, remain competitive \cite{romma}. My results with TF-IDF point the same way on a different task.
+
+\section{Data}
+\textbf{Benchmark.} I use 2,700 training, 135 development and 135 test tickets from the Bitext customer support dataset \cite{bitext}. It has 27 intents and is generated from templates. I removed tickets with the same words before splitting.
+
+\textbf{Casual.} 270 training tickets, 10 per intent: 6 in Hinglish and 4 in casual English. Two tests have 108 messages each, half in each language. Test~1 had already been scored when the casual training tickets were written, so test~2 was written for this comparison. I treat test~2 as the main casual test.
+
+\textbf{Regional.} 324 training tickets, half Marathi and half Tamil, all in Latin letters. The test has 54 messages per language and was fixed before training.
+
+An AI assistant wrote the casual and regional messages. No native speaker has checked them. No message in a test has the same words as a training ticket.
+
+\section{Method}
+\textbf{LoRA models.} I apply LoRA \cite{lora} with rank 16 to the query and value layers and train the classification head in full. All models use learning rate $10^{-3}$, batch size 16 and 6 epochs. Casual and regional tickets are repeated three times per epoch. I compare English DistilBERT \cite{distilbert} (67.9M parameters), its multilingual version (136.3M) and MuRIL base (238.2M). MuRIL is a larger design, so a win for it could have come from size.
+
+\textbf{Baseline.} TF-IDF over words, word pairs and character pieces of 3 to 5 letters, with logistic regression. It sees the same tickets with the same repeats.
+
+\textbf{Seeds and intervals.} LoRA results are the mean and sample standard deviation over seeds 1 to 5, chosen in advance. TF-IDF has no random seed. For gaps on the regional test, I average each message over seeds and resample the 108 messages 10,000 times to get a 95\% interval.
+
+\textbf{Plan.} I wrote the multilingual plan and saved it in the public repository before training. It set the models, settings and main measure. It also said that a model with mean development accuracy below 95\% after 6 epochs would be run again with 15 epochs, and that both results would be reported.
+
+\section{Results}
+\subsection{The benchmark hides the problem}
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Model and training data & Bench. & Casual 1 & Casual 2\\\midrule
+TF-IDF, benchmark only & 98.5 & 49.1 & 48.1\\
+LoRA, benchmark only & 99.0{\scriptsize$\pm$0.7} & 57.8{\scriptsize$\pm$1.8} & 51.3{\scriptsize$\pm$3.0}\\
+TF-IDF, + casual & 98.5 & 79.6 & 67.6\\
+LoRA, + casual & 98.7{\scriptsize$\pm$0.3} & 84.1{\scriptsize$\pm$1.7} & 74.8{\scriptsize$\pm$2.6}\\\bottomrule
+\end{tabular}
+\caption{Accuracy (\%) with English DistilBERT. LoRA rows are mean $\pm$ sample SD over five seeds.}\label{tab:casual}
+\end{table}
+Table~\ref{tab:casual} shows that both models are near 99\% on the benchmark and near 50\% on casual test~2. Adding 270 casual tickets gives LoRA 23.5 points. Replacing TF-IDF with LoRA on the same data gives 7.2. The worst run with casual tickets (77 of 108) beats the best run without them (60).
+
+One run can mislead. My first run, with seed 7, scored 78.7\% on test~2. All five later runs scored lower.
+
+\subsection{Hinglish data is worth more}
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Tickets added & All & English & Hinglish\\\midrule
+None & 48.1 & 59.3 & 37.0\\
+108 English & 51.9 & 63.0 & 40.7\\
+108 mixed & 57.8{\scriptsize$\pm$1.5} & 61.5{\scriptsize$\pm$3.6} & 54.1{\scriptsize$\pm$4.2}\\
+108 Hinglish & 60.9{\scriptsize$\pm$0.8} & 61.9{\scriptsize$\pm$1.0} & 60.0{\scriptsize$\pm$1.7}\\
+270, all & 67.6 & 68.5 & 66.7\\\bottomrule
+\end{tabular}
+\caption{TF-IDF accuracy (\%) on casual test~2. SD is over five random subsets. Rows without SD use every available ticket, so there is one run.}\label{tab:ablation}
+\end{table}
+Table~\ref{tab:ablation} keeps the number of added tickets fixed. Hinglish tickets raise the total by 12.8 points and English ones by 3.8. The Hinglish tickets do not lower the English score. Accuracy is still rising at 270 tickets. I ran this test with TF-IDF only.
+
+\subsection{Multilingual pretraining does not close the gap}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{regional.pdf}
+\caption{Accuracy on Marathi and Tamil in Latin letters. Bars are means; dots are the five seeds. All models saw the same tickets.}\label{fig:regional}
+\end{figure}
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}lcccc@{}}\toprule
+Model & Dev & Casual 2 & Marathi & Tamil\\\midrule
+TF-IDF & -- & 64.8 & 75.9 & 77.8\\
+DistilBERT, English & 98.2 & 73.5 & 57.8 & 59.3\\
+DistilBERT, multiling. & 96.7 & 66.1 & 60.4 & 65.6\\
+MuRIL, 6 epochs & 58.8 & 48.5 & 46.7 & 43.3\\
+MuRIL, 15 epochs & \mdev & \mcas & \mmar & \mtam\\\bottomrule
+\end{tabular}
+\caption{Mean accuracy (\%) after training on the benchmark, casual and regional tickets.}\label{tab:multi}
+\end{table}
+Figure~\ref{fig:regional} and Table~\ref{tab:multi} give the main result. On the two languages together, English DistilBERT is 18.3 points behind TF-IDF (95\% interval 8.9 to 27.8). Multilingual DistilBERT is 13.9 points behind (6.1 to 21.5). It gains 4.4 points over the English version, but that interval includes zero ($-1.1$ to $+10.0$), and it loses 7.4 points on casual test~2.
+
+MuRIL reached only 58.8\% on the development set after 6 epochs, so the plan's rule applied. After 15 epochs it reached 81.0\%, still far below the other models, with large differences between seeds. It is then 20.2 points behind TF-IDF (11.5 to 28.7). I read this as a sign that my settings do not suit MuRIL, not as evidence that MuRIL is weak on these languages.
+
+My prediction was that pretraining on more languages would close the gap. For multilingual DistilBERT, the data does not support it. For MuRIL, the question stays open.
+
+\subsection{Why does counting words work?}
+I decided on this check after seeing the results, so it is exploratory. TF-IDF with whole words only scores 68.5\% on Marathi and 70.4\% on Tamil. With pieces of words only, it scores 74.1\% and 81.5\%. Pieces of words help, perhaps because they survive changes in spelling. But whole words alone already beat both DistilBERT models. The training and test messages come from the same writer, so shared vocabulary may favour a model that counts words.
+
+\subsection{Where the models differ}
+\begin{table*}[t]\centering\footnotesize
+\begin{tabular}{@{}lllll@{}}\toprule
+Message & Meaning & Right intent & TF-IDF & Multiling. DistilBERT\\\midrule
+mazi profile kadhun taka & Remove my profile & delete account & right & edit account\\
+khatyat mazha naav chukla aahe, nit kara & My name is wrong in the account, fix it & edit account & right & complaint\\
+order cancel keli tar paise kaptat ka & Is money cut if I cancel? & cancellation fee & cancel order & right\\
+bill pdf enga irundhu edukradhu & Where do I get the bill PDF? & get invoice & check invoice & right\\\bottomrule
+\end{tabular}
+\caption{Messages picked to show both kinds of error: three in Marathi, then one in Tamil. The last column is seed 1. An AI assistant wrote the messages and their English meanings.}\label{tab:examples}
+\end{table*}
+Table~\ref{tab:examples} shows four test messages. TF-IDF was right and all five multilingual DistilBERT runs were wrong on 7 of the 108 messages. The opposite happened on 4. In the first example the model may be following \emph{profile}, a word shared with English, and missing the Marathi verb. In the third, TF-IDF may be following \emph{order cancel} and missing that the question is about money. This suggests that the two kinds of model could be combined, which I have not tried.
+
+\section{Limitations}
+\textbf{Synthetic text.} One AI assistant wrote the casual and regional training tickets and their tests. Real messages may be harder, and the ranking of the models could change. This is the largest limit.
+
+\textbf{Small tests.} The regional test has 54 messages per language. The intervals cover the choice of messages, not how they were written.
+
+\textbf{One recipe.} I used one rank and one learning rate. Full fine-tuning, or settings chosen for each model, could give the pretrained models better scores. This applies most to MuRIL.
+
+\textbf{Reused test.} The regional test had been scored with TF-IDF and English DistilBERT before the multilingual plan was written.
+
+\textbf{Overlapping intents.} Pairs such as \texttt{track\_refund} and \texttt{get\_refund} are hard to separate, and no second person has checked the labels.
+
+\section{Conclusion}
+In this small study, a 99\% benchmark score said little about casual text. A few hundred tickets in the right language helped more than a stronger model. For Marathi and Tamil in Latin letters, a word-count baseline beat every fine-tuned model I tried, although one of them was not trained well. The next steps are a test written by people and labelled by a second person, and settings chosen for MuRIL on the development set. Until then, the practical advice is modest: test on the language your users type, and keep a simple baseline.
+
+\section*{Code and AI Use}
+Code, data, the plan and every run: \url{https://github.com/2311Srajan/support-slm-lora}. An AI assistant wrote the synthetic messages, much of the code, and the first drafts of the plan and this paper.
+
+\sloppy\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+\bibitem{bitext} Bitext. Customer support LLM chatbot training dataset. \url{https://github.com/bitext/customer-support-llm-chatbot-training-dataset}.
+\bibitem{romma} N.~B. Chavan and B. Soni. RomMa-FT: Static Word Embeddings for Romanized Marathi-English Code-Mixed Hate Speech Detection. ICNLSP, 2026.
+\bibitem{lora} E.~J. Hu et al. LoRA: Low-Rank Adaptation of Large Language Models. arXiv:2106.09685, 2021.
+\bibitem{gluecos} S. Khanuja et al. GLUECoS: An Evaluation Benchmark for Code-Switched NLP. ACL, 2020.
+\bibitem{muril} S. Khanuja et al. MuRIL: Multilingual Representations for Indian Languages. arXiv:2103.10730, 2021.
+\bibitem{distilbert} V. Sanh et al. DistilBERT, a distilled version of BERT. arXiv:1910.01108, 2019.
+\bibitem{santy} S. Santy, A. Srinivasan and M. Choudhury. BERTologiCoMix: How does Code-Mixing interact with Multilingual BERT? AdaptNLP, 2021.
+\end{thebibliography}
+\end{document}
