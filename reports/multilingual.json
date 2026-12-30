@@ -1,0 +1,245 @@
+{
+ "TF-IDF": {
+  "bitext_test": {
+   "correct": [
+    133
+   ],
+   "mean": 98.5,
+   "sd": null
+  },
+  "messy_test": {
+   "correct": [
+    90
+   ],
+   "mean": 83.3,
+   "sd": null
+  },
+  "messy_test_v2": {
+   "correct": [
+    70
+   ],
+   "mean": 64.8,
+   "sd": null
+  },
+  "marathi": {
+   "correct": [
+    41
+   ],
+   "mean": 75.9,
+   "sd": null
+  },
+  "tamil": {
+   "correct": [
+    42
+   ],
+   "mean": 77.8,
+   "sd": null
+  }
+ },
+ "DistilBERT, English": {
+  "bitext_test": {
+   "correct": [
+    134,
+    133,
+    133,
+    133,
+    133
+   ],
+   "mean": 98.7,
+   "sd": 0.3
+  },
+  "messy_test": {
+   "correct": [
+    89,
+    90,
+    92,
+    90,
+    87
+   ],
+   "mean": 83.0,
+   "sd": 1.7
+  },
+  "messy_test_v2": {
+   "correct": [
+    76,
+    79,
+    81,
+    81,
+    80
+   ],
+   "mean": 73.5,
+   "sd": 1.9
+  },
+  "marathi": {
+   "correct": [
+    31,
+    31,
+    31,
+    31,
+    32
+   ],
+   "mean": 57.8,
+   "sd": 0.8
+  },
+  "tamil": {
+   "correct": [
+    32,
+    33,
+    34,
+    31,
+    30
+   ],
+   "mean": 59.3,
+   "sd": 2.9
+  }
+ },
+ "DistilBERT, multilingual": {
+  "bitext_test": {
+   "correct": [
+    135,
+    133,
+    134,
+    133,
+    134
+   ],
+   "mean": 99.1,
+   "sd": 0.6
+  },
+  "messy_test": {
+   "correct": [
+    87,
+    90,
+    86,
+    84,
+    89
+   ],
+   "mean": 80.7,
+   "sd": 2.2
+  },
+  "messy_test_v2": {
+   "correct": [
+    69,
+    71,
+    71,
+    75,
+    71
+   ],
+   "mean": 66.1,
+   "sd": 2.0
+  },
+  "marathi": {
+   "correct": [
+    33,
+    33,
+    30,
+    33,
+    34
+   ],
+   "mean": 60.4,
+   "sd": 2.8
+  },
+  "tamil": {
+   "correct": [
+    33,
+    36,
+    37,
+    36,
+    35
+   ],
+   "mean": 65.6,
+   "sd": 2.8
+  }
+ },
+ "MuRIL, Indian languages": {
+  "bitext_test": {
+   "correct": [
+    92,
+    76,
+    72,
+    80,
+    95
+   ],
+   "mean": 61.5,
+   "sd": 7.4
+  },
+  "messy_test": {
+   "correct": [
+    62,
+    54,
+    53,
+    59,
+    68
+   ],
+   "mean": 54.8,
+   "sd": 5.7
+  },
+  "messy_test_v2": {
+   "correct": [
+    58,
+    54,
+    45,
+    46,
+    59
+   ],
+   "mean": 48.5,
+   "sd": 6.1
+  },
+  "marathi": {
+   "correct": [
+    31,
+    26,
+    18,
+    21,
+    30
+   ],
+   "mean": 46.7,
+   "sd": 10.4
+  },
+  "tamil": {
+   "correct": [
+    28,
+    22,
+    19,
+    18,
+    30
+   ],
+   "mean": 43.3,
+   "sd": 9.9
+  }
+ },
+ "DistilBERT, English minus TF-IDF": {
+  "points": -18.3,
+  "ci95": [
+   -27.8,
+   -8.9
+  ]
+ },
+ "DistilBERT, multilingual minus TF-IDF": {
+  "points": -13.9,
+  "ci95": [
+   -21.5,
+   -6.1
+  ]
+ },
+ "MuRIL, Indian languages minus TF-IDF": {
+  "points": -31.9,
+  "ci95": [
+   -40.6,
+   -23.1
+  ]
+ },
+ "DistilBERT, multilingual minus DistilBERT, English": {
+  "points": 4.4,
+  "ci95": [
+   -1.1,
+   10.0
+  ]
+ },
+ "MuRIL, Indian languages minus DistilBERT, English": {
+  "points": -13.5,
+  "ci95": [
+   -21.9,
+   -5.2
+  ]
+ }
+}
