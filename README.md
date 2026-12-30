@@ -12,6 +12,25 @@ Read one customer message and answer with one of 27 intents, such as `track_orde
 
 ## Results so far
 
+### Over 5 seeds
+
+Mean ± sample SD of correct answers over seeds 1 to 5, which were chosen before training. The old numbers come from one earlier run with seed 7, which is not in the mean.
+
+| System | Test | Mean ± SD, 5 seeds | Accuracy | Range | Old, seed 7 | Change (points) |
+|---|---|---|---|---|---|---|
+| DistilBERT + LoRA, Bitext data only | Bitext test (135) | 133.6 ± 0.9 | 99.0% ± 0.7 | 133-135 | 135 (100%) | -1.0 |
+| | Messy test 1 (108) | 62.4 ± 1.9 | 57.8% ± 1.8 | 60-65 | 62 (57.4%) | +0.4 |
+| | Messy test 2 (108) | 55.4 ± 3.2 | 51.3% ± 3.0 | 52-60 | 54 (50.0%) | +1.3 |
+| **DistilBERT + LoRA, with casual tickets** | Bitext test (135) | 133.2 ± 0.4 | 98.7% ± 0.3 | 133-134 | 134 (99.3%) | -0.6 |
+| | Messy test 1 (108) | 90.8 ± 1.8 | 84.1% ± 1.7 | 89-93 | 94 (87.0%) | -3.0 |
+| | **Messy test 2 (108)** | **80.8 ± 2.8** | **74.8% ± 2.6** | 77-84 | 85 (78.7%) | -3.9 |
+
+**The old numbers for the casual model were on the lucky side.** On both messy tests, seed 7 scored higher than all five new seeds. Use the means as the better estimate. The casual tickets still help clearly: on messy test 2 the worst casual seed (77) beats the best Bitext-only seed (60).
+
+The new runs used the same data and training settings, but on an Apple M1 with possibly different package versions, so small differences may not come only from the seed. Every run is in [reports/seeds.md](reports/seeds.md).
+
+### Single run, seed 7
+
 | System | Bitext test (135) | Messy test 1 (108) | **Messy test 2, new (108)** | p50 per ticket |
 |---|---|---|---|---|
 | TF-IDF, Bitext data only | 133 (98.5%) | 53 (49.1%) | 52 (48.1%) | 1 ms |
@@ -27,17 +46,17 @@ Measured on 2 CPU cores, one ticket at a time. LoRA trained 906,267 of 67.9M par
 
 **What fixed it.** 270 casual tickets, 10 per intent, 6 in Hinglish and 4 in English. On messy test 2 the LoRA model went from 54 to 85 correct (exact McNemar p < 0.001). Hinglish went from 17/54 to 38/54.
 
-**What is still wrong.**
+**What is still wrong.** Counts are from the seed 7 run unless stated.
 
-- About 1 in 5 messy messages is still sorted wrongly, and Hinglish is weaker (38/54) than English (47/54). It confuses `track_refund` with `get_refund`, and `track_order` with `delivery_period`.
+- About 1 in 5 messy messages (1 in 4 on messy test 2 over 5 seeds) is still sorted wrongly, and Hinglish is weaker (38/54) than English (47/54). It confuses `track_refund` with `get_refund`, and `track_order` with `delivery_period`.
 - More data helped more than the bigger model did. With the same casual tickets, TF-IDF reaches 73 against 85 for LoRA (p = 0.07), at about 1/20 of the time per ticket.
-- Each model was trained once, with one seed.
+- Over 5 seeds, the LoRA model with casual tickets averages 80.8 on messy test 2, so its lead over TF-IDF (73) is smaller than the single run showed.
 
 **How the test was kept fair.** Messy test 1 had already been scored when the casual tickets were written, so messy test 2 was written for this comparison and no model was changed after scoring it. No test wording is in the training data. One limit remains: the same AI assistant wrote the casual tickets and both messy tests, so real customer messages could be harder.
 
 ## Run it
 
-Needs Python 3.10 or newer and a few GB of free disk space. The first run downloads the models from Hugging Face. To repeat only the DistilBERT result, run `python evaluate.py encoder_casual`; the trained adapters are in this repo. To train it again, run `python train_encoder.py --casual --out adapter_encoder_casual`.
+Needs Python 3.10 or newer and a few GB of free disk space. The first run downloads the models from Hugging Face. To repeat only the DistilBERT result, run `python evaluate.py encoder_casual`; the trained adapters are in this repo. To train it again, run `python train_encoder.py --casual --out adapter_encoder_casual`. To repeat the 5-seed runs, run `bash run_seeds.sh` after `run.sh` has created `.venv`.
 
 ```bash
 export GEMINI_API_KEY=...     # optional; leave it out to skip Gemini
@@ -67,4 +86,4 @@ The table is printed at the end and saved in `reports/comparison.md`. If the Gem
 
 ## Files
 
-`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, and `tests/` holds 12 checks. The code was written with an AI coding assistant.
+`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, and `tests/` holds 12 checks. The code was written with an AI coding assistant.
