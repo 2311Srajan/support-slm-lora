@@ -1,0 +1,49 @@
+{
+ "model": "distilbert-base-uncased",
+ "rows_per_epoch": 4482,
+ "epochs": 6,
+ "rank": 16,
+ "lr": 0.001,
+ "seed": 1,
+ "trainable_parameters": 906267,
+ "total_parameters": 67880502,
+ "seconds": 580.9,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.3011,
+   "dev_correct": 129,
+   "dev_n": 135
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.2484,
+   "dev_correct": 129,
+   "dev_n": 135
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0841,
+   "dev_correct": 132,
+   "dev_n": 135
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.0203,
+   "dev_correct": 133,
+   "dev_n": 135
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.0069,
+   "dev_correct": 132,
+   "dev_n": 135
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0019,
+   "dev_correct": 133,
+   "dev_n": 135
+  }
+ ]
+}

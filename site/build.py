@@ -17,7 +17,8 @@ sys.path.insert(0, str(ROOT))
 from common import DATA, SETS, labels, read_jsonl  # noqa: E402
 
 # name on the site -> adapter in this repo, and the lowest acceptable score on messy test 2 after quantizing
-MODELS = {"before": ("adapter_encoder", 0), "after": ("adapter_encoder_casual", 80)}
+MODELS = {"before": ("adapter_encoder", 0), "after": ("adapter_encoder_casual", 80),
+          "regional": ("adapter_encoder_regional", 70)}      # seed 1, chosen before its scores were seen
 
 
 class Logits(torch.nn.Module):
@@ -49,8 +50,11 @@ def build(name, adapter, base, out):
     full.unlink()
     run = ort.InferenceSession(str(small), providers=["CPUExecutionProvider"])
     scores = {}
-    for s in SETS:
-        rows, right = read_jsonl(DATA / f"{s}.jsonl"), 0
+    tests = {s: read_jsonl(DATA / f"{s}.jsonl") for s in SETS}
+    for r in read_jsonl(DATA / "regional_test.jsonl"):
+        tests.setdefault(r["style"], []).append(r)
+    for s, rows in tests.items():
+        right = 0
         for r in rows:
             enc = tok(r["text"], truncation=True, max_length=64, return_tensors="np")
             logits = run.run(None, {k: enc[k].astype(np.int64) for k in ("input_ids", "attention_mask")})[0]

@@ -1,0 +1,146 @@
+{
+ "TF-IDF, + English and Hinglish": [
+  {
+   "bitext_test": 133,
+   "messy_test": 86,
+   "messy_test_v2": 73,
+   "marathi": 28,
+   "tamil": 26
+  }
+ ],
+ "TF-IDF, + English, Hinglish, Marathi, Tamil": [
+  {
+   "bitext_test": 133,
+   "messy_test": 90,
+   "messy_test_v2": 70,
+   "marathi": 41,
+   "tamil": 42
+  }
+ ],
+ "LoRA, Bitext only": [
+  {
+   "seed": 1,
+   "bitext_test": 133,
+   "messy_test": 65,
+   "messy_test_v2": 53,
+   "marathi": 14,
+   "tamil": 17
+  },
+  {
+   "seed": 2,
+   "bitext_test": 133,
+   "messy_test": 61,
+   "messy_test_v2": 57,
+   "marathi": 14,
+   "tamil": 19
+  },
+  {
+   "seed": 3,
+   "bitext_test": 134,
+   "messy_test": 63,
+   "messy_test_v2": 55,
+   "marathi": 13,
+   "tamil": 16
+  },
+  {
+   "seed": 4,
+   "bitext_test": 135,
+   "messy_test": 60,
+   "messy_test_v2": 60,
+   "marathi": 11,
+   "tamil": 16
+  },
+  {
+   "seed": 5,
+   "bitext_test": 133,
+   "messy_test": 63,
+   "messy_test_v2": 52,
+   "marathi": 13,
+   "tamil": 18
+  }
+ ],
+ "LoRA, + English and Hinglish": [
+  {
+   "seed": 1,
+   "bitext_test": 133,
+   "messy_test": 89,
+   "messy_test_v2": 79,
+   "marathi": 26,
+   "tamil": 23
+  },
+  {
+   "seed": 2,
+   "bitext_test": 134,
+   "messy_test": 89,
+   "messy_test_v2": 82,
+   "marathi": 27,
+   "tamil": 21
+  },
+  {
+   "seed": 3,
+   "bitext_test": 133,
+   "messy_test": 91,
+   "messy_test_v2": 77,
+   "marathi": 28,
+   "tamil": 25
+  },
+  {
+   "seed": 4,
+   "bitext_test": 133,
+   "messy_test": 93,
+   "messy_test_v2": 84,
+   "marathi": 23,
+   "tamil": 23
+  },
+  {
+   "seed": 5,
+   "bitext_test": 133,
+   "messy_test": 92,
+   "messy_test_v2": 82,
+   "marathi": 23,
+   "tamil": 20
+  }
+ ],
+ "LoRA, + English, Hinglish, Marathi, Tamil": [
+  {
+   "seed": 1,
+   "bitext_test": 134,
+   "messy_test": 89,
+   "messy_test_v2": 77,
+   "marathi": 31,
+   "tamil": 29
+  },
+  {
+   "seed": 2,
+   "bitext_test": 134,
+   "messy_test": 89,
+   "messy_test_v2": 80,
+   "marathi": 33,
+   "tamil": 32
+  },
+  {
+   "seed": 3,
+   "bitext_test": 134,
+   "messy_test": 88,
+   "messy_test_v2": 82,
+   "marathi": 29,
+   "tamil": 36
+  },
+  {
+   "seed": 4,
+   "bitext_test": 133,
+   "messy_test": 87,
+   "messy_test_v2": 77,
+   "marathi": 32,
+   "tamil": 29
+  },
+  {
+   "seed": 5,
+   "bitext_test": 133,
+   "messy_test": 90,
+   "messy_test_v2": 78,
+   "marathi": 32,
+   "tamil": 33
+  }
+ ]
+}

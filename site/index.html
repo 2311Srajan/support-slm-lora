@@ -27,6 +27,7 @@ button:disabled{opacity:.55;cursor:default}
 .lead{margin:18px 0 0;font-weight:600;font-size:16px}
 .tries{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
 .tries button{font-size:16px;text-align:left}
+.tries small{display:block;font-size:15px;color:var(--soft)}
 #status{min-height:28px;margin:12px 0 0}
 .answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:8px}
 .answers h3{font-size:18px;margin:0;font-weight:600}
@@ -43,28 +44,35 @@ button:disabled{opacity:.55;cursor:default}
 <body>
 <main>
 <h1>99% on the benchmark. 51% on casual English and Hinglish.</h1>
-<p>This DistilBERT model, fine-tuned with LoRA, sorts customer support messages into 27 types. Write a message and compare it before and after 270 casual tickets were added to its training data.</p>
+<p>This DistilBERT model, fine-tuned with LoRA, sorts customer support messages into 27 types. Write a message and compare it before and after 594 short tickets in English, Hinglish, Marathi and Tamil were added to its training data.</p>
 
 <section class="desk" aria-label="Try the model">
 <label for="msg">Customer message</label>
 <textarea id="msg" maxlength="300">when do i get my money back</textarea>
 <button class="go" id="go">Sort message</button>
-<p class="lead">Casual English examples</p>
-<div class="tries" id="en"></div>
+<p class="lead">English examples</p>
+<div class="tries" id="tries"></div>
+<p class="lead">Hinglish examples, with their meaning</p>
+<div class="tries" id="hi"></div>
+<p class="lead">Marathi examples, with their meaning</p>
+<div class="tries" id="mr"></div>
+<p class="lead">Tamil examples, with their meaning</p>
+<div class="tries" id="ta"></div>
 <p id="status" role="status" class="soft">Both models run in your browser, so the first run downloads them. Your message is not sent anywhere.</p>
 <div class="answers" id="answers" aria-live="polite"></div>
 </section>
 
 <h2>Casual messages were the real test</h2>
-<p>Average accuracy over 5 training seeds.</p>
+<p>Average accuracy over 5 training seeds. The casual tests mix English and Hinglish.</p>
 <div class="chart" id="seeds"></div>
+<p>Marathi and Tamil are still weak. With the same tickets, a much simpler TF-IDF model gets 75.9% on Marathi and 77.8% on Tamil, so it beats this model there.</p>
 
 <h2>Hinglish tickets helped more than English ones</h2>
 <p>I retrained a simpler TF-IDF model on different sets of 108 casual tickets and scored each on the second casual test (108 messages).</p>
 <div class="chart" id="abl"></div>
 
 <h2>What this does not show</h2>
-<p>The casual tickets and both casual tests were written with an AI assistant, not by real customers, and the tests are small. Real messages may be harder. A test with messages written by people is the next step.</p>
+<p>The added tickets and the tests for them were written with an AI assistant, not by real customers, and the tests are small. No native speaker has checked the Marathi and Tamil. Real messages may be harder. A test with messages written by people is the next step.</p>
 <p id="served" class="soft"></p>
 <p>Built by <a href="https://2311srajan.github.io/">Srajan Mishra</a>. <a href="https://github.com/2311Srajan/support-slm-lora">Code, data and every run</a></p>
 </main>
@@ -76,9 +84,9 @@ function bar(parent,name,value,cls,label){
   const r=el('div','row'),t=el('div','track'),i=el('i',cls);
   i.style.width=value+'%';t.append(i);r.append(el('span','',name),el('span','num',label),t);parent.append(r);
 }
-for(const [t,b,sb,a,sa] of [['Benchmark test (135 messages)',99.0,.7,98.7,.3],['Casual test 1 (108)',57.8,1.8,84.1,1.7],['Casual test 2 (108)',51.3,3.0,74.8,2.6]]){
+for(const [t,b,sb,a,sa] of [['Benchmark test (135 messages)',99.0,.7,99.0,.4],['Casual test 1 (108)',57.8,1.8,82.0,1.1],['Casual test 2 (108)',51.3,3.0,73.0,2.0],['Marathi (54)',24.1,2.3,58.1,2.8],['Tamil (54)',31.9,2.4,58.9,5.5]]){
   const g=el('div','group');g.append(el('strong','',t));
-  bar(g,'Before casual tickets',b,'b-bg',`${b.toFixed(1)}% ± ${sb.toFixed(1)}`);bar(g,'After casual tickets',a,'a-bg',`${a.toFixed(1)}% ± ${sa.toFixed(1)}`);$('seeds').append(g);
+  bar(g,'Before new tickets',b,'b-bg',`${b.toFixed(1)}% ± ${sb.toFixed(1)}`);bar(g,'After new tickets',a,'a-bg',`${a.toFixed(1)}% ± ${sa.toFixed(1)}`);$('seeds').append(g);
 }
 for(const [t,v,l] of [['No casual tickets',48.1,'48.1%'],['108 English',51.9,'51.9%'],['108 mixed',57.8,'57.8% ± 1.5'],['108 Hinglish',60.9,'60.9% ± 0.8']])
   bar($('abl'),t,v,t==='108 Hinglish'?'a-bg':'n-bg',l);
@@ -87,10 +95,10 @@ for(const [t,v,l] of [['No casual tickets',48.1,'48.1%'],['108 English',51.9,'51
 const FILES='https://raw.githubusercontent.com/2311Srajan/support-slm-lora/gh-pages/';
 let size='';
 fetch(FILES+'info.json').then(r=>r.json()).then(i=>{
-  size=` (about ${i.before.mb+i.after.mb} MB)`;
+  size=` (about ${i.before.mb+i.regional.mb} MB)`;
   if(!ready)$('status').textContent=`Both models run in your browser, so the first run downloads them${size}. Your message is not sent anywhere.`;
   const s=m=>`${i[m].scores.messy_test_v2.correct} of ${i[m].scores.messy_test_v2.n}`;
-  $('served').textContent=`The models on this page come from one run (seed 7) and are compressed to 8 bits. In this form they get ${s('before')} and ${s('after')} right on casual test 2.`;
+  $('served').textContent=`The models on this page are single runs (seed 7 before, seed 1 after), compressed to 8 bits. In this form they get ${s('before')} and ${s('regional')} right on casual test 2. The second gets ${i.regional.scores.marathi.correct} of 54 on Marathi and ${i.regional.scores.tamil.correct} of 54 on Tamil.`;
 }).catch(()=>{});
 
 let ready;
@@ -100,9 +108,9 @@ function load(){
     env.allowLocalModels=true;env.allowRemoteModels=false;env.localModelPath=FILES+'models/';
     const got={};
     const progress=m=>p=>{if(p.status==='progress'&&p.file.endsWith('.onnx')){got[m]=p.progress;
-      $('status').textContent=`Downloading the models${size}: ${Math.floor(((got.before||0)+(got.after||0))/2)}%`}};
+      $('status').textContent=`Downloading the models${size}: ${Math.floor(((got.before||0)+(got.regional||0))/2)}%`}};
     const out={};
-    for(const m of ['before','after'])out[m]=await pipeline('text-classification',m,{dtype:'q8',device:'wasm',progress_callback:progress(m)});
+    for(const m of ['before','regional'])out[m]=await pipeline('text-classification',m,{dtype:'q8',device:'wasm',progress_callback:progress(m)});
     return out;
   })().catch(e=>{ready=undefined;throw e});
 }
@@ -115,10 +123,10 @@ async function sort(){
     const models=await load();
     $('status').textContent='Sorting…';
     const res={};
-    for(const m of ['before','after'])res[m]=await models[m](text,{top_k:3});
+    for(const m of ['before','regional'])res[m]=await models[m](text,{top_k:3});
     if(mine!==turn)return;
     $('answers').replaceChildren();
-    for(const [m,t,c] of [['before','Before casual tickets','b'],['after','After casual tickets','a']]){
+    for(const [m,t,c] of [['before','Before new tickets','b'],['regional','After new tickets','a']]){
       const d=el('div');d.append(el('h3','',t),el('div','top '+c,nice(res[m][0].label)));
       for(const r of res[m])bar(d,nice(r.label),r.score*100,c+'-bg',Math.round(r.score*100)+'%');
       $('answers').append(d);
@@ -129,7 +137,14 @@ async function sort(){
 }
 $('go').onclick=sort;
 for(const t of ['wheres my stuff, its been a week','forgot my password cant log in','typed the wrong address, can u change it','need to talk to a real person','how do I get my invoice?']){
-  const b=el('button','',t);b.onclick=()=>{$('msg').value=t;sort()};$('en').append(b);
+  const b=el('button','',t);b.onclick=()=>{$('msg').value=t;sort()};$('tries').append(b);
+}
+const more={
+  hi:[['mera parcel kahan pahucha','Where has my parcel reached?'],['paise wapas kab tak aayenge bhai','When will I get my money back?'],['kisi insaan se baat karao','Let me talk to a person']],
+  mr:[['mazhe paise ajun parat aale nahit','My money has not come back yet'],['mala kontashi tari bolaycha aahe','I want to talk to someone']],
+  ta:[['en parcel innum varala','My parcel has not come yet'],['password marandhu poiten','I forgot my password']]};
+for(const id in more)for(const [t,meaning] of more[id]){
+  const b=el('button','',t);b.append(el('small','',meaning));b.onclick=()=>{$('msg').value=t;sort()};$(id).append(b);
 }
 </script>
 </body>

@@ -2,7 +2,7 @@ name: demo
 on:
   push:
     branches: [main]
-    paths: ["site/**", "adapter_encoder/**", "adapter_encoder_casual/**", ".github/workflows/demo.yml"]
+    paths: ["site/**", "adapter_encoder/**", "adapter_encoder_casual/**", "adapter_encoder_regional/**", ".github/workflows/demo.yml"]
   workflow_dispatch:
 permissions:
   contents: write

@@ -4,7 +4,7 @@
 
 **Question:** can a small open model, fine-tuned on support tickets, sort them as well as a large hosted model, for less time and money?
 
-**Live demo:** https://2311srajan.github.io/support-slm-lora/ (both LoRA models run in your browser; the first run downloads about 130 MB)
+**Live demo:** https://2311srajan.github.io/support-slm-lora/ (two LoRA models run in your browser; the first run downloads about 130 MB)
 
 By Srajan Mishra. **Status:** the baseline and the LoRA-tuned DistilBERT are measured. Qwen and Gemini are ready to run but not measured yet, so this repo does not claim to beat Gemini.
 
@@ -30,6 +30,23 @@ Mean ± sample SD of correct answers over seeds 1 to 5, which were chosen before
 **The old numbers for the casual model were on the lucky side.** On both messy tests, seed 7 scored higher than all five new seeds. Use the means as the better estimate. The casual tickets still help clearly: on messy test 2 the worst casual seed (77) beats the best Bitext-only seed (60).
 
 The new runs used the same data and training settings, but on an Apple M1 with possibly different package versions, so small differences may not come only from the seed. Every run is in [reports/seeds.md](reports/seeds.md).
+
+### Marathi and Tamil, over 5 seeds
+
+I added 324 short tickets, 162 each in Marathi and Tamil typed in English letters, and retrained with the same settings and seeds. The test has 54 messages per language and was fixed before training.
+
+| System | Bitext test | Messy test 1 | Messy test 2 | Marathi (54) | Tamil (54) |
+|---|---|---|---|---|---|
+| LoRA, Bitext only | 99.0% ± 0.7 | 57.8% ± 1.8 | 51.3% ± 3.0 | 24.1% ± 2.3 | 31.9% ± 2.4 |
+| LoRA, + English and Hinglish | 98.7% ± 0.3 | 84.1% ± 1.7 | 74.8% ± 2.6 | 47.0% ± 4.3 | 41.5% ± 3.6 |
+| LoRA, + English, Hinglish, Marathi, Tamil | 99.0% ± 0.4 | 82.0% ± 1.1 | 73.0% ± 2.0 | 58.1% ± 2.8 | 58.9% ± 5.5 |
+| TF-IDF, + English and Hinglish (one run) | 98.5% | 79.6% | 67.6% | 51.9% | 48.1% |
+| **TF-IDF, + English, Hinglish, Marathi, Tamil (one run)** | 98.5% | 83.3% | 64.8% | **75.9%** | **77.8%** |
+
+- **TF-IDF beats LoRA on Marathi and Tamil**, by about 18 points. A likely reason, not tested here, is that DistilBERT was pretrained on English, while TF-IDF matches pieces of words directly.
+- LoRA improved on both languages but still gets about 4 in 10 messages wrong.
+- Adding the two languages cost LoRA about 2 points on each messy test, which is within the spread between seeds.
+- An AI assistant wrote these tickets and the test. **No native speaker has checked them**, so treat the numbers as a first look. Every run is in [reports/regional.md](reports/regional.md).
 
 ### Single run, seed 7
 
@@ -60,7 +77,7 @@ Measured on 2 CPU cores, one ticket at a time. LoRA trained 906,267 of 67.9M par
 
 ## Run it
 
-Needs Python 3.10 or newer and a few GB of free disk space. The first run downloads the models from Hugging Face. To repeat only the DistilBERT result, run `python evaluate.py encoder_casual`; the trained adapters are in this repo. To train it again, run `python train_encoder.py --casual --out adapter_encoder_casual`. To repeat the 5-seed runs, run `bash run_seeds.sh` after `run.sh` has created `.venv`.
+Needs Python 3.10 or newer and a few GB of free disk space. The first run downloads the models from Hugging Face. To repeat only the DistilBERT result, run `python evaluate.py encoder_casual`; the trained adapters are in this repo. To train it again, run `python train_encoder.py --casual --out adapter_encoder_casual`. To repeat the 5-seed runs, run `bash run_seeds.sh` after `run.sh` has created `.venv`, then `bash run_regional.sh` for Marathi and Tamil.
 
 ```bash
 export GEMINI_API_KEY=...     # optional; leave it out to skip Gemini
@@ -73,6 +90,7 @@ The table is printed at the end and saved in `reports/comparison.md`. If the Gem
 
 - **Train (2,700), dev (135), Bitext test (135):** from the [Bitext customer support dataset](https://github.com/bitext/customer-support-llm-chatbot-training-dataset), licensed CDLA-Sharing-1.0. It is generated from templates. Tickets with the same words, ignoring order, case and punctuation, were removed before splitting.
 - **Casual training tickets (270)** and **messy tests 1 and 2 (108 each):** short English and Hinglish messages, written with an AI assistant for this project. They are not real customer tickets, and no person has checked the labels yet.
+- **Regional training tickets (324)** and **regional test (108):** Marathi and Tamil typed in English letters, also written with an AI assistant and not checked by a native speaker.
 
 ## Method
 
@@ -90,4 +108,4 @@ The table is printed at the end and saved in `reports/comparison.md`. If the Gem
 
 ## Files
 
-`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, `ablation.py` tests which casual data helps, `site/` builds the live demo, and `tests/` holds 12 checks. The code was written with an AI coding assistant.
+`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, `run_regional.sh` and `regional.py` add Marathi and Tamil, `ablation.py` tests which casual data helps, `site/` builds the live demo, and `tests/` holds 12 checks. The code was written with an AI coding assistant.
