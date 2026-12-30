@@ -24,7 +24,7 @@ def load(path, check_tests=True):
             raise SystemExit("The first line must be: text,intent")
         rows = [{"text": (r["text"] or "").strip(), "intent": (r["intent"] or "").strip()} for r in reader]
     known, problems, seen = set(labels()), [], {}
-    files = ["train", "dev", "train_casual", *(SETS if check_tests else ())]
+    files = ["train", "dev", "train_casual", "train_regional", *((*SETS, "regional_test") if check_tests else ())]
     old = {key(r["text"]) for f in files for r in read_jsonl(DATA / f"{f}.jsonl")}
     for i, r in enumerate(rows, start=1):
         k = key(r["text"])

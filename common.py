@@ -21,10 +21,14 @@ def write_jsonl(path, rows):
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
-def training_rows(casual=False, repeat=3):
-    """Bitext tickets, plus the small casual English and Hinglish set repeated to give it weight."""
+def training_rows(casual=False, repeat=3, regional=False):
+    """Bitext tickets, plus the small casual (English, Hinglish) and regional (Marathi, Tamil) sets repeated for weight."""
     rows = read_jsonl(DATA / "train.jsonl")
-    return rows + read_jsonl(DATA / "train_casual.jsonl") * repeat if casual else rows
+    if casual:
+        rows = rows + read_jsonl(DATA / "train_casual.jsonl") * repeat
+    if regional:
+        rows = rows + read_jsonl(DATA / "train_regional.jsonl") * repeat
+    return rows
 
 
 def labels():

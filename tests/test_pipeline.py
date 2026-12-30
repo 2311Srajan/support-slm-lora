@@ -14,14 +14,14 @@ from prepare_data import key  # noqa: E402
 
 
 def test_no_ticket_wording_is_shared_between_train_and_tests():
-    files = ("train", "dev", "train_casual")
+    files = ("train", "dev", "train_casual", "train_regional")
     train = {key(r["text"]) for f in files for r in read_jsonl(DATA / f"{f}.jsonl")}
-    for name in SETS:
+    for name in (*SETS, "regional_test"):
         assert not train & {key(r["text"]) for r in read_jsonl(DATA / f"{name}.jsonl")}
 
 
 def test_every_intent_is_in_every_file():
-    for name in ("train", "dev", "train_casual", *SETS):
+    for name in ("train", "dev", "train_casual", "train_regional", *SETS, "regional_test"):
         assert {r["intent"] for r in read_jsonl(DATA / f"{name}.jsonl")} == set(labels())
 
 

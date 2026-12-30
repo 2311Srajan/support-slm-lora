@@ -1,0 +1,324 @@
+{"text": "mala hi order nako aahe, radd kara", "intent": "cancel_order", "style": "marathi"}
+{"text": "order cancel karaychi aahe", "intent": "cancel_order", "style": "marathi"}
+{"text": "sakali keleli order radd kara na", "intent": "cancel_order", "style": "marathi"}
+{"text": "mazi order kadhun taka, garaj nahi", "intent": "cancel_order", "style": "marathi"}
+{"text": "shevtchi order band kara", "intent": "cancel_order", "style": "marathi"}
+{"text": "he saman nako, order parat ghya", "intent": "cancel_order", "style": "marathi"}
+{"text": "enaku indha order venam, cancel pannunga", "intent": "cancel_order", "style": "tamil"}
+{"text": "order ah radhu seiyanum", "intent": "cancel_order", "style": "tamil"}
+{"text": "kaalaila potta order cancel pannidunga", "intent": "cancel_order", "style": "tamil"}
+{"text": "en order eduthudunga, thevai illa", "intent": "cancel_order", "style": "tamil"}
+{"text": "kadaisi order ah niruthunga", "intent": "cancel_order", "style": "tamil"}
+{"text": "indha saaman venam, order cancel pannunga", "intent": "cancel_order", "style": "tamil"}
+{"text": "order madhe rang badlaycha aahe", "intent": "change_order", "style": "marathi"}
+{"text": "ek vastu order madhun kadha", "intent": "change_order", "style": "marathi"}
+{"text": "order madhli quantity kami kara", "intent": "change_order", "style": "marathi"}
+{"text": "chukicha model nivadla, order badla", "intent": "change_order", "style": "marathi"}
+{"text": "order edit kashi karaychi", "intent": "change_order", "style": "marathi"}
+{"text": "order madhe ajun ek vastu ghala", "intent": "change_order", "style": "marathi"}
+{"text": "order la colour maathanum", "intent": "change_order", "style": "tamil"}
+{"text": "order la irundhu oru porul eduthudunga", "intent": "change_order", "style": "tamil"}
+{"text": "order la quantity korainga", "intent": "change_order", "style": "tamil"}
+{"text": "thappana model select panniten, order maathunga", "intent": "change_order", "style": "tamil"}
+{"text": "order eppadi edit panradhu", "intent": "change_order", "style": "tamil"}
+{"text": "order la innoru porul serunga", "intent": "change_order", "style": "tamil"}
+{"text": "delivery cha patta badla", "intent": "change_shipping_address", "style": "marathi"}
+{"text": "mi ghar badlla, navin patta ghya", "intent": "change_shipping_address", "style": "marathi"}
+{"text": "pincode chukla aahe, badlun dya", "intent": "change_shipping_address", "style": "marathi"}
+{"text": "order office chya pattyavar pathva", "intent": "change_shipping_address", "style": "marathi"}
+{"text": "junya pattyavar pathvu naka", "intent": "change_shipping_address", "style": "marathi"}
+{"text": "mazha shipping address badlaycha aahe", "intent": "change_shipping_address", "style": "marathi"}
+{"text": "delivery address maathunga", "intent": "change_shipping_address", "style": "tamil"}
+{"text": "veedu maathiten, pudhu address eduthukonga", "intent": "change_shipping_address", "style": "tamil"}
+{"text": "pincode thappu, maathi kudunga", "intent": "change_shipping_address", "style": "tamil"}
+{"text": "order ah office address ku anuppunga", "intent": "change_shipping_address", "style": "tamil"}
+{"text": "pazhaya address ku anuppadheenga", "intent": "change_shipping_address", "style": "tamil"}
+{"text": "en shipping address maathanum", "intent": "change_shipping_address", "style": "tamil"}
+{"text": "cancel charge kiti aahe", "intent": "check_cancellation_fee", "style": "marathi"}
+{"text": "order radd karayla paise lagtat ka", "intent": "check_cancellation_fee", "style": "marathi"}
+{"text": "cancellation fee sanga", "intent": "check_cancellation_fee", "style": "marathi"}
+{"text": "radd kelyavar kiti paise kaplyat jatat", "intent": "check_cancellation_fee", "style": "marathi"}
+{"text": "phukat cancel karta yeta ka", "intent": "check_cancellation_fee", "style": "marathi"}
+{"text": "order radd karnyacha shulk kay", "intent": "check_cancellation_fee", "style": "marathi"}
+{"text": "cancel charge evlo", "intent": "check_cancellation_fee", "style": "tamil"}
+{"text": "order radhu panna kaasu aaguma", "intent": "check_cancellation_fee", "style": "tamil"}
+{"text": "cancellation fee sollunga", "intent": "check_cancellation_fee", "style": "tamil"}
+{"text": "cancel panna evlo kaasu kazhipeenga", "intent": "check_cancellation_fee", "style": "tamil"}
+{"text": "free ah cancel panna mudiyuma", "intent": "check_cancellation_fee", "style": "tamil"}
+{"text": "order radhu panna kattanam enna", "intent": "check_cancellation_fee", "style": "tamil"}
+{"text": "mazha bill dakhva", "intent": "check_invoice", "style": "marathi"}
+{"text": "magchya order cha invoice pahaycha", "intent": "check_invoice", "style": "marathi"}
+{"text": "bill chi rakkam tapasaychi aahe", "intent": "check_invoice", "style": "marathi"}
+{"text": "mazhe invoice kuthe distil", "intent": "check_invoice", "style": "marathi"}
+{"text": "bill madhe GST kiti aahe baghaycha", "intent": "check_invoice", "style": "marathi"}
+{"text": "order cha bill ekda baghu dya", "intent": "check_invoice", "style": "marathi"}
+{"text": "en bill kaaminga", "intent": "check_invoice", "style": "tamil"}
+{"text": "pona order oda invoice paakanum", "intent": "check_invoice", "style": "tamil"}
+{"text": "bill amount check pannanum", "intent": "check_invoice", "style": "tamil"}
+{"text": "en invoice ellam enga theriyum", "intent": "check_invoice", "style": "tamil"}
+{"text": "bill la GST evlo nu check pannanum", "intent": "check_invoice", "style": "tamil"}
+{"text": "order bill oru thadava paakanum", "intent": "check_invoice", "style": "tamil"}
+{"text": "payment che konte paryay aahet", "intent": "check_payment_methods", "style": "marathi"}
+{"text": "google pay chalta ka", "intent": "check_payment_methods", "style": "marathi"}
+{"text": "cash on delivery aahe ka", "intent": "check_payment_methods", "style": "marathi"}
+{"text": "kontya card ne payment hota", "intent": "check_payment_methods", "style": "marathi"}
+{"text": "emi var gheta yeil ka", "intent": "check_payment_methods", "style": "marathi"}
+{"text": "net banking chalel ka", "intent": "check_payment_methods", "style": "marathi"}
+{"text": "payment ku enna vazhi iruku", "intent": "check_payment_methods", "style": "tamil"}
+{"text": "google pay accept panveengala", "intent": "check_payment_methods", "style": "tamil"}
+{"text": "cash on delivery iruka", "intent": "check_payment_methods", "style": "tamil"}
+{"text": "endha card la payment pannalam", "intent": "check_payment_methods", "style": "tamil"}
+{"text": "emi la vaanga mudiyuma", "intent": "check_payment_methods", "style": "tamil"}
+{"text": "net banking use pannalama", "intent": "check_payment_methods", "style": "tamil"}
+{"text": "refund policy kay aahe", "intent": "check_refund_policy", "style": "marathi"}
+{"text": "refund chya ati sanga", "intent": "check_refund_policy", "style": "marathi"}
+{"text": "ughadlelya vastu var refund milto ka", "intent": "check_refund_policy", "style": "marathi"}
+{"text": "sale madhlya vastu cha refund hoto ka", "intent": "check_refund_policy", "style": "marathi"}
+{"text": "paise parat dyaycha niyam samjva", "intent": "check_refund_policy", "style": "marathi"}
+{"text": "refund sathi kiti divas mudat aste", "intent": "check_refund_policy", "style": "marathi"}
+{"text": "refund policy enna", "intent": "check_refund_policy", "style": "tamil"}
+{"text": "refund oda nibandhanai sollunga", "intent": "check_refund_policy", "style": "tamil"}
+{"text": "open panna porul ku refund kidaikuma", "intent": "check_refund_policy", "style": "tamil"}
+{"text": "sale la vaangina porul ku refund unda", "intent": "check_refund_policy", "style": "tamil"}
+{"text": "kaasu thirupi tharra vidhi enna nu sollunga", "intent": "check_refund_policy", "style": "tamil"}
+{"text": "refund ketka ethana naal time iruku", "intent": "check_refund_policy", "style": "tamil"}
+{"text": "mala takrar karaychi aahe", "intent": "complaint", "style": "marathi"}
+{"text": "tumchi service ekdam bekar aahe", "intent": "complaint", "style": "marathi"}
+{"text": "tumcha staff nit bolat nahi", "intent": "complaint", "style": "marathi"}
+{"text": "mi tumchyavar khup naraj aahe", "intent": "complaint", "style": "marathi"}
+{"text": "takrar kuthe karaychi", "intent": "complaint", "style": "marathi"}
+{"text": "kitida sangitla tari koni aikat nahi", "intent": "complaint", "style": "marathi"}
+{"text": "enaku pugaar kudukanum", "intent": "complaint", "style": "tamil"}
+{"text": "unga service romba mosam", "intent": "complaint", "style": "tamil"}
+{"text": "unga staff mariyadhaiya pesa maatraanga", "intent": "complaint", "style": "tamil"}
+{"text": "naan unga mela romba kovama iruken", "intent": "complaint", "style": "tamil"}
+{"text": "complaint enga panradhu", "intent": "complaint", "style": "tamil"}
+{"text": "ethana thadava sonnalum yaarum kekala", "intent": "complaint", "style": "tamil"}
+{"text": "customer care cha number dya", "intent": "contact_customer_service", "style": "marathi"}
+{"text": "support team shi sampark kasa karu", "intent": "contact_customer_service", "style": "marathi"}
+{"text": "customer service cha email kay", "intent": "contact_customer_service", "style": "marathi"}
+{"text": "helpline kiti vajta suru aste", "intent": "contact_customer_service", "style": "marathi"}
+{"text": "madat kendra cha phone number hava", "intent": "contact_customer_service", "style": "marathi"}
+{"text": "tumhala call kevha karu shakto", "intent": "contact_customer_service", "style": "marathi"}
+{"text": "customer care number kudunga", "intent": "contact_customer_service", "style": "tamil"}
+{"text": "support team ah eppadi thodarbu kolradhu", "intent": "contact_customer_service", "style": "tamil"}
+{"text": "customer service email enna", "intent": "contact_customer_service", "style": "tamil"}
+{"text": "helpline ethana manikku open aagum", "intent": "contact_customer_service", "style": "tamil"}
+{"text": "udhavi maiyam phone number venum", "intent": "contact_customer_service", "style": "tamil"}
+{"text": "ungaluku eppo call pannalam", "intent": "contact_customer_service", "style": "tamil"}
+{"text": "mala agent shi bolaycha aahe", "intent": "contact_human_agent", "style": "marathi"}
+{"text": "robot nako, manus pahije", "intent": "contact_human_agent", "style": "marathi"}
+{"text": "kontyatari adhikaryashi jodun dya", "intent": "contact_human_agent", "style": "marathi"}
+{"text": "live agent dya lagech", "intent": "contact_human_agent", "style": "marathi"}
+{"text": "kharya mansala bolva", "intent": "contact_human_agent", "style": "marathi"}
+{"text": "manager shi bolna karun dya", "intent": "contact_human_agent", "style": "marathi"}
+{"text": "enaku agent kitta pesanum", "intent": "contact_human_agent", "style": "tamil"}
+{"text": "robot venam, manushan venum", "intent": "contact_human_agent", "style": "tamil"}
+{"text": "yaaravadhu adhikaari kitta connect pannunga", "intent": "contact_human_agent", "style": "tamil"}
+{"text": "live agent udane kudunga", "intent": "contact_human_agent", "style": "tamil"}
+{"text": "nijamana aal ah koopidunga", "intent": "contact_human_agent", "style": "tamil"}
+{"text": "manager kitta pesa vainga", "intent": "contact_human_agent", "style": "tamil"}
+{"text": "navin account banvaycha aahe", "intent": "create_account", "style": "marathi"}
+{"text": "account kasa ughadu", "intent": "create_account", "style": "marathi"}
+{"text": "mala sign up karaycha aahe", "intent": "create_account", "style": "marathi"}
+{"text": "navin id tayar kara", "intent": "create_account", "style": "marathi"}
+{"text": "pahilyandach register karaycha aahe", "intent": "create_account", "style": "marathi"}
+{"text": "mazhya sathi khata suru kara", "intent": "create_account", "style": "marathi"}
+{"text": "pudhu account create pannanum", "intent": "create_account", "style": "tamil"}
+{"text": "account eppadi open panradhu", "intent": "create_account", "style": "tamil"}
+{"text": "enaku sign up pannanum", "intent": "create_account", "style": "tamil"}
+{"text": "pudhu id uruvaakunga", "intent": "create_account", "style": "tamil"}
+{"text": "mudhal thadava register pannanum", "intent": "create_account", "style": "tamil"}
+{"text": "enakaga oru account aarambinga", "intent": "create_account", "style": "tamil"}
+{"text": "mazha account delete kara", "intent": "delete_account", "style": "marathi"}
+{"text": "mala account nako aahe, kadhun taka", "intent": "delete_account", "style": "marathi"}
+{"text": "khata band karaycha aahe", "intent": "delete_account", "style": "marathi"}
+{"text": "mazhi id kadhaychi aahe", "intent": "delete_account", "style": "marathi"}
+{"text": "account kasa delete karu", "intent": "delete_account", "style": "marathi"}
+{"text": "mazhi sagli mahiti ani account pusun taka", "intent": "delete_account", "style": "marathi"}
+{"text": "en account delete pannunga", "intent": "delete_account", "style": "tamil"}
+{"text": "enaku account venam, eduthudunga", "intent": "delete_account", "style": "tamil"}
+{"text": "account ah moodanum", "intent": "delete_account", "style": "tamil"}
+{"text": "en id ah neekanum", "intent": "delete_account", "style": "tamil"}
+{"text": "account eppadi delete panradhu", "intent": "delete_account", "style": "tamil"}
+{"text": "en ella thagavalum account um azhichidunga", "intent": "delete_account", "style": "tamil"}
+{"text": "delivery che paryay sanga", "intent": "delivery_options", "style": "marathi"}
+{"text": "express delivery aahe ka", "intent": "delivery_options", "style": "marathi"}
+{"text": "udya milel ashi delivery aste ka", "intent": "delivery_options", "style": "marathi"}
+{"text": "store madhun pickup karta yeto ka", "intent": "delivery_options", "style": "marathi"}
+{"text": "saman kontya prakare pathavta", "intent": "delivery_options", "style": "marathi"}
+{"text": "ratri delivery karta ka", "intent": "delivery_options", "style": "marathi"}
+{"text": "delivery options sollunga", "intent": "delivery_options", "style": "tamil"}
+{"text": "express delivery iruka", "intent": "delivery_options", "style": "tamil"}
+{"text": "naalaike kidaikira delivery unda", "intent": "delivery_options", "style": "tamil"}
+{"text": "store la pickup panna mudiyuma", "intent": "delivery_options", "style": "tamil"}
+{"text": "saaman endha vidhama anuppuveenga", "intent": "delivery_options", "style": "tamil"}
+{"text": "raathiri delivery pannuveengala", "intent": "delivery_options", "style": "tamil"}
+{"text": "delivery la kiti divas lagtil", "intent": "delivery_period", "style": "marathi"}
+{"text": "Pune la kiti divsat pohochta", "intent": "delivery_period", "style": "marathi"}
+{"text": "saman yayla kiti vel lagto", "intent": "delivery_period", "style": "marathi"}
+{"text": "ata order keli tar udya yeil ka", "intent": "delivery_period", "style": "marathi"}
+{"text": "normal delivery kiti divsachi aste", "intent": "delivery_period", "style": "marathi"}
+{"text": "order kadhiparyant pohochel aaj keli tar", "intent": "delivery_period", "style": "marathi"}
+{"text": "delivery ku ethana naal aagum", "intent": "delivery_period", "style": "tamil"}
+{"text": "Chennai ku ethana naal la varum", "intent": "delivery_period", "style": "tamil"}
+{"text": "saaman vara evlo neram edukum", "intent": "delivery_period", "style": "tamil"}
+{"text": "ippo order panna naalaiku varuma", "intent": "delivery_period", "style": "tamil"}
+{"text": "normal delivery ethana naal", "intent": "delivery_period", "style": "tamil"}
+{"text": "innaiku order panna eppo vandhu serum", "intent": "delivery_period", "style": "tamil"}
+{"text": "account madhla email badla", "intent": "edit_account", "style": "marathi"}
+{"text": "mazhi mahiti update karaychi aahe", "intent": "edit_account", "style": "marathi"}
+{"text": "profile madhe naav durust karaycha aahe", "intent": "edit_account", "style": "marathi"}
+{"text": "mobile number navin takaycha aahe khatyat", "intent": "edit_account", "style": "marathi"}
+{"text": "janma tarikh chukli aahe profile madhe", "intent": "edit_account", "style": "marathi"}
+{"text": "profile kashi edit karu", "intent": "edit_account", "style": "marathi"}
+{"text": "account la email maathunga", "intent": "edit_account", "style": "tamil"}
+{"text": "en thagaval update pannanum", "intent": "edit_account", "style": "tamil"}
+{"text": "profile la peru sari pannanum", "intent": "edit_account", "style": "tamil"}
+{"text": "account la pudhu mobile number podanum", "intent": "edit_account", "style": "tamil"}
+{"text": "profile la pirandha thedhi thappa iruku", "intent": "edit_account", "style": "tamil"}
+{"text": "profile eppadi edit panradhu", "intent": "edit_account", "style": "tamil"}
+{"text": "mala invoice pathva", "intent": "get_invoice", "style": "marathi"}
+{"text": "bill download kasa karu", "intent": "get_invoice", "style": "marathi"}
+{"text": "GST bill pahije", "intent": "get_invoice", "style": "marathi"}
+{"text": "order cha bill email kara", "intent": "get_invoice", "style": "marathi"}
+{"text": "office sathi pakka bill hava", "intent": "get_invoice", "style": "marathi"}
+{"text": "invoice chi copy dya", "intent": "get_invoice", "style": "marathi"}
+{"text": "enaku invoice anuppunga", "intent": "get_invoice", "style": "tamil"}
+{"text": "bill eppadi download panradhu", "intent": "get_invoice", "style": "tamil"}
+{"text": "GST bill venum", "intent": "get_invoice", "style": "tamil"}
+{"text": "order bill ah email pannunga", "intent": "get_invoice", "style": "tamil"}
+{"text": "office ku proper bill venum", "intent": "get_invoice", "style": "tamil"}
+{"text": "invoice copy kudunga", "intent": "get_invoice", "style": "tamil"}
+{"text": "mala refund pahije", "intent": "get_refund", "style": "marathi"}
+{"text": "mazhe paise parat kara", "intent": "get_refund", "style": "marathi"}
+{"text": "saman kharab aahe, refund dya", "intent": "get_refund", "style": "marathi"}
+{"text": "vastu avadli nahi, paise dya parat", "intent": "get_refund", "style": "marathi"}
+{"text": "dusrach product aala, refund kara", "intent": "get_refund", "style": "marathi"}
+{"text": "he chalat nahi, mazhe paise dya", "intent": "get_refund", "style": "marathi"}
+{"text": "enaku refund venum", "intent": "get_refund", "style": "tamil"}
+{"text": "en kaasu thirupi kudunga", "intent": "get_refund", "style": "tamil"}
+{"text": "saaman kettu poiruku, refund kudunga", "intent": "get_refund", "style": "tamil"}
+{"text": "porul pidikala, kaasu thirupi thaanga", "intent": "get_refund", "style": "tamil"}
+{"text": "vera product vandhuchu, refund pannunga", "intent": "get_refund", "style": "tamil"}
+{"text": "idhu velai seiyala, en kaasu kudunga", "intent": "get_refund", "style": "tamil"}
+{"text": "newsletter suru karaycha aahe", "intent": "newsletter_subscription", "style": "marathi"}
+{"text": "mala newsletter nako, unsubscribe kara", "intent": "newsletter_subscription", "style": "marathi"}
+{"text": "offers che mail band kara", "intent": "newsletter_subscription", "style": "marathi"}
+{"text": "mailing list madhun mazha naav kadha", "intent": "newsletter_subscription", "style": "marathi"}
+{"text": "mala offers che mail pahijet", "intent": "newsletter_subscription", "style": "marathi"}
+{"text": "email subscription kasa band karu", "intent": "newsletter_subscription", "style": "marathi"}
+{"text": "newsletter subscribe pannanum", "intent": "newsletter_subscription", "style": "tamil"}
+{"text": "enaku newsletter venam, unsubscribe pannunga", "intent": "newsletter_subscription", "style": "tamil"}
+{"text": "offer mail ah niruthunga", "intent": "newsletter_subscription", "style": "tamil"}
+{"text": "mailing list la irundhu en peru edunga", "intent": "newsletter_subscription", "style": "tamil"}
+{"text": "enaku offer mail venum", "intent": "newsletter_subscription", "style": "tamil"}
+{"text": "email subscription eppadi niruthradhu", "intent": "newsletter_subscription", "style": "tamil"}
+{"text": "payment hot nahi", "intent": "payment_issue", "style": "marathi"}
+{"text": "paise kaple pan order confirm nahi", "intent": "payment_issue", "style": "marathi"}
+{"text": "card decline jhala", "intent": "payment_issue", "style": "marathi"}
+{"text": "don vela paise kaple gele", "intent": "payment_issue", "style": "marathi"}
+{"text": "upi payment fail hotay", "intent": "payment_issue", "style": "marathi"}
+{"text": "payment page adakla aahe", "intent": "payment_issue", "style": "marathi"}
+{"text": "payment aaga maatengudhu", "intent": "payment_issue", "style": "tamil"}
+{"text": "kaasu cut aachu aana order confirm aagala", "intent": "payment_issue", "style": "tamil"}
+{"text": "card decline aagiduchu", "intent": "payment_issue", "style": "tamil"}
+{"text": "rendu thadava kaasu eduthutaanga", "intent": "payment_issue", "style": "tamil"}
+{"text": "upi payment fail aagudhu", "intent": "payment_issue", "style": "tamil"}
+{"text": "payment page maatikichu", "intent": "payment_issue", "style": "tamil"}
+{"text": "mala order karaycha aahe", "intent": "place_order", "style": "marathi"}
+{"text": "ha shirt magvaycha aahe", "intent": "place_order", "style": "marathi"}
+{"text": "ek headphone order kara", "intent": "place_order", "style": "marathi"}
+{"text": "kahi kharedi karaychi aahe, kashi karu", "intent": "place_order", "style": "marathi"}
+{"text": "mazhya sathi he pustak magva", "intent": "place_order", "style": "marathi"}
+{"text": "tumchya site varun saman kasa magvaycha", "intent": "place_order", "style": "marathi"}
+{"text": "enaku order pannanum", "intent": "place_order", "style": "tamil"}
+{"text": "indha shirt vaanganum", "intent": "place_order", "style": "tamil"}
+{"text": "oru headphone order pannunga", "intent": "place_order", "style": "tamil"}
+{"text": "edhavadhu vaanganum, eppadi panradhu", "intent": "place_order", "style": "tamil"}
+{"text": "enakaga indha book order podunga", "intent": "place_order", "style": "tamil"}
+{"text": "unga site la saaman eppadi vaanguradhu", "intent": "place_order", "style": "tamil"}
+{"text": "password athvat nahi", "intent": "recover_password", "style": "marathi"}
+{"text": "password reset kara", "intent": "recover_password", "style": "marathi"}
+{"text": "login cha password visarla", "intent": "recover_password", "style": "marathi"}
+{"text": "navin password sathi link pathva", "intent": "recover_password", "style": "marathi"}
+{"text": "pin chalat nahi, navin pahije", "intent": "recover_password", "style": "marathi"}
+{"text": "password chukicha sangtay, account ughdat nahi", "intent": "recover_password", "style": "marathi"}
+{"text": "password nyabagam illa", "intent": "recover_password", "style": "tamil"}
+{"text": "password reset pannunga", "intent": "recover_password", "style": "tamil"}
+{"text": "login password marandhu pochu", "intent": "recover_password", "style": "tamil"}
+{"text": "pudhu password ku link anuppunga", "intent": "recover_password", "style": "tamil"}
+{"text": "pin work aagala, pudhusu venum", "intent": "recover_password", "style": "tamil"}
+{"text": "password thappu nu solludhu, account open aagala", "intent": "recover_password", "style": "tamil"}
+{"text": "sign up hot nahi", "intent": "registration_problems", "style": "marathi"}
+{"text": "account banat nahi, error yetoy", "intent": "registration_problems", "style": "marathi"}
+{"text": "register kartana problem yete", "intent": "registration_problems", "style": "marathi"}
+{"text": "registration page ughdat nahi", "intent": "registration_problems", "style": "marathi"}
+{"text": "signup sathi otp aala nahi", "intent": "registration_problems", "style": "marathi"}
+{"text": "nondani sarkhi fail hote", "intent": "registration_problems", "style": "marathi"}
+{"text": "sign up aaga maatengudhu", "intent": "registration_problems", "style": "tamil"}
+{"text": "account create aagala, error varudhu", "intent": "registration_problems", "style": "tamil"}
+{"text": "register panrapo problem varudhu", "intent": "registration_problems", "style": "tamil"}
+{"text": "registration page open aagala", "intent": "registration_problems", "style": "tamil"}
+{"text": "signup ku otp varave illa", "intent": "registration_problems", "style": "tamil"}
+{"text": "registration thirumba thirumba fail aagudhu", "intent": "registration_problems", "style": "tamil"}
+{"text": "mala review lihaycha aahe", "intent": "review", "style": "marathi"}
+{"text": "product var feedback dyaycha aahe", "intent": "review", "style": "marathi"}
+{"text": "rating kashi deu", "intent": "review", "style": "marathi"}
+{"text": "5 star dyayche aahet mala", "intent": "review", "style": "marathi"}
+{"text": "review kuthe takaycha", "intent": "review", "style": "marathi"}
+{"text": "vastu kashi vatli te sangaycha aahe", "intent": "review", "style": "marathi"}
+{"text": "enaku review ezhudhanum", "intent": "review", "style": "tamil"}
+{"text": "product pathi feedback kudukanum", "intent": "review", "style": "tamil"}
+{"text": "rating eppadi kudukradhu", "intent": "review", "style": "tamil"}
+{"text": "5 star kudukanum", "intent": "review", "style": "tamil"}
+{"text": "review enga podradhu", "intent": "review", "style": "tamil"}
+{"text": "porul eppadi irundhuchu nu sollanum", "intent": "review", "style": "tamil"}
+{"text": "navin address add karaycha aahe", "intent": "set_up_shipping_address", "style": "marathi"}
+{"text": "delivery address kasa taku", "intent": "set_up_shipping_address", "style": "marathi"}
+{"text": "account madhe patta save kara", "intent": "set_up_shipping_address", "style": "marathi"}
+{"text": "shipping address set karaycha aahe", "intent": "set_up_shipping_address", "style": "marathi"}
+{"text": "mazha patta khatyat ghala", "intent": "set_up_shipping_address", "style": "marathi"}
+{"text": "dusra address pan jodaycha aahe", "intent": "set_up_shipping_address", "style": "marathi"}
+{"text": "pudhu address add pannanum", "intent": "set_up_shipping_address", "style": "tamil"}
+{"text": "delivery address eppadi podradhu", "intent": "set_up_shipping_address", "style": "tamil"}
+{"text": "account la address save pannunga", "intent": "set_up_shipping_address", "style": "tamil"}
+{"text": "shipping address set pannanum", "intent": "set_up_shipping_address", "style": "tamil"}
+{"text": "en address ah account la serunga", "intent": "set_up_shipping_address", "style": "tamil"}
+{"text": "rendavadhu address um add pannanum", "intent": "set_up_shipping_address", "style": "tamil"}
+{"text": "dusrya account ne login karaycha aahe", "intent": "switch_account", "style": "marathi"}
+{"text": "account badlaycha aahe mala", "intent": "switch_account", "style": "marathi"}
+{"text": "mazhe don account aahet, dusra ughda", "intent": "switch_account", "style": "marathi"}
+{"text": "hya id madhun baher padun dusrit jaycha", "intent": "switch_account", "style": "marathi"}
+{"text": "dusrya profile var kasa jau", "intent": "switch_account", "style": "marathi"}
+{"text": "ha bhavacha account aahe, mazha pahije", "intent": "switch_account", "style": "marathi"}
+{"text": "vera account la login pannanum", "intent": "switch_account", "style": "tamil"}
+{"text": "account maaranum enaku", "intent": "switch_account", "style": "tamil"}
+{"text": "enaku rendu account iruku, innonna open pannunga", "intent": "switch_account", "style": "tamil"}
+{"text": "indha id la irundhu veliya vandhu vera id ku poganum", "intent": "switch_account", "style": "tamil"}
+{"text": "vera profile ku eppadi poradhu", "intent": "switch_account", "style": "tamil"}
+{"text": "idhu thambi account, en account venum", "intent": "switch_account", "style": "tamil"}
+{"text": "mazhi order kuthe aahe", "intent": "track_order", "style": "marathi"}
+{"text": "order track karaychi aahe", "intent": "track_order", "style": "marathi"}
+{"text": "parcel kuthparyant aala", "intent": "track_order", "style": "marathi"}
+{"text": "delivery status sanga", "intent": "track_order", "style": "marathi"}
+{"text": "courier kuthe pohochla", "intent": "track_order", "style": "marathi"}
+{"text": "mazha saman nighala ka", "intent": "track_order", "style": "marathi"}
+{"text": "en order enga iruku", "intent": "track_order", "style": "tamil"}
+{"text": "order track pannanum", "intent": "track_order", "style": "tamil"}
+{"text": "parcel edhu varaikum vandhuruku", "intent": "track_order", "style": "tamil"}
+{"text": "delivery status sollunga", "intent": "track_order", "style": "tamil"}
+{"text": "courier enga vandhuruku", "intent": "track_order", "style": "tamil"}
+{"text": "en saaman anupiyacha", "intent": "track_order", "style": "tamil"}
+{"text": "refund cha status kay aahe", "intent": "track_refund", "style": "marathi"}
+{"text": "paise parat kadhi yetil", "intent": "track_refund", "style": "marathi"}
+{"text": "refund ajun milala nahi", "intent": "track_refund", "style": "marathi"}
+{"text": "refund process jhala ka", "intent": "track_refund", "style": "marathi"}
+{"text": "vastu parat keli pan paise aale nahit", "intent": "track_refund", "style": "marathi"}
+{"text": "mazha refund kadhi jama hoil", "intent": "track_refund", "style": "marathi"}
+{"text": "refund status enna", "intent": "track_refund", "style": "tamil"}
+{"text": "kaasu thirumba eppo varum", "intent": "track_refund", "style": "tamil"}
+{"text": "refund innum kidaikala", "intent": "track_refund", "style": "tamil"}
+{"text": "refund process aagiducha", "intent": "track_refund", "style": "tamil"}
+{"text": "porul thirupi anupiten aana kaasu varala", "intent": "track_refund", "style": "tamil"}
+{"text": "en refund eppo credit aagum", "intent": "track_refund", "style": "tamil"}

@@ -9,11 +9,11 @@ import urllib.request
 from common import DATA, REPORTS, ROOT, SETS, labels, messages, parse, read_jsonl, score, system_prompt, training_rows, write_jsonl
 
 
-def tfidf(casual=False):
+def tfidf(casual=False, regional=False):
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.linear_model import LogisticRegression
     from sklearn.pipeline import make_pipeline, make_union
-    train = training_rows(casual)
+    train = training_rows(casual, regional=regional)
     model = make_pipeline(
         make_union(TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True),
                    TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True)),
