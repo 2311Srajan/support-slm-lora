@@ -4,6 +4,8 @@
 
 **Question:** can a small open model, fine-tuned on support tickets, sort them as well as a large hosted model, for less time and money?
 
+**Live demo:** https://2311srajan.github.io/support-slm-lora/ (both LoRA models run in your browser; the first run downloads about 130 MB)
+
 By Srajan Mishra. **Status:** the baseline and the LoRA-tuned DistilBERT are measured. Qwen and Gemini are ready to run but not measured yet, so this repo does not claim to beat Gemini.
 
 ## Task
@@ -52,6 +54,8 @@ Measured on 2 CPU cores, one ticket at a time. LoRA trained 906,267 of 67.9M par
 - More data helped more than the bigger model did. With the same casual tickets, TF-IDF reaches 73 against 85 for LoRA (p = 0.07), at about 1/20 of the time per ticket.
 - Over 5 seeds, the LoRA model with casual tickets averages 80.8 on messy test 2, so its lead over TF-IDF (73) is smaller than the single run showed.
 
+**Which casual data helps?** `ablation.py` retrains the TF-IDF model on subsets of the casual tickets (5 random subsets, mean ± sample SD). With the same 108 extra tickets, messy test 2 reaches 51.9% with English only, 57.8% ± 1.5 with a mix and **60.9% ± 0.8 with Hinglish only**. It reaches 67.6% with all 270 and is still rising. This covers TF-IDF only, not LoRA. Full table: [reports/ablation.md](reports/ablation.md).
+
 **How the test was kept fair.** Messy test 1 had already been scored when the casual tickets were written, so messy test 2 was written for this comparison and no model was changed after scoring it. No test wording is in the training data. One limit remains: the same AI assistant wrote the casual tickets and both messy tests, so real customer messages could be harder.
 
 ## Run it
@@ -86,4 +90,4 @@ The table is printed at the end and saved in `reports/comparison.md`. If the Gem
 
 ## Files
 
-`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, and `tests/` holds 12 checks. The code was written with an AI coding assistant.
+`prepare_data.py` builds the data, `train_encoder.py` trains DistilBERT, `train_lora.py` trains Qwen, `evaluate.py` scores one system, `compare.py` makes the table, `run_seeds.sh` and `seeds.py` repeat training over 5 seeds, `ablation.py` tests which casual data helps, `site/` builds the live demo, and `tests/` holds 12 checks. The code was written with an AI coding assistant.

@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 data/bitext_raw.csv
 .seed_runs/
+_site/

@@ -1,0 +1,29 @@
+name: demo
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "adapter_encoder/**", "adapter_encoder_casual/**", ".github/workflows/demo.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: demo
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install "transformers>=4.56,<5" "peft>=0.17" onnx onnxruntime
+      - run: python site/build.py
+      - name: Publish to the gh-pages branch
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "Srajan Mishra"
+          git config user.email "09srajanmishra@gmail.com"
+          git add -A
+          git commit -qm "Publish demo from ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages

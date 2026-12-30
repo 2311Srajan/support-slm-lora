@@ -1,0 +1,518 @@
+[
+ {
+  "plan": "none",
+  "per_intent": 0,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 53,
+    "english": 30,
+    "hinglish": 23
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 52,
+    "english": 32,
+    "hinglish": 20
+   }
+  ]
+ },
+ {
+  "plan": "mixed, 1 per intent",
+  "per_intent": 1,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 64,
+    "english": 34,
+    "hinglish": 30
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 57,
+    "english": 33,
+    "hinglish": 24
+   },
+   {
+    "seed": 2,
+    "test": "messy_test",
+    "all": 59,
+    "english": 33,
+    "hinglish": 26
+   },
+   {
+    "seed": 2,
+    "test": "messy_test_v2",
+    "all": 58,
+    "english": 34,
+    "hinglish": 24
+   },
+   {
+    "seed": 3,
+    "test": "messy_test",
+    "all": 55,
+    "english": 29,
+    "hinglish": 26
+   },
+   {
+    "seed": 3,
+    "test": "messy_test_v2",
+    "all": 53,
+    "english": 32,
+    "hinglish": 21
+   },
+   {
+    "seed": 4,
+    "test": "messy_test",
+    "all": 64,
+    "english": 32,
+    "hinglish": 32
+   },
+   {
+    "seed": 4,
+    "test": "messy_test_v2",
+    "all": 56,
+    "english": 32,
+    "hinglish": 24
+   },
+   {
+    "seed": 5,
+    "test": "messy_test",
+    "all": 61,
+    "english": 32,
+    "hinglish": 29
+   },
+   {
+    "seed": 5,
+    "test": "messy_test_v2",
+    "all": 55,
+    "english": 31,
+    "hinglish": 24
+   }
+  ]
+ },
+ {
+  "plan": "mixed, 2 per intent",
+  "per_intent": 2,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 62,
+    "english": 34,
+    "hinglish": 28
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 61,
+    "english": 35,
+    "hinglish": 26
+   },
+   {
+    "seed": 2,
+    "test": "messy_test",
+    "all": 67,
+    "english": 33,
+    "hinglish": 34
+   },
+   {
+    "seed": 2,
+    "test": "messy_test_v2",
+    "all": 61,
+    "english": 34,
+    "hinglish": 27
+   },
+   {
+    "seed": 3,
+    "test": "messy_test",
+    "all": 65,
+    "english": 31,
+    "hinglish": 34
+   },
+   {
+    "seed": 3,
+    "test": "messy_test_v2",
+    "all": 54,
+    "english": 30,
+    "hinglish": 24
+   },
+   {
+    "seed": 4,
+    "test": "messy_test",
+    "all": 65,
+    "english": 33,
+    "hinglish": 32
+   },
+   {
+    "seed": 4,
+    "test": "messy_test_v2",
+    "all": 60,
+    "english": 34,
+    "hinglish": 26
+   },
+   {
+    "seed": 5,
+    "test": "messy_test",
+    "all": 65,
+    "english": 32,
+    "hinglish": 33
+   },
+   {
+    "seed": 5,
+    "test": "messy_test_v2",
+    "all": 57,
+    "english": 34,
+    "hinglish": 23
+   }
+  ]
+ },
+ {
+  "plan": "mixed, 4 per intent",
+  "per_intent": 4,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 71,
+    "english": 31,
+    "hinglish": 40
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 61,
+    "english": 34,
+    "hinglish": 27
+   },
+   {
+    "seed": 2,
+    "test": "messy_test",
+    "all": 74,
+    "english": 35,
+    "hinglish": 39
+   },
+   {
+    "seed": 2,
+    "test": "messy_test_v2",
+    "all": 63,
+    "english": 36,
+    "hinglish": 27
+   },
+   {
+    "seed": 3,
+    "test": "messy_test",
+    "all": 74,
+    "english": 35,
+    "hinglish": 39
+   },
+   {
+    "seed": 3,
+    "test": "messy_test_v2",
+    "all": 61,
+    "english": 32,
+    "hinglish": 29
+   },
+   {
+    "seed": 4,
+    "test": "messy_test",
+    "all": 79,
+    "english": 35,
+    "hinglish": 44
+   },
+   {
+    "seed": 4,
+    "test": "messy_test_v2",
+    "all": 62,
+    "english": 31,
+    "hinglish": 31
+   },
+   {
+    "seed": 5,
+    "test": "messy_test",
+    "all": 74,
+    "english": 35,
+    "hinglish": 39
+   },
+   {
+    "seed": 5,
+    "test": "messy_test_v2",
+    "all": 65,
+    "english": 33,
+    "hinglish": 32
+   }
+  ]
+ },
+ {
+  "plan": "mixed, 6 per intent",
+  "per_intent": 6,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 80,
+    "english": 37,
+    "hinglish": 43
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 63,
+    "english": 32,
+    "hinglish": 31
+   },
+   {
+    "seed": 2,
+    "test": "messy_test",
+    "all": 82,
+    "english": 38,
+    "hinglish": 44
+   },
+   {
+    "seed": 2,
+    "test": "messy_test_v2",
+    "all": 71,
+    "english": 36,
+    "hinglish": 35
+   },
+   {
+    "seed": 3,
+    "test": "messy_test",
+    "all": 81,
+    "english": 37,
+    "hinglish": 44
+   },
+   {
+    "seed": 3,
+    "test": "messy_test_v2",
+    "all": 70,
+    "english": 35,
+    "hinglish": 35
+   },
+   {
+    "seed": 4,
+    "test": "messy_test",
+    "all": 79,
+    "english": 36,
+    "hinglish": 43
+   },
+   {
+    "seed": 4,
+    "test": "messy_test_v2",
+    "all": 63,
+    "english": 30,
+    "hinglish": 33
+   },
+   {
+    "seed": 5,
+    "test": "messy_test",
+    "all": 80,
+    "english": 37,
+    "hinglish": 43
+   },
+   {
+    "seed": 5,
+    "test": "messy_test_v2",
+    "all": 68,
+    "english": 34,
+    "hinglish": 34
+   }
+  ]
+ },
+ {
+  "plan": "mixed, 8 per intent",
+  "per_intent": 8,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 85,
+    "english": 38,
+    "hinglish": 47
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 67,
+    "english": 35,
+    "hinglish": 32
+   },
+   {
+    "seed": 2,
+    "test": "messy_test",
+    "all": 81,
+    "english": 34,
+    "hinglish": 47
+   },
+   {
+    "seed": 2,
+    "test": "messy_test_v2",
+    "all": 66,
+    "english": 34,
+    "hinglish": 32
+   },
+   {
+    "seed": 3,
+    "test": "messy_test",
+    "all": 87,
+    "english": 40,
+    "hinglish": 47
+   },
+   {
+    "seed": 3,
+    "test": "messy_test_v2",
+    "all": 70,
+    "english": 34,
+    "hinglish": 36
+   },
+   {
+    "seed": 4,
+    "test": "messy_test",
+    "all": 81,
+    "english": 37,
+    "hinglish": 44
+   },
+   {
+    "seed": 4,
+    "test": "messy_test_v2",
+    "all": 70,
+    "english": 36,
+    "hinglish": 34
+   },
+   {
+    "seed": 5,
+    "test": "messy_test",
+    "all": 80,
+    "english": 36,
+    "hinglish": 44
+   },
+   {
+    "seed": 5,
+    "test": "messy_test_v2",
+    "all": 71,
+    "english": 34,
+    "hinglish": 37
+   }
+  ]
+ },
+ {
+  "plan": "mixed, 10 per intent",
+  "per_intent": 10,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 86,
+    "english": 38,
+    "hinglish": 48
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 73,
+    "english": 37,
+    "hinglish": 36
+   }
+  ]
+ },
+ {
+  "plan": "English only, 4 per intent",
+  "per_intent": 4,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 62,
+    "english": 36,
+    "hinglish": 26
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 56,
+    "english": 34,
+    "hinglish": 22
+   }
+  ]
+ },
+ {
+  "plan": "Hinglish only, 4 per intent",
+  "per_intent": 4,
+  "runs": [
+   {
+    "seed": 1,
+    "test": "messy_test",
+    "all": 81,
+    "english": 35,
+    "hinglish": 46
+   },
+   {
+    "seed": 1,
+    "test": "messy_test_v2",
+    "all": 65,
+    "english": 33,
+    "hinglish": 32
+   },
+   {
+    "seed": 2,
+    "test": "messy_test",
+    "all": 76,
+    "english": 33,
+    "hinglish": 43
+   },
+   {
+    "seed": 2,
+    "test": "messy_test_v2",
+    "all": 65,
+    "english": 33,
+    "hinglish": 32
+   },
+   {
+    "seed": 3,
+    "test": "messy_test",
+    "all": 79,
+    "english": 34,
+    "hinglish": 45
+   },
+   {
+    "seed": 3,
+    "test": "messy_test_v2",
+    "all": 67,
+    "english": 33,
+    "hinglish": 34
+   },
+   {
+    "seed": 4,
+    "test": "messy_test",
+    "all": 79,
+    "english": 34,
+    "hinglish": 45
+   },
+   {
+    "seed": 4,
+    "test": "messy_test_v2",
+    "all": 66,
+    "english": 34,
+    "hinglish": 32
+   },
+   {
+    "seed": 5,
+    "test": "messy_test",
+    "all": 79,
+    "english": 35,
+    "hinglish": 44
+   },
+   {
+    "seed": 5,
+    "test": "messy_test_v2",
+    "all": 66,
+    "english": 34,
+    "hinglish": 32
+   }
+  ]
+ }
+]
