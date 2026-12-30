@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support SLM: a LoRA model that sorts Hinglish messages</title>
+<meta name="description" content="A LoRA fine-tuned DistilBERT that sorts customer support messages, running in your browser.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#edf1f7;--card:#fff;--ink:#16203a;--soft:#54607a;--line:#cfd7e4;--before:#c2491d;--after:#0b6e69;--track:#e3e8f0}
+@media(prefers-color-scheme:dark){:root{--bg:#111727;--card:#1a2236;--ink:#eaeef7;--soft:#a6b1c8;--line:#34405c;--before:#f08a5d;--after:#4fc3b8;--track:#2a3550}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Mukta,system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:40px 20px 64px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.08;font-weight:800;margin:0 0 12px;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;font-weight:800;margin:56px 0 8px}
+p{margin:0 0 14px;max-width:65ch}.soft{color:var(--soft)}
+a{color:inherit;text-underline-offset:3px}
+.desk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin-top:26px}
+label{font-weight:600}
+textarea{width:100%;min-height:84px;margin:6px 0 12px;padding:12px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:inherit;font:inherit;resize:vertical}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--line);background:none;padding:8px 14px;min-height:44px}
+button.go{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600;padding:8px 24px}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--after);outline-offset:2px}
+.lead{margin:18px 0 0;font-weight:600;font-size:16px}
+.tries{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+.tries button{font-size:16px;text-align:left}
+.tries small{display:block;font-size:15px;color:var(--soft)}
+#status{min-height:28px;margin:12px 0 0}
+.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:8px}
+.answers h3{font-size:18px;margin:0;font-weight:600}
+.top{font-size:28px;font-weight:800;line-height:1.2;margin:2px 0 10px}
+.row{display:grid;grid-template-columns:1fr auto;gap:0 10px;font-size:16px;margin-bottom:8px}
+.track{grid-column:1/-1;height:8px;background:var(--track);border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:4px}
+.b{color:var(--before)}.a{color:var(--after)}.b-bg{background:var(--before)}.a-bg{background:var(--after)}.n-bg{background:var(--soft)}
+.chart{margin:20px 0 10px}
+.group{margin-bottom:18px}.group>strong{display:block}
+.num{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<h1>99% on the benchmark. 51% on casual English and Hinglish.</h1>
+<p>This DistilBERT model, fine-tuned with LoRA, sorts customer support messages into 27 types. Write a message and compare it before and after 594 short tickets in English, Hinglish, Marathi and Tamil were added to its training data.</p>
+
+<section class="desk" aria-label="Try the model">
+<label for="msg">Customer message</label>
+<textarea id="msg" maxlength="300">when do i get my money back</textarea>
+<button class="go" id="go">Sort message</button>
+<p class="lead">English examples</p>
+<div class="tries" id="tries"></div>
+<p class="lead">Hinglish examples, with their meaning</p>
+<div class="tries" id="hi"></div>
+<p class="lead">Marathi examples, with their meaning</p>
+<div class="tries" id="mr"></div>
+<p class="lead">Tamil examples, with their meaning</p>
+<div class="tries" id="ta"></div>
+<p id="status" role="status" class="soft">Both models run in your browser, so the first run downloads them. Your message is not sent anywhere.</p>
+<div class="answers" id="answers" aria-live="polite"></div>
+</section>
+
+<h2>Casual messages were the real test</h2>
+<p>Average accuracy over 5 training seeds. The casual tests mix English and Hinglish.</p>
+<div class="chart" id="seeds"></div>
+<p>Marathi and Tamil are still weak. With the same tickets, a much simpler TF-IDF model gets 75.9% on Marathi and 77.8% on Tamil, so it beats this model there.</p>
+
+<h2>Hinglish tickets helped more than English ones</h2>
+<p>I retrained a simpler TF-IDF model on different sets of 108 casual tickets and scored each on the second casual test (108 messages).</p>
+<div class="chart" id="abl"></div>
+
+<h2>What this does not show</h2>
+<p>The added tickets and the tests for them were written with an AI assistant, not by real customers, and the tests are small. No native speaker has checked the Marathi and Tamil. Real messages may be harder. A test with messages written by people is the next step.</p>
+<p id="served" class="soft"></p>
+<p>Built by <a href="https://2311srajan.github.io/">Srajan Mishra</a>. <a href="https://github.com/2311Srajan/support-slm-lora">Code, data and every run</a>. <a href="paper.pdf">Paper draft (PDF)</a></p>
+</main>
+<script type="module">
+const $=id=>document.getElementById(id);
+const nice=s=>{s=s.replaceAll('_',' ');return s[0].toUpperCase()+s.slice(1)};
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+function bar(parent,name,value,cls,label){
+  const r=el('div','row'),t=el('div','track'),i=el('i',cls);
+  i.style.width=value+'%';t.append(i);r.append(el('span','',name),el('span','num',label),t);parent.append(r);
+}
+for(const [t,b,sb,a,sa] of [['Benchmark test (135 messages)',99.0,.7,99.0,.4],['Casual test 1 (108)',57.8,1.8,82.0,1.1],['Casual test 2 (108)',51.3,3.0,73.0,2.0],['Marathi (54)',24.1,2.3,58.1,2.8],['Tamil (54)',31.9,2.4,58.9,5.5]]){
+  const g=el('div','group');g.append(el('strong','',t));
+  bar(g,'Before new tickets',b,'b-bg',`${b.toFixed(1)}% ± ${sb.toFixed(1)}`);bar(g,'After new tickets',a,'a-bg',`${a.toFixed(1)}% ± ${sa.toFixed(1)}`);$('seeds').append(g);
+}
+for(const [t,v,l] of [['No casual tickets',48.1,'48.1%'],['108 English',51.9,'51.9%'],['108 mixed',57.8,'57.8% ± 1.5'],['108 Hinglish',60.9,'60.9% ± 0.8']])
+  bar($('abl'),t,v,t==='108 Hinglish'?'a-bg':'n-bg',l);
+
+// the models are built by .github/workflows/demo.yml and kept on the gh-pages branch
+const FILES='https://raw.githubusercontent.com/2311Srajan/support-slm-lora/gh-pages/';
+let size='';
+fetch(FILES+'info.json').then(r=>r.json()).then(i=>{
+  size=` (about ${i.before.mb+i.regional.mb} MB)`;
+  if(!ready)$('status').textContent=`Both models run in your browser, so the first run downloads them${size}. Your message is not sent anywhere.`;
+  const s=m=>`${i[m].scores.messy_test_v2.correct} of ${i[m].scores.messy_test_v2.n}`;
+  $('served').textContent=`The models on this page are single runs (seed 7 before, seed 1 after), compressed to 8 bits. In this form they get ${s('before')} and ${s('regional')} right on casual test 2. The second gets ${i.regional.scores.marathi.correct} of 54 on Marathi and ${i.regional.scores.tamil.correct} of 54 on Tamil.`;
+}).catch(()=>{});
+
+let ready;
+function load(){
+  return ready??=(async()=>{
+    const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6');
+    env.allowLocalModels=true;env.allowRemoteModels=false;env.localModelPath=FILES+'models/';
+    const got={};
+    const progress=m=>p=>{if(p.status==='progress'&&p.file.endsWith('.onnx')){got[m]=p.progress;
+      $('status').textContent=`Downloading the models${size}: ${Math.floor(((got.before||0)+(got.regional||0))/2)}%`}};
+    const out={};
+    for(const m of ['before','regional'])out[m]=await pipeline('text-classification',m,{dtype:'q8',device:'wasm',progress_callback:progress(m)});
+    return out;
+  })().catch(e=>{ready=undefined;throw e});
+}
+let turn=0;
+async function sort(){
+  const text=$('msg').value.trim();
+  if(!text){$('status').textContent='Write a message first.';return}
+  const mine=++turn;$('go').disabled=true;
+  try{
+    const models=await load();
+    $('status').textContent='Sorting…';
+    const res={};
+    for(const m of ['before','regional'])res[m]=await models[m](text,{top_k:3});
+    if(mine!==turn)return;
+    $('answers').replaceChildren();
+    for(const [m,t,c] of [['before','Before new tickets','b'],['regional','After new tickets','a']]){
+      const d=el('div');d.append(el('h3','',t),el('div','top '+c,nice(res[m][0].label)));
+      for(const r of res[m])bar(d,nice(r.label),r.score*100,c+'-bg',Math.round(r.score*100)+'%');
+      $('answers').append(d);
+    }
+    $('status').textContent='The percentages show how sure each model is. It can be sure and still be wrong.';
+  }catch(e){console.error(e);$('status').textContent='The models could not be loaded. Check your connection and press Sort message again.'}
+  finally{if(mine===turn)$('go').disabled=false}
+}
+$('go').onclick=sort;
+for(const t of ['wheres my stuff, its been a week','forgot my password cant log in','typed the wrong address, can u change it','need to talk to a real person','how do I get my invoice?']){
+  const b=el('button','',t);b.onclick=()=>{$('msg').value=t;sort()};$('tries').append(b);
+}
+const more={
+  hi:[['mera parcel kahan pahucha','Where has my parcel reached?'],['paise wapas kab tak aayenge bhai','When will I get my money back?'],['kisi insaan se baat karao','Let me talk to a person']],
+  mr:[['mazhe paise ajun parat aale nahit','My money has not come back yet'],['mala kontashi tari bolaycha aahe','I want to talk to someone']],
+  ta:[['en parcel innum varala','My parcel has not come yet'],['password marandhu poiten','I forgot my password']]};
+for(const id in more)for(const [t,meaning] of more[id]){
+  const b=el('button','',t);b.append(el('small','',meaning));b.onclick=()=>{$('msg').value=t;sort()};$(id).append(b);
+}
+</script>
+</body>
+</html>

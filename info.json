@@ -1,0 +1,77 @@
+{
+ "before": {
+  "mb": 68,
+  "scores": {
+   "bitext_test": {
+    "correct": 135,
+    "n": 135
+   },
+   "messy_test": {
+    "correct": 64,
+    "n": 108
+   },
+   "messy_test_v2": {
+    "correct": 55,
+    "n": 108
+   },
+   "marathi": {
+    "correct": 15,
+    "n": 54
+   },
+   "tamil": {
+    "correct": 19,
+    "n": 54
+   }
+  }
+ },
+ "after": {
+  "mb": 68,
+  "scores": {
+   "bitext_test": {
+    "correct": 134,
+    "n": 135
+   },
+   "messy_test": {
+    "correct": 93,
+    "n": 108
+   },
+   "messy_test_v2": {
+    "correct": 81,
+    "n": 108
+   },
+   "marathi": {
+    "correct": 26,
+    "n": 54
+   },
+   "tamil": {
+    "correct": 24,
+    "n": 54
+   }
+  }
+ },
+ "regional": {
+  "mb": 68,
+  "scores": {
+   "bitext_test": {
+    "correct": 134,
+    "n": 135
+   },
+   "messy_test": {
+    "correct": 93,
+    "n": 108
+   },
+   "messy_test_v2": {
+    "correct": 77,
+    "n": 108
+   },
+   "marathi": {
+    "correct": 31,
+    "n": 54
+   },
+   "tamil": {
+    "correct": 31,
+    "n": 54
+   }
+  }
+ }
+}
