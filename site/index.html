@@ -81,8 +81,10 @@ for(const [t,b,sb,a,sa] of [['Benchmark test (135 messages)',99.0,.7,98.7,.3],['
 for(const [t,v,l] of [['No casual tickets',48.1,'48.1%'],['108 English',51.9,'51.9%'],['108 mixed',57.8,'57.8% ± 1.5'],['108 Hinglish',60.9,'60.9% ± 0.8']])
   bar($('abl'),t,v,t==='108 Hinglish'?'a-bg':'n-bg',l);
 
+// the models are built by .github/workflows/demo.yml and kept on the gh-pages branch
+const FILES='https://raw.githubusercontent.com/2311Srajan/support-slm-lora/gh-pages/';
 let size='';
-fetch('info.json').then(r=>r.json()).then(i=>{
+fetch(FILES+'info.json').then(r=>r.json()).then(i=>{
   size=` (about ${i.before.mb+i.after.mb} MB)`;
   if(!ready)$('status').textContent=`Both models run in your browser, so the first run downloads them${size}. Your message is not sent anywhere.`;
   const s=m=>`${i[m].scores.messy_test_v2.correct} of ${i[m].scores.messy_test_v2.n}`;
@@ -93,7 +95,7 @@ let ready;
 function load(){
   return ready??=(async()=>{
     const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6');
-    env.allowLocalModels=true;env.allowRemoteModels=false;env.localModelPath=new URL('models/',location.href).href;
+    env.allowLocalModels=true;env.allowRemoteModels=false;env.localModelPath=FILES+'models/';
     const got={};
     const progress=m=>p=>{if(p.status==='progress'&&p.file.endsWith('.onnx')){got[m]=p.progress;
       $('status').textContent=`Downloading the models${size}: ${Math.floor(((got.before||0)+(got.after||0))/2)}%`}};
