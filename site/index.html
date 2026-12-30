@@ -24,7 +24,9 @@ button{font:inherit;color:inherit;cursor:pointer;border-radius:6px;border:1px so
 button.go{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600;padding:8px 24px}
 button:disabled{opacity:.55;cursor:default}
 :focus-visible{outline:3px solid var(--after);outline-offset:2px}
-.tries{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.lead{margin:18px 0 0;font-weight:600;font-size:16px}
+.tries{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+.tries small{display:block;font-size:15px;color:var(--soft)}
 .tries button{font-size:16px;text-align:left}
 #status{min-height:28px;margin:12px 0 0}
 .answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:8px}
@@ -46,9 +48,12 @@ button:disabled{opacity:.55;cursor:default}
 
 <section class="desk" aria-label="Try the model">
 <label for="msg">Customer message</label>
-<textarea id="msg" maxlength="300">paise wapas kab tak aayenge bhai</textarea>
+<textarea id="msg" maxlength="300">when do i get my money back</textarea>
 <button class="go" id="go">Sort message</button>
-<div class="tries" id="tries" aria-label="Example messages"></div>
+<p class="lead">Casual English examples</p>
+<div class="tries" id="en"></div>
+<p class="lead">Hinglish examples, with their meaning</p>
+<div class="tries" id="hi"></div>
 <p id="status" role="status" class="soft">Both models run in your browser, so the first run downloads them. Your message is not sent anywhere.</p>
 <div class="answers" id="answers" aria-live="polite"></div>
 </section>
@@ -126,8 +131,12 @@ async function sort(){
   finally{if(mine===turn)$('go').disabled=false}
 }
 $('go').onclick=sort;
-for(const t of ['mera parcel kahan pahucha','password bhool gaya, login nahi ho raha','galat address daal diya, change karna hai','kisi insaan se baat karao','how do I get my invoice?']){
-  const b=el('button','',t);b.onclick=()=>{$('msg').value=t;sort()};$('tries').append(b);
+const examples={
+  en:[['wheres my stuff, its been a week'],['forgot my password cant log in'],['typed the wrong address, can u change it'],['need to talk to a real person'],['how do I get my invoice?']],
+  hi:[['mera parcel kahan pahucha','Where has my parcel reached?'],['paise wapas kab tak aayenge bhai','When will I get my money back?'],['kisi insaan se baat karao','Let me talk to a person']]};
+for(const id in examples)for(const [t,meaning] of examples[id]){
+  const b=el('button','',t);if(meaning)b.append(el('small','',meaning));
+  b.onclick=()=>{$('msg').value=t;sort()};$(id).append(b);
 }
 </script>
 </body>
