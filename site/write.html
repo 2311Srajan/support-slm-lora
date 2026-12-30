@@ -23,6 +23,7 @@ input[type=text]{width:100%;min-height:48px;padding:8px 12px;border:1px solid va
 .check{display:flex;gap:10px;align-items:flex-start;margin:20px 0}
 .check input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--after)}
 button{font:inherit;font-weight:600;min-height:52px;width:100%;border:0;border-radius:8px;background:var(--ink);color:var(--bg);cursor:pointer}
+#lang{width:auto;min-height:44px;padding:4px 16px;margin:0 0 18px}
 button.second{background:none;color:inherit;border:1px solid var(--line);margin-top:10px}
 :focus-visible{outline:3px solid var(--after);outline-offset:2px}
 #note{min-height:28px;margin-top:12px;font-weight:600;color:var(--bad)}
@@ -37,6 +38,7 @@ button.second{background:none;color:inherit;border:1px solid var(--line);margin-
 <li>Do not answer like customer care, and do not use AI. Pasting is turned off.</li>
 <li>Leave out names, phone numbers and order numbers.</li>
 </ul>
+<button type="button" class="second" id="lang" aria-pressed="false">स्थिति हिंदी में पढ़ें</button>
 <form id="f" novalidate>
 <div id="qs"></div>
 <label class="check"><input type="checkbox" id="ok"><span>I wrote these myself. Srajan may use them without my name in his public research project.</span></label>
@@ -51,16 +53,26 @@ const SETS={
 A:["You ordered something but no longer want it","You do not know where your parcel is right now","You want to look at an old order's bill to see if it is correct","You are tired of the bot and want a human","You want to know the different ways an order can be shipped","The item arrived broken and you want your money","You want to buy something but do not know how","You want to post your opinion of a product on the app","You have two accounts and want to move from one to the other"],
 B:["You ordered, but one item in the order should be different","You want to know the ways you can pay","You are new to the app and want your own account","You want to know how many days an order usually takes","You cannot get in because you do not remember your password","You want to add your home address to your account for the first time","Your refund was approved but has not arrived, and you want to know its status","The service was very bad and you want to report it","You need a copy of the bill for your last order"],
 C:["You gave the wrong address for an order and want it sent somewhere else","You want to know the rules on which items can be refunded","You want customer care's phone number or working hours","You will not use the app any more and want your account removed","You want to correct some details in your profile","You want to start or stop the offer emails","Your payment failed or got stuck","You get an error while signing up","You want to know what you will be charged if you cancel"]};
+const HINDI={
+A:["आपने कुछ ऑर्डर किया, पर अब वह नहीं चाहिए","आपको नहीं पता कि पार्सल अभी कहाँ है","पुराने ऑर्डर का बिल देखना है कि सही है या नहीं","बॉट से परेशान हैं, किसी इंसान से बात करनी है","सामान भेजने के कौन-कौन से तरीके हैं, यह जानना है","सामान टूटा हुआ आया, पैसे वापस चाहिए","कुछ खरीदना है, पर कैसे खरीदें पता नहीं","किसी सामान के बारे में अपनी राय ऐप पर लिखनी है","आपके दो खाते हैं, एक से दूसरे पर जाना है"],
+B:["ऑर्डर हो गया, पर उसमें एक चीज़ अलग चाहिए","पैसे किन-किन तरीकों से दे सकते हैं, यह जानना है","ऐप पर नए हैं, अपना खाता चाहिए","सामान आने में कितने दिन लगते हैं, यह जानना है","पासवर्ड याद नहीं, इसलिए अंदर नहीं जा पा रहे","खाते में पहली बार घर का पता डालना है","पैसे वापस मिलने की मंज़ूरी हो गई, पर आए नहीं, क्या हुआ जानना है","सेवा बहुत खराब थी, शिकायत करनी है","पिछले ऑर्डर के बिल की कॉपी चाहिए"],
+C:["ऑर्डर का पता गलत दे दिया, अब कहीं और मँगवाना है","किन चीज़ों पर पैसे वापस मिलते हैं, नियम जानना है","ग्राहक सेवा का फ़ोन नंबर या समय चाहिए","ऐप अब नहीं चलानी, खाता हटवाना है","प्रोफ़ाइल की कुछ जानकारी सही करनी है","ऑफ़र वाले ईमेल शुरू या बंद करने हैं","भुगतान नहीं हुआ या अटक गया","नया खाता बनाते समय गड़बड़ी आ रही है","ऑर्डर रद्द करने पर कितने पैसे कटेंगे, यह जानना है"]};
 const $=id=>document.getElementById(id);
 const asked=(new URLSearchParams(location.search).get('set')||'').toUpperCase();
 const set=SETS[asked]?asked:'ABC'[Math.floor(Math.random()*3)];
 SETS[set].forEach((s,i)=>{
   const d=document.createElement('div');d.className='q';
-  const l=document.createElement('label');l.htmlFor='m'+i;l.textContent=`${i+1}. ${s}`;
+  const l=document.createElement('label');l.htmlFor='m'+i;l.id='l'+i;l.textContent=`${i+1}. ${s}`;
   const t=document.createElement('input');t.type='text';t.id='m'+i;t.maxLength=200;t.autocomplete='off';
   for(const e of ['paste','drop'])t.addEventListener(e,x=>{x.preventDefault();$('note').textContent='Please type it yourself. Pasting is turned off.'});
+  t.addEventListener('beforeinput',x=>{if((x.data||'').length>30){x.preventDefault();$('note').textContent='Please type it yourself, a few words at a time.'}});
   d.append(l,t);$('qs').append(d);
 });
+let hindi=false;
+$('lang').onclick=()=>{hindi=!hindi;$('lang').setAttribute('aria-pressed',hindi);$('lang').textContent=hindi?'Read in English':'स्थिति हिंदी में पढ़ें';
+  (hindi?HINDI:SETS)[set].forEach((s,i)=>{$('l'+i).textContent=`${i+1}. ${s}`;$('l'+i).lang=hindi?'hi':'en'})};
+// a short code, so a set that was changed after leaving this page can be noticed
+const code=t=>{let h=5381;for(const c of t)h=(h*33+c.codePointAt(0))%2147483647;return h.toString(36).toUpperCase()};
 function collect(){
   const m=SETS[set].map((_,i)=>$('m'+i).value.trim().replace(/\s+/g,' '));
   const empty=m.findIndex(x=>!x),bad=m.findIndex(x=>/\d{6,}|\S+@\S+/.test(x));
@@ -70,7 +82,8 @@ function collect(){
   else if(!$('ok').checked){why='Please tick the box to agree.';at='ok'}
   $('note').textContent=why;
   if(why){$(at).focus();return}
-  return `Set ${set}\n`+m.map((x,i)=>`${i+1}. ${x}`).join('\n')+'\nI wrote these myself.';
+  const body=`Set ${set}\n`+m.map((x,i)=>`${i+1}. ${x}`).join('\n');
+  return body+`\nI wrote these myself.\nCode ${code(body)}${hindi?' H':''}`;
 }
 $('f').onsubmit=e=>{e.preventDefault();const t=collect();if(t)location.href='https://wa.me/?text='+encodeURIComponent(t)};
 $('copy').onclick=async()=>{const t=collect();if(!t)return;
