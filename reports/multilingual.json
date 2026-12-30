@@ -207,6 +207,63 @@
    "sd": 9.9
   }
  },
+ "MuRIL, Indian languages, 15 epochs": {
+  "bitext_test": {
+   "correct": [
+    120,
+    101,
+    113,
+    108,
+    113
+   ],
+   "mean": 82.2,
+   "sd": 5.2
+  },
+  "messy_test": {
+   "correct": [
+    89,
+    69,
+    78,
+    73,
+    80
+   ],
+   "mean": 72.0,
+   "sd": 7.0
+  },
+  "messy_test_v2": {
+   "correct": [
+    81,
+    62,
+    70,
+    70,
+    72
+   ],
+   "mean": 65.7,
+   "sd": 6.3
+  },
+  "marathi": {
+   "correct": [
+    33,
+    29,
+    31,
+    31,
+    30
+   ],
+   "mean": 57.0,
+   "sd": 2.7
+  },
+  "tamil": {
+   "correct": [
+    35,
+    27,
+    30,
+    27,
+    33
+   ],
+   "mean": 56.3,
+   "sd": 6.6
+  }
+ },
  "DistilBERT, English minus TF-IDF": {
   "points": -18.3,
   "ci95": [
@@ -228,6 +285,13 @@
    -23.1
   ]
  },
+ "MuRIL, Indian languages, 15 epochs minus TF-IDF": {
+  "points": -20.2,
+  "ci95": [
+   -28.7,
+   -11.5
+  ]
+ },
  "DistilBERT, multilingual minus DistilBERT, English": {
   "points": 4.4,
   "ci95": [
@@ -240,6 +304,13 @@
   "ci95": [
    -21.9,
    -5.2
+  ]
+ },
+ "MuRIL, Indian languages, 15 epochs minus DistilBERT, English": {
+  "points": -1.9,
+  "ci95": [
+   -9.6,
+   5.6
   ]
  }
 }

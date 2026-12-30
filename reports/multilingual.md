@@ -8,6 +8,7 @@ Plan, fixed before training: [multilingual_plan.md](multilingual_plan.md). LoRA 
 | DistilBERT, English | 5 | 98.7% ± 0.3 | 83.0% ± 1.7 | 73.5% ± 1.9 | 57.8% ± 0.8 | 59.3% ± 2.9 |
 | DistilBERT, multilingual | 5 | 99.1% ± 0.6 | 80.7% ± 2.2 | 66.1% ± 2.0 | 60.4% ± 2.8 | 65.6% ± 2.8 |
 | MuRIL, Indian languages | 5 | 61.5% ± 7.4 | 54.8% ± 5.7 | 48.5% ± 6.1 | 46.7% ± 10.4 | 43.3% ± 9.9 |
+| MuRIL, Indian languages, 15 epochs | 5 | 82.2% ± 5.2 | 72.0% ± 7.0 | 65.7% ± 6.3 | 57.0% ± 2.7 | 56.3% ± 6.6 |
 
 ## Gaps
 
@@ -18,8 +19,10 @@ Bootstrap over the 108 test messages, 10,000 draws. It does not cover how the ti
 | DistilBERT, English minus TF-IDF | -18.3 | -27.8 to -8.9 |
 | DistilBERT, multilingual minus TF-IDF | -13.9 | -21.5 to -6.1 |
 | MuRIL, Indian languages minus TF-IDF | -31.9 | -40.6 to -23.1 |
+| MuRIL, Indian languages, 15 epochs minus TF-IDF | -20.2 | -28.7 to -11.5 |
 | DistilBERT, multilingual minus DistilBERT, English | +4.4 | -1.1 to +10.0 |
 | MuRIL, Indian languages minus DistilBERT, English | -13.5 | -21.9 to -5.2 |
+| MuRIL, Indian languages, 15 epochs minus DistilBERT, English | -1.9 | -9.6 to +5.6 |
 
 ## Every run, correct answers
 
@@ -40,3 +43,8 @@ Bootstrap over the 108 test messages, 10,000 draws. It does not cover how the ti
 | MuRIL, Indian languages | 3 | 72 | 72 | 53 | 45 | 18 | 19 |
 | MuRIL, Indian languages | 4 | 74 | 80 | 59 | 46 | 21 | 18 |
 | MuRIL, Indian languages | 5 | 92 | 95 | 68 | 59 | 30 | 30 |
+| MuRIL, Indian languages, 15 epochs | 1 | 121 | 120 | 89 | 81 | 33 | 35 |
+| MuRIL, Indian languages, 15 epochs | 2 | 100 | 101 | 69 | 62 | 29 | 27 |
+| MuRIL, Indian languages, 15 epochs | 3 | 110 | 113 | 78 | 70 | 31 | 30 |
+| MuRIL, Indian languages, 15 epochs | 4 | 104 | 108 | 73 | 70 | 31 | 27 |
+| MuRIL, Indian languages, 15 epochs | 5 | 112 | 113 | 80 | 72 | 30 | 33 |
