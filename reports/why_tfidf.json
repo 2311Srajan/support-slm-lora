@@ -1,0 +1,23 @@
+{
+ "Whole words only": {
+  "bitext_test": 132,
+  "messy_test": 87,
+  "messy_test_v2": 73,
+  "marathi": 37,
+  "tamil": 38
+ },
+ "Pieces of words only": {
+  "bitext_test": 133,
+  "messy_test": 93,
+  "messy_test_v2": 74,
+  "marathi": 40,
+  "tamil": 44
+ },
+ "Both, as in the paper": {
+  "bitext_test": 133,
+  "messy_test": 90,
+  "messy_test_v2": 70,
+  "marathi": 41,
+  "tamil": 42
+ }
+}

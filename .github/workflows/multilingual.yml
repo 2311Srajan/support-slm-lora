@@ -14,9 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        model: [distilbert, mdistilbert, muril]
+        model: [muril]  # the first run was [distilbert, mdistilbert, muril] with 6 epochs
         seed: [1, 2, 3, 4, 5]
-        epochs: [6]
+        epochs: [15]  # the plan's rule: mean dev accuracy was below 95% after 6
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
