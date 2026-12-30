@@ -1,0 +1,53 @@
+name: multilingual
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/multilingual.yml"]
+permissions:
+  contents: write
+concurrency: multilingual
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [distilbert, mdistilbert, muril]
+        seed: [1, 2, 3, 4, 5]
+        epochs: [6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install "transformers>=4.56,<5" "peft>=0.17"
+      - run: python multilingual.py run --model ${{ matrix.model }} --seed ${{ matrix.seed }} --epochs ${{ matrix.epochs }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ matrix.model }}-${{ matrix.seed }}-${{ matrix.epochs }}
+          path: reports/multilingual_runs/
+  report:
+    needs: train
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          path: reports/multilingual_runs
+          merge-multiple: true
+      - run: python multilingual.py report
+      - name: Save the results
+        run: |
+          git config user.name "Srajan Mishra"
+          git config user.email "09srajanmishra@gmail.com"
+          git add reports
+          git commit -m "Add multilingual results for Marathi and Tamil"
+          git pull --rebase origin main
+          git push
